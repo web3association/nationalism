@@ -1,6 +1,7 @@
 # Table of contents
 
 * [Overview](README.md)
+* [Foreword and disclaimers](foreword-and-disclaimers.md)
 
 ## Understanding nations and nationalism
 

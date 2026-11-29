@@ -36,5 +36,5 @@ Different forms suit different societies, and a nation-state can combine them ra
 * Assessments of individual countries. Real countries appear only as brief examples, and the resource sets out which kinds of society each model suits rather than which model a named country should adopt.
 * Detailed histories of particular nations or nationalist movements.
 * Other forms of nationalism in as much depth, such as nativist, racial, blood and blood-and-soil nationalism, beyond the short definitions used for comparison.
-* The detailed design of tax and economic policy. The resource compares how each model approaches them, while the Tax, Land and Money resources cover the detail.
+* The detailed design of tax and economic policy. The resource compares how each model approaches them, while the [Tax](https://tax.economy2.org), [Land](https://land.economy2.org) and [Money](https://money.economy2.org) resources cover the detail.
 * Legal advice on immigration or citizenship in any specific country.

@@ -18,6 +18,7 @@ Different forms suit different societies, and a nation-state can combine them ra
 
 ## What is covered
 
+* **Introduction:** The argument and the resource’s position at a glance, a simple worked example and answers to common questions.
 * **Understanding nations and nationalism:** The difference between nations, states and nation-states, what nationalism seeks to preserve, an overview of the three forms and related terminology.
 * **National identity, culture and population change:** How ancestry, heritage and culture relate to national identity, how cultures are passed on and change, the drivers of demographic change, and approaches to assimilation, integration and multiculturalism.
 * **Self-determination, rights and legitimate boundaries:** How individual rights relate to collective interests, the scope and limits of self-determination, membership boundaries, discrimination and equal treatment, and the protection of minorities and dissent.
@@ -28,6 +29,8 @@ Different forms suit different societies, and a nation-state can combine them ra
 * **Comparative evaluation and competing arguments:** How the models compare on continuity, inclusion, freedom, equality, feasibility and cost, liberal critiques of nationalism, and the settings each model suits best, including mixed-model alternatives.
 * **Political transitions and future possibilities:** How changes could be made legitimately, protecting existing citizens and residents, local experimentation, digital identity and participation, and pluralism within and between communities.
 * **Evidence and technical reference:** Genealogical records, what genetic ancestry testing can and can’t establish, how a proposed ancestry verification process would work and its risks of error, and the handling of sensitive data.
+* **Background:** A short history of the ideas behind nationalism and self-determination.
+* **Resources:** Connections to the related resources, a glossary, and sources and further reading.
 
 
 

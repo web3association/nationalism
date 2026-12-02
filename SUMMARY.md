@@ -3,6 +3,12 @@
 * [Overview](README.md)
 * [Foreword and disclaimers](foreword-and-disclaimers.md)
 
+## Introduction
+
+* [Nationalism at a glance](introduction/nationalism-at-a-glance.md)
+* [A simple worked example](introduction/a-simple-worked-example.md)
+* [Common questions](introduction/common-questions.md)
+
 ## Understanding nations and nationalism
 
 * [Nations, states and nation-states](understanding-nations-and-nationalism/nations-states-and-nation-states.md)
@@ -83,3 +89,13 @@
   * [Genetic analysis approaches](evidence-and-technical-reference/genetic-ancestry-inference-capabilities-and-limitations/genetic-analysis-approaches.md)
 * [Proposed ancestry verification: assumptions, errors and review](evidence-and-technical-reference/proposed-ancestry-verification-assumptions-errors-and-review.md)
 * [Sensitive data, consent and privacy](evidence-and-technical-reference/sensitive-data-consent-and-privacy.md)
+
+## Background
+
+* [A short history of nationalism and self-determination](background/a-short-history-of-nationalism-and-self-determination.md)
+
+## Resources
+
+* [Connections to related resources](resources/connections-to-related-resources.md)
+* [Glossary](resources/glossary.md)
+* [Sources and further reading](resources/sources-and-further-reading.md)

@@ -59,7 +59,7 @@ National voting, some public offices and security-sensitive employment may remai
 
 **Permanence and reversibility**
 
-Citizenship has historically been understood as something with a lasting status. However this can be problematic if group differences become more disputed over time and the historical population wants to reconsider its earlier membership decisions. Although citizenships can be revoked, it is not something that has been historically treated as easily reversible.
+People make decisions about where to live, work and raise a family in the expectation that their citizenship will continue. Groups have the right to associate with one another and to end an association. If a community reconsiders its membership rules, it must decide whether the new rules apply to future applicants, to existing citizens, or to both. Applying them to existing citizens raises questions about their rights, residence and nationality during the transition.
 
 
 
@@ -89,7 +89,7 @@ New citizens may come from backgrounds with differences in culture, preferences 
 
 ## **Is citizenship necessary for a fulfilling life?**
 
-The position presented here is that migrants do not require citizenship to live productive and fulfilling lives in another country. Equal treatment when using essential services and infrastructure, together with opportunities in non-security-sensitive employment, can often be sufficient. A state can provide many practical rights without granting permanent political membership.
+The position presented here is that migrants do not require citizenship to live productive and fulfilling lives in another country. Equal treatment when using essential services and infrastructure, together with opportunities in non-security-sensitive employment, can often be sufficient. A state can grant residents access to services and employment without granting citizenship.
 
 
 
@@ -101,7 +101,7 @@ One alternative is to offer long-term visas, such as visas lasting ten years. An
 
 ## **Why a visa-based approach may be preferred**
 
-A perpetual or long-term visa retains a distinction between residence and citizenship. If group differences become problematic, or the ancestral population no longer wants particular migrants to remain, their visas could be revoked. If service costs are excessive or free-riding emerges, the conditions governing access could be changed. If demographic change becomes a concern, the state could stop issuing visas and revoke some existing ones. This is presented as a way to address the problems associated with permanent citizenship while retaining opportunities for migrants to live and work in the country.
+A perpetual or long-term visa retains a distinction between residence and citizenship. If group differences become problematic, or the ancestral population no longer wants particular migrants to remain, their visas could be revoked. If service costs are excessive or free-riding emerges, the conditions governing access could be changed. If demographic change becomes a concern, the state could stop issuing visas and revoke some existing ones. This is presented as a way to address the difficulty of revising citizenship decisions once people have built their lives around them while retaining opportunities for migrants to live and work in the country.
 
 
 

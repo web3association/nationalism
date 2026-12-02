@@ -216,7 +216,7 @@ A distinct ancestral population may argue that reclaiming sovereignty and self-d
 
 **National exclusion**
 
-Exclusion is part of maintaining a meaningful admission boundary. Without it, a country could not decide the scale, duration or conditions of entry and settlement. A selective system does not need to offer every prospective migrant a reasonable route to permanent membership. It may have no suitable route for a particular applicant, or may not wish to create one. This does not remove applicable obligations, including refugee protections, or turn established citizens into outsiders.
+Exclusion is part of maintaining a meaningful admission boundary. Without it, a country could not decide the scale, duration or conditions of entry and settlement. A selective system does not need to offer every prospective migrant a reasonable route to citizenship. It may have no suitable route for a particular applicant, or may not wish to create one. This does not remove applicable obligations, including refugee protections, or turn established citizens into outsiders.
 
 Ancestral and civic membership must also be distinguished. No one can acquire another person’s ancestry or retroactively share their family history. A newcomer can nevertheless learn a language, participate in traditions and develop lasting attachments. Whether those connections provide a route to citizenship depends on the membership model the country adopts and its governing rules.
 
@@ -247,7 +247,7 @@ Small numbers of newcomers may barely register in everyday life. Each individual
 
 A series of individually reasonable decisions can therefore produce a collective outcome that was never clearly considered. This supports deciding membership boundaries, admission levels and settlement terms before cumulative change creates demands to reverse them.
 
-It also supports distinguishing temporary cooperation from permanent membership. A country can welcome visitors, trade, exchange or particular forms of work without treating every association as a pathway into the political community.
+It also supports distinguishing temporary cooperation from admission to citizenship. A country can welcome visitors, trade, exchange or particular forms of work without treating every association as a pathway into the political community.
 
 
 

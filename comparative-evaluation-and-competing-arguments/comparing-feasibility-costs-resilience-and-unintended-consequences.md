@@ -111,7 +111,7 @@ Because non-members do not automatically receive citizenship, ancestral national
 
 Where social or cultural tensions arise, the state may respond through visa or residency rules rather than confront the difficulty of revoking citizenship.
 
-This also reduces reliance on large-scale assimilation as a condition of permanent national membership. The proposals and transition concerns are discussed in **Existing citizenship, denaturalisation and security of residence**.
+This also reduces reliance on large-scale assimilation as a condition of acquiring citizenship. The proposals and transition concerns are discussed in **Existing citizenship, denaturalisation and security of residence**.
 
 
 

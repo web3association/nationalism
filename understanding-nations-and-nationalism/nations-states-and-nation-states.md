@@ -36,7 +36,7 @@ For nations with an established state, it may involve protecting sovereignty, ma
 
 Some of the most defining components of political membership within a nation-state concern who receives citizenship and voting power, and who can become a representative in national government.
 
-* **Citizenship** determines who is formally recognised as belonging to the nation-state and who holds legal rights, protections and duties. It determines who has permanent membership within the nation.
+* **Citizenship** determines who is formally recognised as belonging to the nation-state and who holds legal rights, protections and duties. Citizenship identifies who is legally a member of the state.
 * **Voting power** determines who can influence the direction, leadership and laws of the nation-state. Those with voting power help shape political control and the nation’s future.
 * **Representation** determines who can govern, legislate and speak on behalf of the nation-state. It shapes whether political power is translated into governance that reflects the nation’s interests.
 

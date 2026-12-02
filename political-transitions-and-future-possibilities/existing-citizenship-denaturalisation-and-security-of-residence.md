@@ -4,13 +4,11 @@ Changing future admission rules is different from changing the status of people 
 
 
 
-## **Citizenship as a lasting status**
+## **When can existing citizenship change?**
 
-Citizenship has historically been intended as something that is permanent. It provides a person with political rights, legal protection and a secure national home. Allowing governments to discard citizens whenever political preferences change would make everyone’s status less secure.
+Groups have the right to associate with one another and to end an association. A nation seeking ancestral self-determination may therefore reconsider whom it recognises as a citizen. That choice matters when groups no longer wish to share a government.
 
-At the same time, an absolute prohibition on reconsidering citizenship could restrict a nation’s ability to redefine political membership and pursue ancestral self-determination. If a distinct nation is not able to disassociate from others it could mean they are being forced to live or be governed by people that they are not aligned with.
-
-These competing concerns are central to any proposed transition.
+Revising the rules for future citizens is one decision. Applying those rules to people who already hold citizenship is another. Existing citizens rely on their status for political rights, legal protection and a secure place to live. Under the proposal, any decision to withdraw a person’s citizenship would require an individual review and confirmation that the person already holds another secure nationality.
 
 
 
@@ -111,7 +109,7 @@ These are not interchangeable arrangements. Any proposed departure requires cons
 
 ## **Residence without citizenship**
 
-Long-term or perpetual visas are proposed elsewhere in the analysis as an alternative to naturalisation. They can allow people to live and work in a country without becoming permanent political members.
+Long-term or perpetual visas are proposed elsewhere in the analysis as an alternative to naturalisation. They can allow people to live and work in a country without acquiring citizenship.
 
 The potential advantage of this is that visa conditions can be changed, or residence ended, where the historical population’s preferences or circumstances change.
 

@@ -79,7 +79,7 @@ It can increase the supply of workers and skills, create businesses and strength
 
 ## **Temporary migration and permanent settlement**
 
-Temporary migration allows people to enter for a defined purpose and period without necessarily becoming permanent members of the national community. Permanent settlement creates a different relationship. Residents may establish families, develop lasting social ties and seek citizenship.
+Temporary migration allows people to enter for a defined purpose and period without necessarily settling in the country or acquiring citizenship. Permanent settlement creates a different relationship. Residents may establish families, develop lasting social ties and seek citizenship.
 
 A country may accept substantial temporary migration while keeping permanent settlement or naturalisation restrictive. Another may admit fewer people but provide those admitted with a clearer route to permanent residence and citizenship. The distinction matters because immigration numbers alone do not explain the long-term relationship between migrants and the state.
 

@@ -15,7 +15,7 @@ Political systems need to distinguish between deciding objectives and implementi
 Migration, citizenship, voting eligibility and eligibility for office affect the composition of the political community. These decisions concern:
 
 * Who may enter and settle.
-* Who receives permanent legal membership.
+* Who can acquire citizenship, and under what conditions can it change?
 * Who may vote.
 * Who may stand for office.
 * Who may serve in roles such as the judiciary or senior civil service.

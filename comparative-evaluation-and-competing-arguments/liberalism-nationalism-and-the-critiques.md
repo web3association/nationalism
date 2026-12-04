@@ -145,15 +145,17 @@ Ancestry, genetics, heritage and culture are difficult to protect where continui
 
 ## **Liberalism and dissenting communities**
 
-Liberalism can become coercive where its preferred social model is imposed on an entire population despite substantial differences in how communities want to live. A majority’s support for civic nationalism does not automatically justify every change affecting people who prioritise ancestral continuity, tradition, cultural preservation and local self-government.
+Liberalism becomes coercive where its preferred social model is imposed on an entire population despite substantial differences in how communities want to live, as it commonly is today. A majority’s support for civic nationalism does not justify imposing it on people who prioritise ancestral continuity, tradition, cultural preservation and local self-government, including those who prefer stricter forms of nationalism.
 
 Common rules are necessary, but they should not unnecessarily prevent communities from maintaining institutions and ways of life. Decentralisation, local autonomy and voluntary association may provide alternatives. However, dissenters within those communities must also be protected. Otherwise, local self-government can reproduce the domination it was meant to prevent.
+
+The same standard applies in the other direction. People who prefer liberal arrangements should be free to live under them, and ancestral, cultural or stricter communities should not impose their preferences on liberal ones. The objection is to imposing liberalism, and communities remain free to choose it.
 
 
 
 ## **Moving beyond liberalism**
 
-Moving beyond liberalism does not mean rejecting everything associated with it. The argument does not require abandoning rule of law, basic rights or equal human dignity. It instead treats liberalism as incomplete. A post-liberal perspective would recognise that:
+Moving beyond liberalism does not mean rejecting everything associated with it, or preventing communities from choosing it. The argument does not require abandoning rule of law, basic rights or equal human dignity. It instead treats liberalism as incomplete. A post-liberal perspective would recognise that:
 
 * People are socially embedded rather than merely autonomous.
 * Political communities are historical and cultural realities, not only legal constructs.
@@ -161,7 +163,7 @@ Moving beyond liberalism does not mean rejecting everything associated with it. 
 * Borders and membership have moral significance.
 * A society needs authority to decide who belongs and what it preserves.
 
-The proposed task is to identify what each ancestral population wants to maintain. If it wants to preserve its continuity and culture, it should be able to pursue that objective.
+The proposed task is to let people express how they want to define the nation and what they want to maintain. An ancestral population that wants to preserve its continuity and culture should be able to pursue that objective, nationally or through local and regional self-government. Communities that prefer civic or liberal arrangements should be able to do the same.
 
 
 
@@ -171,4 +173,4 @@ Liberalism is strongest at explaining fairness within a settled community, but w
 
 For communities that prioritise continuity, a political framework may need to give greater weight to ancestry, history, culture, borders, civic trust and self-government.
 
-Self-determination allows a people to govern its future without control by outside powers or other groups with different interests. It provides a means of protecting ancestry, genetics, heritage, culture and inherited institutions rather than relying indefinitely on the goodwill of changing majorities.
+Self-determination allows a people to govern its future without control by outside powers or other groups with different interests. It provides a means of protecting ancestry, genetics, heritage, culture and inherited institutions rather than relying indefinitely on the goodwill of changing majorities. Exercised locally and regionally as well as nationally, it also lets people with different preferences live alongside one another without any of them being overruled.

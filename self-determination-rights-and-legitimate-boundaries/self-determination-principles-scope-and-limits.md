@@ -2,7 +2,7 @@
 
 Self-determination concerns a population’s political status and its ability to make collective decisions and control its future.
 
-The underlying idea is that distinct groups should be able to govern themselves and be free from the control and power of other groups. Each group should be able to decide how it is governed.
+The underlying idea is that distinct groups should be able to govern themselves and be free from the control and power of other groups. Each group should be able to decide how it is governed, and no group’s choice should become a means of oppressing another.
 
 Self-determination is recognised in international law and reflected in treaties and United Nations instruments recognising the right of peoples to determine their political status and pursue economic, social and cultural development. Its purpose is to protect distinct groups and their ability to govern themselves.
 
@@ -76,11 +76,11 @@ The demographic mechanisms underlying these concerns are discussed in **Demograp
 
 The central questions are:
 
-* Which group’s self-determination should take priority within a state?
+* Which group’s self-determination should take priority at the national level?
 * Which group’s continuity needs protection?
 * What makes one claim stronger than another?
 
-Historically rooted ancestral groups and distinct societies with long-developed cultural and political institutions are proposed here as the two most compelling groupings.
+Historically rooted ancestral groups and distinct societies with long-developed cultural and political institutions are proposed here as the two most compelling groupings at the national level. Priority at that level does not exclude others. Local and regional self-government allow several groups, including those defined by civic, cultural or stricter preferences, to exercise self-determination within the same state.
 
 
 
@@ -149,7 +149,7 @@ Giving other groups voting rights can create competing power relationships. If a
 
 For this reason, self-determination needs to be connected to the group the political system is intended to protect.
 
-The two principal groupings proposed here are distinct ancestral populations and the groups that built distinct societies.
+The two principal groupings proposed here at the national level are distinct ancestral populations and the groups that built distinct societies.
 
 Applied to these communities, self-determination can provide a more reliable means of preserving continuity over the long term.
 

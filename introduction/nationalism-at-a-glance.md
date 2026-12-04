@@ -1,6 +1,6 @@
 # Nationalism at a glance
 
-Nationalism holds that a nation should form its own political community and have collective self-determination. Every nation-state therefore has to decide who belongs to it, what it wants to preserve and how it governs its own future. This page sets out the resource’s argument in brief.
+Nationalism holds that a nation should form its own political community and have collective self-determination. Every nation-state therefore has to decide who belongs to it, what it wants to preserve and how it governs its own future. This page sets out the argument in brief.
 
 
 
@@ -10,14 +10,22 @@ Nationalism holds that a nation should form its own political community and have
 2. Different forms of nationalism define the nation differently and seek to preserve different things. Civic nationalism preserves institutions and equal citizenship, cultural nationalism preserves a shared culture, and ancestral nationalism preserves the continuity of a historical people.
 3. Self-determination, a people’s ability to make collective decisions about its own future, is the principle that gives each form its legitimacy.
 4. Membership, immigration, residence and citizenship are related but separate choices. A nation-state can combine them in many ways rather than adopt one fixed package.
-5. Each form suits different societies. Civic nationalism suits new, mixed or institution-based states, cultural nationalism suits societies seeking a stable common culture with limited immigration, and ancestral nationalism suits historical nation-states that prioritise the continuity of their population.
-6. Where national change is impractical or contested, local communities, devolution, regional autonomy and special jurisdictions allow different models to coexist and be compared.
-7. Any transition has to address consent, existing citizenship, the protection of minorities and dissenters, and the avoidance of statelessness. The resource sets out safeguards for each.
+5. Each form suits different societies at the nation-state level. Civic nationalism suits new, mixed or institution-based states, cultural nationalism suits societies seeking a stable common culture with limited immigration, and ancestral nationalism is a pragmatic option for historical nation-states that prioritise the continuity of their population.
+6. People within a country also differ, and their preferences change over time. Local communities, devolution, regional autonomy and special jurisdictions are therefore needed alongside any national arrangement, so that different models, including stricter ones such as blood-and-soil nationalism, can coexist and people can choose between them.
+7. Any transition has to address consent, existing citizenship, the protection of minorities and dissenters, and the avoidance of statelessness, with safeguards for each.
 
 
 
-## **The resource’s position**
+## **The case for choice at every level**
 
-The resource compares the three forms and their trade-offs rather than presenting one as suitable for every society. It makes its own case for ancestral nationalism as a choice for historical nations that want to prioritise the continuity of their people, as a more workable option than stricter blood or blood-and-soil nationalism. It presents civic and cultural nationalism, and mixed models, as better suited to other settings, and proposes local and regional alternatives where national change lacks support.
+The argument against imposing any one form of nationalism on everyone is compelling because people differ over how the nation should be defined, because their preferences change over time, and because nobody needs to be oppressed by someone else’s preference when different forms can coexist. People should be able to express how they want to define the nation, and live that way alongside others who choose the same.
 
-See [civic, cultural and ancestral nationalism: an overview](../understanding-nations-and-nationalism/civic-cultural-and-ancestral-nationalism-an-overview.md) and [context-dependent conclusions and mixed-model alternatives](../comparative-evaluation-and-competing-arguments/context-dependent-conclusions-and-mixed-model-alternatives.md).
+At the nation-state level, ancestral nationalism could be a pragmatic solution for historical nation-states that want to prioritise the continuity of their people. It can recognise several founding populations, long-settled minorities and mixed ancestry, which makes it more workable across a whole country than stricter blood or blood-and-soil nationalism, particularly for a state changing from a civic system. Civic and cultural nationalism, and mixed models, may suit other settings better.
+
+Local and regional solutions are needed as well, whichever form a nation-state adopts. In the short term, this is the level that best suits blood-and-soil nationalism and other stricter forms, because changing a whole country directly to them from a civic system is impractical. Other areas might choose ancestral, cultural, civic or mixed arrangements. Each is a legitimate choice for the people who want it, and each should stay open to change so that one generation’s choice does not bind the next.
+
+If people-based forms of nationalism continue to gain support over time, blood-and-soil nationalism could also become a nation-state solution. This is unlikely for many Western countries in the short term. It would need legitimate consent, and communities that prefer something else should still have room to live that way.
+
+The same principle applies to liberalism. Communities that prefer it should be free to live by it, but it should not be forced on people who want something else, as it currently is. The principle also protects people within each community: those who disagree need ways to dissent, secure rights and realistic alternatives.
+
+See [civic, cultural and ancestral nationalism: an overview](../understanding-nations-and-nationalism/civic-cultural-and-ancestral-nationalism-an-overview.md), [context-dependent conclusions and mixed-model alternatives](../comparative-evaluation-and-competing-arguments/context-dependent-conclusions-and-mixed-model-alternatives.md) and [pluralism between and within political communities](../political-transitions-and-future-possibilities/pluralism-between-and-within-political-communities.md).

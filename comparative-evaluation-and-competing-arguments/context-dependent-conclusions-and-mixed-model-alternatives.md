@@ -2,6 +2,8 @@
 
 No single nationalist model is presented as equally suitable for every society. The appropriate arrangement depends on historical circumstances, the population’s priorities and the practical consequences of membership rules. The central distinction is between societies prioritising political openness, those prioritising culture and those prioritising ancestral continuity.
 
+The conclusions below apply at two levels. At the nation-state level, they identify which model may be the most pragmatic for a whole country. At the local and regional level, communities should be able to choose differently, including forms stricter or more open than the national one, so that nobody’s preference is imposed on everyone else.
+
 
 
 ## **When civic nationalism is most suitable**
@@ -73,9 +75,9 @@ Ancestral nationalism can permit temporary or long-term residence without granti
 
 
 
-## **Why ancestral nationalism is preferred over stricter variants**
+## **Why ancestral nationalism is more pragmatic nationally than stricter variants**
 
-Ancestral nationalism is presented as the clearest term for preserving a historical population while retaining more flexibility than strict blood or blood-and-soil nationalism.
+At the nation-state level, ancestral nationalism is presented as the clearest term for preserving a historical population while retaining more flexibility than strict blood or blood-and-soil nationalism.
 
 It occupies a middle position:
 
@@ -97,7 +99,7 @@ Blood nationalism is more precise where the objective is a particular biological
 
 **Exclusion and alternative belonging**
 
-Stricter systems raise difficult questions about:
+Applied to a whole country, stricter systems raise difficult questions about:
 
 * Mixed ancestry.
 * Minority status.
@@ -106,7 +108,7 @@ Stricter systems raise difficult questions about:
 * Statelessness.
 * Permanent political exclusion.
 
-Blood nationalism may be easier to envisage where those that will be excluded have another national home they can actually join. It is substantially harder where it leaves people without citizenship elsewhere and they are excluded from the only society with which they have meaningful ties.
+Blood nationalism may be easier to envisage where those that will be excluded have another national home they can actually join. It is substantially harder where it leaves people without citizenship elsewhere and they are excluded from the only society with which they have meaningful ties. Some of these difficulties are smaller at a local or regional scale, where citizenship and a national home need not depend on the local boundary.
 
 
 
@@ -118,17 +120,19 @@ A proposed ancestral approach would allow existing citizens to remain unless the
 
 Under stricter blood or blood-and-soil approaches, that burden could instead fall on each person. Because civic citizenship is widespread, the ancestral approach is presented as more pragmatic for avoiding statelessness during a transition.
 
+For the same reason, it is impractical in the short term to change a whole country directly from a civic system to blood-and-soil nationalism, which is better suited to local and regional areas that choose it. If people-based forms of nationalism continue to gain support over time, it could become a nation-state solution. This is unlikely for many Western countries in the short term, and any national adoption would still need legitimate consent, protection against statelessness and room for communities that prefer other arrangements.
+
 
 
 ## **The overall case for ancestral nationalism**
 
-Within the preservation priorities adopted in this analysis, ancestral nationalism offers a balance between protecting a historical population and accommodating practical complexity. It is therefore preferred as a model intended to preserve distinct populations while remaining more workable than stricter alternatives. This preference does not imply that national adoption will be easy or that every state will choose it.
+Where preserving a historical population is the priority, the argument for ancestral nationalism as a pragmatic solution at the nation-state level is compelling because it balances protecting that population with accommodating practical complexity, and because it is more workable nationally than stricter alternatives, particularly in the short term. This does not imply that national adoption will be easy or that every state will choose it. Nor does it rank ancestral nationalism above the forms that local and regional communities may prefer for themselves.
 
 
 
-## **Local alternatives where national change is impractical**
+## **Local and regional solutions alongside national ones**
 
-A population seeking stronger continuity protections could pursue:
+Local and regional solutions are needed whichever model a nation-state adopts, because people within it have different preferences. A population seeking stronger continuity protections could pursue:
 
 * Protected cultural communities.
 * Local autonomy.
@@ -136,7 +140,9 @@ A population seeking stronger continuity protections could pursue:
 * Regional self-government.
 * Recognised minority institutions.
 
-These may protect identity, traditions and demographic continuity without requiring the entire state to change its membership system. They can also provide a practical starting point where national reform lacks support.
+These may protect identity, traditions and demographic continuity without requiring the entire state to change its membership system. They can provide a practical starting point where national reform lacks support, and they remain valuable after national reform because no national model will suit everyone.
+
+Communities could choose stricter forms than a nation-state would, such as blood-and-soil nationalism, and this is a legitimate choice for the people who want it. Others might choose civic or cultural arrangements, including liberal ones.
 
 
 
@@ -150,7 +156,7 @@ An ancestral nationalist state could permit more civic participation in:
 * Autonomous territories.
 * New developments.
 
-A civic state could permit stronger ancestral or cultural protections through local communities, regional autonomy or federal arrangements. This allows different forms of membership and participation to coexist.
+An ancestral nationalist state could also permit stricter arrangements, such as blood-and-soil nationalism, in communities or regions that want them. A civic state could permit stronger ancestral or cultural protections, including stricter forms, through local communities, regional autonomy or federal arrangements. This allows different forms of membership and participation to coexist.
 
 
 
@@ -160,19 +166,19 @@ The proposed broader combination is to protect historical populations and cultur
 
 
 
-## **Why a single model may be insufficient**
+## **Why a single model is insufficient**
 
 Communities remain uncertain about outcomes until they observe institutions in practice. They may also disagree about values even after outcomes are known.
 
 A system that produces greater prosperity may not satisfy those who prioritise continuity. A system that preserves identity may not satisfy those who prioritise openness.
 
-Local and regional alternatives can allow comparison and voluntary adoption without requiring universal agreement.
+Local and regional alternatives can allow comparison and voluntary adoption without requiring universal agreement. They also let arrangements change as preferences change.
 
 
 
 ## **Pluralism within each model**
 
-The same principle should apply whichever approach becomes dominant. Communities favouring civic openness should retain meaningful room within societies emphasising ancestry or culture. Communities favouring historical continuity should retain meaningful room within civic societies.
+The same principle should apply whichever approach becomes dominant, including liberalism. Communities favouring civic openness should retain meaningful room within societies emphasising ancestry or culture. Communities favouring historical continuity, including those preferring stricter forms than the national one, should retain meaningful room within civic, cultural and ancestral societies.
 
 Private association and territorial government remain different, however. Where arrangements affect existing residents, essential services or political rights, they need proportionate and justifiable legal authority, accountability and protection for people who disagree.
 

@@ -1,6 +1,6 @@
 # Pluralism between and within political communities
 
-The future of nation-states need not involve one form of nationalism replacing all others. Different societies may prefer different combinations of civic institutions, cultural identity and ancestral continuity. A wider range of arrangements could allow people and communities to govern themselves according to their priorities.
+The future of nation-states need not involve one form of nationalism replacing all others. Different societies may prefer different combinations of civic institutions, cultural identity and ancestral continuity. A wider range of arrangements could allow people and communities to govern themselves according to their priorities. The principle is that nobody needs to be oppressed by someone else’s preference about how the nation is defined.
 
 
 
@@ -12,7 +12,7 @@ Civic nationalism emphasises citizenship, institutions and participation in a sh
 
 ## **Different priorities**
 
-A society prioritising openness, mobility and institutional inclusion may prefer civic nationalism. One prioritising language and a shared way of life may prefer cultural nationalism. One prioritising the continuity of a historical ancestral population may prefer ancestral nationalism. These principles can also be combined rather than treated as mutually exclusive.
+A society prioritising openness, mobility and institutional inclusion may prefer civic nationalism. One prioritising language and a shared way of life may prefer cultural nationalism. One prioritising the continuity of a historical ancestral population may prefer ancestral nationalism. Some communities may prefer a stricter form, such as blood-and-soil nationalism. These principles can also be combined rather than treated as mutually exclusive.
 
 
 
@@ -28,7 +28,9 @@ This makes it important to consider alternatives to relying solely on a general 
 
 Different communities may prefer different arrangements even when they share a country. They may also remain uncertain until they see how those arrangements work. One national model may therefore fail to accommodate the full range of desired ways of life.
 
-Even where one system produces greater prosperity or stability, some may choose another because they value continuity, openness or autonomy differently. Where alternatives are practical, requiring universal participation in one model can unnecessarily limit agency.
+Even where one system produces greater prosperity or stability, some may choose another because they value continuity, openness or autonomy differently. Where alternatives are practical, requiring universal participation in one model limits agency unnecessarily and can become oppressive.
+
+This applies to liberalism as it does to any form of nationalism. Where liberal assumptions about membership are built into law and every community must follow them, people who would define the nation differently have little room to live as they prefer. Communities that want liberal arrangements should keep them, without requiring everyone else to do the same.
 
 
 
@@ -44,7 +46,7 @@ An approach that becomes popular should not automatically eliminate the possibil
 
 One long-term objective is to preserve existing historical nations and their distinctive cultures, identities and ways of life. These represent centuries, and sometimes millennia, of inherited memory and social development.
 
-Their disappearance would reduce global human diversity. Ancestral and cultural protections are proposed as ways to preserve that inheritance.
+Their disappearance would reduce global human diversity. Ancestral and cultural protections are proposed as ways to preserve that inheritance. At the nation-state level, ancestral nationalism could be a pragmatic way to provide them.
 
 
 
@@ -71,6 +73,8 @@ If ancestral or cultural continuity becomes the dominant national priority, comm
 * Experimental forms of participation.
 
 The same commitment to pluralism can also apply to them.
+
+Communities preferring a stricter form than the national one should have room as well. A local or regional area might adopt blood-and-soil nationalism, requiring both descent and rootedness in that place. That is a legitimate choice for the people who want it, provided it is not imposed on those who do not.
 
 
 
@@ -102,22 +106,24 @@ National majorities should not automatically override every local preference, an
 
 
 
-## **A short-term emphasis on local arrangements**
+## **Local arrangements as a starting point and a lasting solution**
 
-Because national transitions are difficult, local and regional initiatives may offer the most practical starting point. Communities could build institutions around:
+Because national transitions are difficult, local and regional initiatives may offer the most practical starting point. They are also a lasting solution, because preferences within a country will continue to differ. Communities could build institutions around:
 
 * Ancestral heritage.
 * Shared language.
 * Cultural preservation.
 * Civic openness.
 
-These arrangements can provide evidence about benefits, limitations and public support. They also allow policies to be revised before national adoption.
+These arrangements can provide evidence about benefits, limitations and public support. They also allow policies to be revised, whether or not national adoption is ever sought.
 
 
 
 ## **Wider adoption**
 
 If communities emphasising ancestral continuity prove attractive, more people may choose to participate. That could encourage national debate about changing the balance between civic, cultural and ancestral principles.
+
+The same could happen with stricter forms, such as blood-and-soil nationalism.
 
 Any broader transition would still require legitimate constitutional procedures and safeguards for those preferring another arrangement. Popularity alone does not resolve the status of existing citizens or international obligations.
 
@@ -127,7 +133,7 @@ Any broader transition would still require legitimate constitutional procedures 
 
 The broader goal is a world in which people can live in ways they prefer within communities they value. Meaningful self-determination allows groups to protect continuity and a way of life while permitting others to do the same.
 
-Some states may choose more exclusionary membership to preserve a particular identity. Others may choose greater inclusion to encourage mobility, diversity and rapid change. The objective is not uniformity between nations, but room for different arrangements.
+Some states and communities may choose more exclusionary membership to preserve a particular identity. Others may choose greater inclusion to encourage mobility, diversity and rapid change. The objective is not uniformity between nations or within them, but room for different arrangements.
 
 
 

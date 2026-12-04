@@ -26,17 +26,17 @@ It is often relatively visible because perpetrators, victims, objectives and con
 
 ## **Inward oppression**
 
-Inward oppression occurs when institutions within a political community unfairly prevent part of the population from preserving its way of life or exercising meaningful collective self-determination.
+Inward oppression occurs when institutions within a political community unfairly prevent part of the population from preserving its way of life or exercising meaningful collective self-determination. It can happen whichever preference holds power, whether liberal, civic, cultural, ancestral or stricter.
 
 For example, a majority may support large-scale immigration and expansive naturalisation while a substantial minority of the historical population opposes the resulting changes. Losing a particular vote does not by itself constitute oppression.
 
-The concern arises when the affected population has no meaningful or enduring national, regional or local mechanism through which to preserve its preferred way of life.
+The concern arises when the affected population has no meaningful or enduring national, regional or local mechanism through which to preserve its preferred way of life. The same would be true if an ancestral or blood-and-soil majority left people who prefer civic or liberal arrangements with no such mechanism.
 
 
 
 ## **Why inward oppression may be difficult to recognise**
 
-Policies may be justified through universal principles such as equal human worth or economic arguments about migration. Those arguments do not necessarily resolve questions about membership, territorial attachment, demographic continuity or the distribution of political authority.
+Policies may be justified through universal principles such as equal human worth or economic arguments about migration. Those arguments do not necessarily resolve questions about membership, territorial attachment, demographic continuity or the distribution of political authority. Where liberalism is treated as the neutral baseline, imposing it may not be recognised as imposing a preference at all.
 
 The burdens may also be uneven. Some historical populations retain substantially homogeneous homelands, while others experience rapid demographic change without clear or sustained consent.
 
@@ -62,7 +62,7 @@ One response to sharply different preferences is territorial differentiation. Po
 * Decentralised authority.
 * Distinct political jurisdictions.
 
-Communities could gain greater control over immigration, settlement, cultural institutions and local government. Some territories may prioritise ancestral and cultural continuity; others may adopt more pluralistic social models. This could accommodate differences without requiring every part of a state to follow one arrangement.
+Communities could gain greater control over immigration, settlement, cultural institutions and local government. Some territories may prioritise ancestral and cultural continuity, or adopt a stricter form such as blood-and-soil nationalism; others may adopt more pluralistic or liberal social models. This accommodates differences without requiring every part of a state to follow one arrangement, so that nobody’s preference has to be imposed on anyone else.
 
 
 
@@ -100,4 +100,4 @@ A national majority’s support for one political model does not automatically j
 
 Communities may disagree over resources, jurisdiction, national obligations and the limits of autonomy. Preferences can also change, requiring arrangements to be reviewed or renegotiated.
 
-The objective is to accommodate a plurality of preferences without giving either national or local majorities unchecked power over dissenters.
+The objective is to accommodate a plurality of preferences, so that nobody needs to be oppressed by someone else’s, without giving either national or local majorities unchecked power over dissenters.

@@ -1,6 +1,6 @@
 # Ancestral nationalism
 
-Ancestral nationalism defines the nation through shared ancestry or lineage. Membership is something a person is born into rather than something fully acquired through citizenship, cultural adoption or political loyalty. The nation is closely connected to a people with a shared bloodline, historical origin or inherited identity. It may be understood as an extended kinship group in which descent is central to belonging.
+Ancestral nationalism defines the nation through shared ancestry or lineage. Membership is something a person is born into rather than something fully acquired through citizenship, cultural adoption or political loyalty. The nation is closely connected to a people with a shared bloodline, historical origin or inherited identity. It may be understood as an extended kinship group in which descent is central to belonging. The argument for it as a pragmatic solution at the nation-state level is compelling for historical nation-states, because it protects the continuity of a people and, for a country changing from a civic system, is more practical nationally than stricter forms such as blood-and-soil nationalism. Local and regional choice is still needed alongside it.
 
 
 
@@ -18,7 +18,7 @@ Ancestral nationalism is exclusive in principle. Unlike civic membership, which 
 
 ## **Strong continuity**
 
-Because membership depends on descent, the nation’s identity is treated as more fixed and less open to change. This can strengthen historical continuity for the ancestral population while making the identity less accessible to outsiders. At the national level, the state may be understood as the political home of a specific people, with a primary moral duty to support that population’s survival and flourishing.
+Because membership depends on descent, the nation’s identity is treated as more fixed and less open to change. This can strengthen historical continuity for the ancestral population while making the identity less accessible to outsiders. At the national level, the state may be understood as the political home of a specific people, with a primary moral duty to support that population’s survival and flourishing. Supporting that population does not require imposing one preference on everyone. Communities that prefer civic, cultural or stricter arrangements should have room to live by them locally or regionally.
 
 
 
@@ -38,7 +38,7 @@ Voting rights may be granted to all citizens or only to citizens meeting a parti
 
 Eligibility to represent or govern the nation may similarly be available to all citizens or restricted to those meeting a stronger ancestral requirement. Ancestral thresholds for citizenship, voting and public office do not necessarily have to be identical.
 
-The argument for separate thresholds is that legal belonging and political control serve different purposes. The resulting questions about unequal citizenship, local autonomy, safeguards and legitimacy are examined in the membership and comparative-evaluation pages.
+The argument for separate thresholds is that legal belonging and political control serve different purposes. Local and regional communities may also set stricter ancestral standards for their own membership, including blood-and-soil requirements, while the national boundary stays broader. The resulting questions about unequal citizenship, local autonomy, safeguards and legitimacy are examined in the membership and comparative-evaluation pages.
 
 
 

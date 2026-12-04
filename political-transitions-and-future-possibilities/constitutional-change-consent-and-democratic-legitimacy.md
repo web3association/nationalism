@@ -77,7 +77,7 @@ The more fundamental the change, the greater the need for clear procedures, publ
 
 Civic nationalism recognises people as members through citizenship rather than ancestry. Once citizenship is granted, those people generally receive voting rights and legal protections. They then form part of the electorate deciding whether future reforms occur.
 
-Earlier citizenship decisions therefore shape later political possibilities. A transition toward more restrictive ancestral membership is particularly difficult because the people who would lose rights have both an incentive and a legal opportunity to oppose it.
+Earlier citizenship decisions therefore shape later political possibilities. A transition toward more restrictive ancestral membership is particularly difficult because the people who would lose rights have both an incentive and a legal opportunity to oppose it. Changing directly from a civic system to a stricter form, such as blood-and-soil nationalism, would be harder still.
 
 
 

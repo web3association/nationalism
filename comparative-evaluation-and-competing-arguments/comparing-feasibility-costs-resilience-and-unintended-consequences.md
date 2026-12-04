@@ -179,7 +179,7 @@ Moving from civic or cultural nationalism to ancestral nationalism can be especi
 * Handle domestic opposition.
 * Address international reactions.
 
-Such a transition could produce instability, legal disputes and a legitimacy crisis. Gradual implementation may reduce disruption but does not eliminate the complexity.
+Such a transition could produce instability, legal disputes and a legitimacy crisis. Gradual implementation may reduce disruption but does not eliminate the complexity. Changing directly from a civic system to a stricter form, such as blood-and-soil nationalism, would be more disruptive again, because fewer existing citizens would qualify.
 
 
 

@@ -18,7 +18,7 @@ Federalism constitutionally divides authority between a central government and f
 
 ## **Devolution and local self-government**
 
-Devolution distributes authority from the central government to regional or local institutions. A more decentralised arrangement can allow communities to maintain different institutions, traditions and priorities within a shared national framework. This may be useful where people disagree about the preferred balance between civic, cultural and ancestral principles.
+Devolution distributes authority from the central government to regional or local institutions. A more decentralised arrangement can allow communities to maintain different institutions, traditions and priorities within a shared national framework. This is needed where people disagree about the preferred balance between civic, cultural and ancestral principles, or prefer a stricter form.
 
 
 
@@ -32,7 +32,7 @@ Historical populations may seek regional authority where the national government
 * Control over aspects of community life.
 * Protection against decisions imposed by a national majority.
 
-The historical population could pursue national, regional and local options simultaneously rather than depend on one nationwide transition.
+The historical population could pursue national, regional and local options simultaneously rather than depend on one nationwide transition. A region could also choose a stricter form for its own membership, such as blood-and-soil nationalism, whether the national government is civic or ancestral.
 
 
 
@@ -42,11 +42,11 @@ An autonomous or federal region within an ancestral nationalist country could pr
 
 
 
-## **Why decentralisation may be useful**
+## **Why decentralisation is needed**
 
 Even if one political model produces stronger economic outcomes or greater cohesion, people may still prefer another because they value different things. Some prioritise continuity and collective identity. Others prioritise autonomy, openness or equal citizenship.
 
-Evidence about one outcome does not eliminate those differences. A decentralised system can recognise that lasting agreement on a single political ideal is neither realistic nor always necessary.
+Evidence about one outcome does not eliminate those differences. A decentralised system can recognise that lasting agreement on a single political ideal is neither realistic nor always necessary. It lets people live under the arrangements they prefer and change them over time, so that no one’s preference has to be imposed on everyone else.
 
 
 
@@ -101,9 +101,9 @@ Regional arrangements allow people to observe different systems in practice. Suc
 
 
 
-## **Regional autonomy as an incremental path**
+## **Regional autonomy as an incremental path and a lasting solution**
 
-For communities seeking stronger recognition of ancestral continuity, local or regional self-government may provide a more realistic short-term route than national transformation. They could develop cultural and civic institutions reflecting historical identity while respecting the rights of other residents. Over time, experience may inform wider reform. Any expansion would still need to remain legally accountable, financially sustainable and responsive to those affected.
+For communities seeking stronger recognition of ancestral continuity, local or regional self-government may provide a more realistic short-term route than national transformation. They could develop cultural and civic institutions reflecting historical identity while respecting the rights of other residents. Over time, experience may inform wider reform. If support continued to grow, that could include national adoption of ancestral nationalism. Regional autonomy can also be a lasting solution in its own right, whether or not national change follows. Any expansion would still need to remain legally accountable, financially sustainable and responsive to those affected.
 
 
 
@@ -117,4 +117,4 @@ A state could combine:
 * Shared national services.
 * Different regional participation rules.
 
-Alternatively, an ancestral national framework could allow regions with more open civic arrangements. The territorial structure provides flexibility, but the powers and responsibilities of each level must be clear.
+Alternatively, an ancestral national framework could allow regions with more open civic arrangements and regions with stricter ones, such as blood-and-soil nationalism. The territorial structure provides flexibility, but the powers and responsibilities of each level must be clear.

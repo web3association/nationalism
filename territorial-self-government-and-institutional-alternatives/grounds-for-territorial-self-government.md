@@ -47,7 +47,7 @@ Settlement can affect a community’s everyday environment even when newcomers a
 
 Territorial self-government can provide a means for communities to express and practise their preferences in areas with which they have an established connection. Its purpose may include protecting ancestral continuity, language, culture, heritage or institutions while retaining the ability to decide how those things develop.
 
-Different arrangements could accommodate different preferences. Some communities might welcome substantial settlement, while others might prefer more selective or limited admission. This could give people opportunities to seek communities whose arrangements they support and reconsider their choices as their preferences change.
+Different arrangements could accommodate different preferences. Some communities might welcome substantial settlement, while others might prefer more selective or limited admission, including stricter ancestral or blood-and-soil membership. This could give people opportunities to seek communities whose arrangements they support and reconsider their choices as their preferences change.
 
 However, authority over land use or public services does not automatically establish authority over entry, residence or settlement. Those powers require separate justification, particularly where other people already have homes, property or substantial connections within the territory. The broader importance of selective admission is discussed in **Membership boundaries and freedom of association**.
 
@@ -124,9 +124,9 @@ They do not necessarily need a separate ancestry or culture to demonstrate a pra
 
 ## **Preference-based communities**
 
-People may form communities around shared beliefs, friendships, work, interests or preferred ways of living. These preferences can support meaningful opportunities for association and communal organisation.
+People may form communities around shared beliefs, friendships, work, interests or preferred ways of living. These preferences can support meaningful opportunities for association and communal organisation. A shared preference about how the nation is defined, whether civic, cultural, ancestral or stricter, deserves particular weight, because people should be able to express it and live that way.
 
-They provide a weaker initial basis for territorial powers that exclude other residents from governance. Such communities should ordinarily begin by managing their own institutions and assets. More extensive political authority may later be justified where it is necessary to sustain locally financed services or other established community functions.
+On their own, preferences provide a weaker initial basis for territorial powers that exclude other residents from governance, because those residents may not share them. Such communities should ordinarily begin by managing their own institutions and assets. More extensive political authority may later be justified where it is necessary to sustain locally financed services or other established community functions.
 
 Over time, enduring cultural or historical characteristics might strengthen a territorial claim. Duration alone would not establish entitlement. The group would still need to explain what requires protection and why less extensive arrangements are inadequate. In exceptional circumstances, a sufficiently developed claim could eventually support separate statehood.
 

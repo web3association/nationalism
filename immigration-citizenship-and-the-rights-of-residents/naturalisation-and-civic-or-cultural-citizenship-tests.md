@@ -110,7 +110,7 @@ Culture can change through technology, economic conditions and social preference
 
 ## **Prohibited cultural practices**
 
-A nation-state may collectively decide to prohibit practices considered incompatible with its culture. Examples in the proposed approach include:
+Some nation-states or communities may decide to prohibit practices considered incompatible with their culture. Examples include:
 
 * Other languages.
 * Religious practices.
@@ -133,13 +133,13 @@ Some cultural practices are publicly visible, but many are personal and difficul
 * Dating norms.
 * Cuisine preferences.
 
-Trying to prevent every such difference would require excessive surveillance of everyday life. Prohibitions may therefore slow some visible forms of cultural change without preventing all differences from becoming more prominent. They may also be removed if demographic or cultural preferences change.
+Trying to prevent every such difference would require excessive surveillance of everyday life. Prohibitions may therefore slow some visible forms of cultural change without preventing all differences from becoming more prominent. They may also be removed if demographic or cultural preferences change. Nationwide prohibitions also impose one group’s preferences on people who do not share them. The argument for leaving such rules to local and regional communities, within individual protections, is compelling because communities can then choose the rules they want without imposing them across a whole country.
 
 
 
 ## **Deciding which practices are prohibited**
 
-A prohibited-practices list could be created through representatives or a democratic vote of the long-established ancestral population. It could develop gradually as particular differences are identified as problematic. Opinion polling could indicate whether a formal vote is needed to remove a prohibition when preferences change. Alternatively, a representative could be responsible for gathering public sentiment and updating the list.
+Where a community adopts such rules, a prohibited-practices list could be created through representatives or a democratic vote of its members, such as the long-established ancestral population. It could develop gradually as particular differences are identified as problematic. Opinion polling could indicate whether a formal vote is needed to remove a prohibition when preferences change. Alternatively, a representative could be responsible for gathering public sentiment and updating the list.
 
 
 
@@ -156,7 +156,7 @@ Applicants can state that they share particular values without demonstrating tha
 The most workable criteria are those that are straightforward to verify. A practical assessment might include:
 
 * **Basic cultural knowledge** - Examples include knowledge of greetings, gift-giving norms, visiting etiquette, table manners, formal dress expectations, wedding and funeral etiquette and appropriate ways to address older people or professionals.
-* **Knowledge of prohibited practices** - Applicants could be tested on practices prohibited in the country. For example, religions outside the country’s historical traditions may have certain practices restricted or may be prohibited from using public infrastructure or holding public events. Passing such a test demonstrates that an applicant remembers the rules. It does not prove agreement with them or a desire to adopt the national culture fully.
+* **Knowledge of prohibited practices** - Applicants could be tested on practices prohibited in the country or community they are joining. For example, religions outside its historical traditions may have certain practices restricted or may be prohibited from using public infrastructure or holding public events. Passing such a test demonstrates that an applicant remembers the rules. It does not prove agreement with them or a desire to adopt the national culture fully.
 
 
 

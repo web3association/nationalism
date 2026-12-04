@@ -63,7 +63,7 @@ A new settlement could have considerable practical independence while remaining 
 
 ## **Ancestral communities**
 
-People with shared ancestry may organise locally to preserve identity, culture and norms. For historical populations with no other homeland, this can provide a way to maintain a preferred everyday environment without requiring immediate national change.
+People with shared ancestry may organise locally to preserve identity, culture and norms. For historical populations with no other homeland, this can provide a way to maintain a preferred everyday environment without requiring immediate national change. They may choose stricter standards than a nation-state would, including blood-and-soil nationalism, where the people taking part want that.
 
 Ordinary association may be possible within existing arrangements. Special protections involving property, occupancy or public powers may require legal reform.
 
@@ -73,7 +73,7 @@ Ordinary association may be possible within existing arrangements. Special prote
 
 Migrants or citizens favouring more civic arrangements could also organise locally within an ancestral nationalist country. They might develop institutions based on shared values or broader participation.
 
-An ancestral national system does not necessarily require every local organisation to use identical membership principles.
+An ancestral national system does not require every local organisation to use identical membership principles.
 
 
 
@@ -93,7 +93,7 @@ The more a proposal affects existing residents, essential services or public dec
 
 ## **A starting point rather than a complete solution**
 
-Local organisation can be more practical than national transformation. It allows communities to establish institutions and demonstrate what they want to preserve.
+Local organisation can be more practical than national transformation. It allows communities to establish institutions and demonstrate what they want to preserve. It also remains valuable after any national change, because people within a country will continue to have different preferences.
 
 However, ownership and association do not automatically provide taxation, public-service or settlement powers. Where further authority is needed, the community would require a separate justification and recognition process.
 

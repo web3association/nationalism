@@ -81,6 +81,6 @@ The level of preservation of a nation’s distinct population can vary more dras
 
 ## **Choosing what matters most**
 
-Each nation needs to decide which aspects of its identity it wants to preserve. Those priorities help determine which form of nationalism, or combination of forms, is most suitable.
+Each nation needs to decide which aspects of its identity it wants to preserve. Those priorities help determine which form of nationalism, or combination of forms, is most suitable. The choice does not have to be the same at every level. People within a nation may want to preserve different things, and local and regional solutions allow them to do so without imposing one priority on everyone.
 
 A political system may prioritise institutional continuity, cultural continuity, people continuity or a combination of all three. The important distinction is between what the system seeks to preserve and how reliably its membership rules and institutions can achieve that outcome.

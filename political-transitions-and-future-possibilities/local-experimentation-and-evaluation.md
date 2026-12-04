@@ -1,6 +1,6 @@
 # Local experimentation and evaluation
 
-National political transformation involves legal barriers, institutional resistance, financial costs and the need for broad public support. Local and regional experiments may therefore be more realistic in the short term. They allow communities to test institutions, observe outcomes and revise arrangements before considering wider adoption.
+National political transformation involves legal barriers, institutional resistance, financial costs and the need for broad public support. Local and regional experiments may therefore be more realistic in the short term. They allow communities to test institutions, observe outcomes and revise arrangements. Wider adoption may follow, but it is not the only purpose. Local and regional arrangements are also a lasting way for people with different preferences to live as they choose.
 
 
 
@@ -58,7 +58,7 @@ Different communities could emphasise:
 
 * Open civic participation.
 * A shared cultural identity.
-* Ancestral continuity.
+* Ancestral continuity, including stricter forms such as blood-and-soil nationalism.
 * Combinations of these principles.
 
 People could observe the results and adopt approaches they consider successful. Preferences may change over time, so arrangements need ways to be reconsidered rather than assumed permanent.
@@ -69,7 +69,7 @@ People could observe the results and adopt approaches they consider successful. 
 
 Historical populations seeking stronger recognition may begin with cultural and civic institutions at local or regional scale. They could preserve language, traditions, community facilities and other aspects of inherited identity. If these arrangements are attractive, more members of the historical population may choose to participate.
 
-Growing support could then encourage wider discussion about national recognition or a different balance between civic, cultural and ancestral principles. This provides an incremental route rather than an immediate national overhaul.
+Growing support could then encourage wider discussion about national recognition or a different balance between civic, cultural and ancestral principles. This provides an incremental route rather than an immediate national overhaul. It matters most for stricter forms such as blood-and-soil nationalism. Communities may also keep their own arrangements without seeking national change.
 
 
 

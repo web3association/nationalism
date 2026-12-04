@@ -22,21 +22,29 @@ Civic nationalism defines the nation through shared citizenship and institutions
 
 
 
-## **Which form does the resource recommend?**
+## **Which form of nationalism is best?**
 
-It argues that no single form suits every society. It makes its own case for ancestral nationalism where a historical nation wants to prioritise the continuity of its people, and presents civic and cultural nationalism, and mixed models, as better suited to other settings. See [context-dependent conclusions and mixed-model alternatives](../comparative-evaluation-and-competing-arguments/context-dependent-conclusions-and-mixed-model-alternatives.md).
+No single form is best for everyone. At the nation-state level, the argument for ancestral nationalism as a pragmatic solution is compelling for historical nation-states that want to prioritise the continuity of their people, because it protects that continuity while being more workable across a whole country than stricter forms. Civic and cultural nationalism, and mixed models, may suit other settings better. The argument for local and regional choice alongside any national arrangement is compelling because preferences differ and change over time, and because people can then live under the form they prefer without imposing it on others. See [context-dependent conclusions and mixed-model alternatives](../comparative-evaluation-and-competing-arguments/context-dependent-conclusions-and-mixed-model-alternatives.md).
 
 
 
 ## **Does ancestral nationalism require a single bloodline?**
 
-No. The resource uses ancestral nationalism because it can recognise several founding populations and long-settled minorities, unlike stricter blood or blood-and-soil nationalism. See [related forms of nationalism and terminology](../understanding-nations-and-nationalism/related-forms-of-nationalism-and-terminology.md).
+No. The argument for ancestral nationalism at the nation-state level is compelling because it can recognise several founding populations and long-settled minorities, unlike stricter blood or blood-and-soil nationalism. See [related forms of nationalism and terminology](../understanding-nations-and-nationalism/related-forms-of-nationalism-and-terminology.md).
+
+
+
+## **Could a local area or a nation-state adopt blood-and-soil nationalism?**
+
+Locally or regionally, yes. The argument for allowing this, and other stricter forms, is compelling where the people living there want it, because they can live by their own preference without imposing it on the rest of the country. The same safeguards apply as for any other arrangement. Adopting a stricter form does not by itself justify removing people who already live there, those who disagree can dissent and seek change, and the choice stays open to revision. See [pluralism between and within political communities](../political-transitions-and-future-possibilities/pluralism-between-and-within-political-communities.md) and [applying self-determination: powers, procedures and safeguards](../territorial-self-government-and-institutional-alternatives/applying-self-determination-powers-procedures-and-safeguards.md).
+
+Nationally, it is impractical in the short term to change directly from a civic system to blood-and-soil nationalism. If people-based forms of nationalism continue to gain support over time, it could become a nation-state solution, although this is unlikely for many Western countries in the short term. See [context-dependent conclusions and mixed-model alternatives](../comparative-evaluation-and-competing-arguments/context-dependent-conclusions-and-mixed-model-alternatives.md).
 
 
 
 ## **Can people without the required ancestry live in an ancestral nation-state?**
 
-Yes. They may live and work there on long-term or perpetual visas without becoming full political members, and the resource proposes keeping anti-discrimination protections for residents in workplaces and public settings. See [residence, citizenship and national belonging](../immigration-citizenship-and-the-rights-of-residents/residence-citizenship-and-national-belonging.md) and [discrimination, prejudice, racism and equal treatment](../self-determination-rights-and-legitimate-boundaries/discrimination-prejudice-racism-and-equal-treatment.md).
+Yes. They may live and work there on long-term or perpetual visas without becoming full political members. The argument for keeping anti-discrimination protections for residents in workplaces and public settings is compelling because they protect people who have been accepted into the society, and because discrimination in organisations and public groups is harmful. See [residence, citizenship and national belonging](../immigration-citizenship-and-the-rights-of-residents/residence-citizenship-and-national-belonging.md) and [discrimination, prejudice, racism and equal treatment](../self-determination-rights-and-legitimate-boundaries/discrimination-prejudice-racism-and-equal-treatment.md).
 
 
 
@@ -48,22 +56,28 @@ Groups have the right to associate with one another and to end an association. C
 
 ## **How are minorities and dissenters protected?**
 
-The resource distinguishes protecting a community from outside domination from protecting individuals within it. It calls for clearly defined rights, due process, appeals and limits on national powers, and for communities with different priorities to keep meaningful room within each model. See [oppression, internal dissent and minority protection](../self-determination-rights-and-legitimate-boundaries/oppression-internal-dissent-and-minority-protection.md).
+Protecting a community from outside domination is different from protecting individuals within it, and both are needed. The argument for clearly defined rights, due process, appeals and limits on national powers is compelling because a community can itself suppress minorities or dissenters, and because people with deep ties to it should not simply be expected to leave. Communities with different priorities should also keep meaningful room within each model. See [oppression, internal dissent and minority protection](../self-determination-rights-and-legitimate-boundaries/oppression-internal-dissent-and-minority-protection.md).
 
 
 
 ## **What if a nation cannot agree on one model?**
 
-Local communities, devolution, federalism and special jurisdictions allow different models to coexist and be compared, so communities can choose without requiring universal agreement. See [pluralism between and within political communities](../political-transitions-and-future-possibilities/pluralism-between-and-within-political-communities.md) and [local experimentation and evaluation](../political-transitions-and-future-possibilities/local-experimentation-and-evaluation.md).
+It doesn’t need to. Local communities, devolution, federalism and special jurisdictions allow different models to coexist, be compared and change over time, so people can choose for themselves without universal agreement. The argument for this is compelling even where a nation does agree on one model, because people within it still differ and their preferences change. See [pluralism between and within political communities](../political-transitions-and-future-possibilities/pluralism-between-and-within-political-communities.md) and [local experimentation and evaluation](../political-transitions-and-future-possibilities/local-experimentation-and-evaluation.md).
+
+
+
+## **Should liberalism be rejected?**
+
+No. Communities that prefer liberal arrangements should be free to keep them. The argument against imposing liberalism on people who want something else, as happens now, is compelling because majority support does not justify overriding communities that prioritise ancestral continuity, tradition or local self-government. The same standard applies to every form of nationalism. See [liberalism, nationalism and the critiques](../comparative-evaluation-and-competing-arguments/liberalism-nationalism-and-the-critiques.md).
 
 
 
 ## **How would ancestry be verified?**
 
-Through a combination of historical records and genetic ancestry inference. The resource sets out what each can and cannot establish, and the error rates, appeals and privacy safeguards such a process would need. See [proposed ancestry verification: assumptions, errors and review](../evidence-and-technical-reference/proposed-ancestry-verification-assumptions-errors-and-review.md) and [sensitive data, consent and privacy](../evidence-and-technical-reference/sensitive-data-consent-and-privacy.md).
+Through a combination of historical records and genetic ancestry inference. Each has limits on what it can establish, so such a process would need to account for error rates and provide appeals and privacy safeguards. See [proposed ancestry verification: assumptions, errors and review](../evidence-and-technical-reference/proposed-ancestry-verification-assumptions-errors-and-review.md) and [sensitive data, consent and privacy](../evidence-and-technical-reference/sensitive-data-consent-and-privacy.md).
 
 
 
-## **Does the resource cover tax and economic policy?**
+## **Are tax and economic policy covered?**
 
 Only how each model approaches them. The Tax, Land and Money resources cover the detail. See [connections to related resources](../resources/connections-to-related-resources.md).

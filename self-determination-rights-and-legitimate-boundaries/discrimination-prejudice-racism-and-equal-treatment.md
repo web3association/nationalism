@@ -116,7 +116,7 @@ Their decision not to include someone does not necessarily express hostility. A 
 
 **National-population preferences**
 
-The same reasoning extends to national populations. A population may prefer limited immigration, particular forms of migration or no additional discretionary settlement because it values its ancestral identity, culture or existing way of life.
+The same reasoning extends to national populations. A population may prefer limited immigration, particular forms of migration or no additional discretionary settlement because it values its ancestral identity, culture or existing way of life. It also extends to local and regional populations, some of which may prefer stricter or more open arrangements than the country as a whole.
 
 The prospective migrants’ desire to enter, or the economic benefits they might provide, do not override that populations preferences.
 
@@ -189,6 +189,6 @@ This is intended to protect both the rights of accepted migrants while they rema
 
 Individuals and private groups already exercise substantial freedom over personal association. Anti-discrimination laws commonly protect workplaces and public settings. These protections should remain because discrimination in organisations and public groups is harmful.
 
-The main proposed change concerns national populations. They need a means of expressing preferences about who may live with them because these decisions can substantially affect culture and everyday life.
+The main proposed change concerns national, regional and local populations. They need a means of expressing preferences about who may live with them because these decisions can substantially affect culture and everyday life.
 
-The criticism of existing liberal systems is that they do not consistently permit these preferences to determine national migration policy. This can produce internal in-group oppression by failing to account for the preferences of long-established ancestral populations.
+The criticism of existing liberal systems is that they do not consistently permit these preferences to determine national migration policy, or membership in local and regional areas. This can produce internal in-group oppression by failing to account for the preferences of long-established ancestral populations. The same principle means that no population’s preference should be imposed on communities that want a different arrangement, including a more open one.

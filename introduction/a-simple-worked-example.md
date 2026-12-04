@@ -26,7 +26,7 @@ Membership is open to people who adopt Northvale’s language, customs and publi
 
 Full membership is based on descent from Northvale’s historical population. Others can live and work there on long-term visas without becoming full political members. The model gives the strongest protection to the continuity of the historical population, but it raises the hardest questions about mixed ancestry, long-settled residents and people who have already become citizens.
 
-Under the approach the resource proposes, existing citizens would remain unless the state could establish that they have stronger ancestral ties to another nation, and no one would lose citizenship without another secure nationality. See [existing citizenship, denaturalisation and security of residence](../political-transitions-and-future-possibilities/existing-citizenship-denaturalisation-and-security-of-residence.md).
+Under the proposed ancestral approach, existing citizens would remain unless the state could establish that they have stronger ancestral ties to another nation, and no one would lose citizenship without another secure nationality. See [existing citizenship, denaturalisation and security of residence](../political-transitions-and-future-possibilities/existing-citizenship-denaturalisation-and-security-of-residence.md).
 
 
 
@@ -36,9 +36,17 @@ Northvale could also combine models. It might use ancestral or cultural membersh
 
 
 
+## **Different choices within Northvale**
+
+Northvale’s residents do not all want the same thing. Suppose the region adopts ancestral membership. One rural district might choose blood-and-soil membership for its own institutions, requiring both descent and a formative connection to the area. A port city might choose civic membership and welcome newcomers. Each would apply its own rules for local membership. People already living there would keep their homes and basic rights, and residents could dissent, move or seek to change the arrangement later. The region keeps one framework without imposing one district’s preference on another.
+
+See [pluralism between and within political communities](../political-transitions-and-future-possibilities/pluralism-between-and-within-political-communities.md).
+
+
+
 ## **What the example shows**
 
 * The three forms give different answers to who belongs, but none settles immigration levels or residents’ rights on its own.
 * Each preserves something different: institutions and equal citizenship, a shared culture, or the continuity of a people.
 * The people already living in a place need to be considered separately from the rules for future members.
-* Local and regional arrangements allow different choices to coexist.
+* Local and regional arrangements allow different choices, including stricter ones, to coexist and change over time.

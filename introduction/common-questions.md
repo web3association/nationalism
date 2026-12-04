@@ -30,7 +30,7 @@ No single form is best for everyone. At the nation-state level, the argument for
 
 ## **Does ancestral nationalism require a single bloodline?**
 
-No. The argument for ancestral nationalism at the nation-state level is compelling because it can recognise several founding populations and long-settled minorities, unlike stricter blood or blood-and-soil nationalism. See [related forms of nationalism and terminology](../understanding-nations-and-nationalism/related-forms-of-nationalism-and-terminology.md).
+No. Its rooted form counts descent from the people settled in the country on a fixed date, whatever their bloodline. The argument for that form at the nation-state level is compelling because it can recognise several founding populations and long-settled minorities, unlike the stricter blood and blood-and-soil forms. See [related forms of nationalism and terminology](../understanding-nations-and-nationalism/related-forms-of-nationalism-and-terminology.md).
 
 
 
@@ -74,7 +74,7 @@ No. Communities that prefer liberal arrangements should be free to keep them. Th
 
 ## **How would ancestry be verified?**
 
-Through a combination of historical records and genetic ancestry inference. Each has limits on what it can establish, so such a process would need to account for error rates and provide appeals and privacy safeguards. See [proposed ancestry verification: assumptions, errors and review](../evidence-and-technical-reference/proposed-ancestry-verification-assumptions-errors-and-review.md) and [sensitive data, consent and privacy](../evidence-and-technical-reference/sensitive-data-consent-and-privacy.md).
+Under rooted ancestry, mainly through birth, census and residence records. Genetic ancestry inference would mainly be needed for bloodline thresholds and where records are missing. Each has limits on what it can establish, so such a process would need to account for error rates and provide appeals and privacy safeguards. See [proposed ancestry verification: assumptions, errors and review](../evidence-and-technical-reference/proposed-ancestry-verification-assumptions-errors-and-review.md) and [sensitive data, consent and privacy](../evidence-and-technical-reference/sensitive-data-consent-and-privacy.md).
 
 
 

@@ -1,6 +1,6 @@
 # Descent-based membership: boundaries and contested cases
 
-Ancestral membership boundaries determine who belongs to the nation and who can receive citizenship, vote or become a national representative. The boundary is therefore central to ancestral nationalism. It must define the historical population, decide how descent is recognised and address mixed ancestry, incomplete evidence and existing citizenship.
+Ancestral membership boundaries determine who belongs to the nation and who can receive citizenship, vote or become a national representative. The boundary is therefore central to ancestral nationalism. It must define the historical population, decide whether membership follows a fixed date, a bloodline or both, and address mixed ancestry, incomplete evidence and existing citizenship.
 
 
 
@@ -126,7 +126,11 @@ These arrangements offer different balances between national political membershi
 
 ## **Suggested citizenship boundary**
 
-The simplest proposed citizenship rule would recognise anyone with a verified ancestral tie above zero. This is particularly relevant during a transition from civic to ancestral membership. The principal advantage is reducing statelessness.
+The proposed citizenship rule is rooted ancestry: descent from a person who was resident in the country on a fixed date. Descendants of the founding group whose families left before that date could also qualify through any verified bloodline tie above zero. This is particularly relevant during a transition from civic to ancestral membership. The principal advantages are reducing statelessness and relying mainly on existing records rather than population-wide genetic testing.
+
+The choice of date matters. An earlier date follows the historical population more closely and so preserves it better, while a recent date includes more of today’s residents. The proposed approach is to set the date as early as reliable records allow, or at the founding of a newer state. The date need not stay fixed for ever. A country could begin with a date around a hundred years ago and move it further back later if the historical population wants a stricter boundary, or when new records or technology make an earlier date workable.
+
+Existing citizenship-by-descent laws already work from records rather than genetic tests. Ireland allows people with a grandparent born in Ireland to become citizens by registering. After regaining independence in 1991, Estonia and Latvia restored citizenship to people who had been citizens before the Soviet occupation in 1940 and to their descendants, including members of minorities who were citizens then. Their experience also shows the risk: many people who had settled there during the Soviet period were left without citizenship, which is why the safeguards against statelessness matter.
 
 If ancestral systems were adopted widely, every person would need at least one recognised national home. Broad citizenship eligibility reduces the risk that mixed-ancestry people are rejected everywhere.
 
@@ -136,7 +140,7 @@ It also avoids abruptly removing status from people with genuine, though limited
 
 ## **Parental citizenship and historical rootedness**
 
-A secondary requirement could involve a citizen parent or sufficient historical rootedness. This could prevent very distant or weak ancestry from automatically producing citizenship claims, particularly where similar ancestral populations live in several states. For example, someone with British ancestry whose family has lived in Australia for generations raises questions about which country should count as their principal ancestral home. Clear rules would be needed for overlapping claims.
+Under rooted ancestry, historical rootedness is the main route to citizenship rather than an extra requirement. Under blood nationalism, a secondary requirement could involve a citizen parent or sufficient historical rootedness. This could prevent very distant or weak ancestry from automatically producing citizenship claims, particularly where similar ancestral populations live in several states. For example, someone with British ancestry whose family has lived in Australia for generations raises questions about which country should count as their principal ancestral home. Clear rules would be needed for overlapping claims.
 
 
 
@@ -178,7 +182,7 @@ People could decide whether they support these arrangements and wish to join a c
 
 If a growing proportion of the long-established ancestral population comes to favour an ancestral nationalist arrangement at the nation-state level, experience with local and regional self-government could inform a proposal for national adoption. That would require a separate process of democratic consent and constitutional change. Local or regional autonomy could also remain a lasting solution where national adoption is not wanted or lacks sufficient support.
 
-If an ancestral arrangement is adopted nationally, citizenship based on minimal ancestry could be combined with a stricter national political boundary. One proposed option is to require at least 50% shared ancestry with the national group for national voting and representation. The reasoning is that someone at least half connected to the population has a substantial ancestral relationship and cannot simultaneously be majority-connected to another single group.
+If an ancestral arrangement is adopted nationally, citizenship based on rooted ancestry could be combined with a stricter national political boundary based on bloodline membership. One proposed option is to require at least 50% shared ancestry with the national group for national voting and representation. The reasoning is that someone at least half connected to the population has a substantial ancestral relationship and cannot simultaneously be majority-connected to another single group.
 
 A threshold that is above 50% would exclude people with exactly half their ancestry in the nation, despite their substantial connection. Therefore, a proposed 50% threshold is presented as a more pragmatic strict requirement.
 
@@ -230,6 +234,8 @@ A referendum among the historical ancestral population could establish whether i
 Boundaries may come under pressure to change as populations intermarry, migrate, assimilate or become more deeply rooted. New evidence may also show that an earlier definition was incomplete. Including additional groups can change what the nation is understood to be.
 
 The state would then protect a broader population with potentially different identities and preferences. This could weaken the original population’s self-determination and create internal disagreement between those favouring inclusion and those who regard expansion as abandoning the system’s purpose.
+
+Under rooted ancestry, groups that settle after the fixed date are not added automatically, but a democratic decision with broad consent could admit them, so membership can still change gradually by choice. The boundary could also become stricter, for example by moving the fixed date further back or applying blood nationalism more widely if support for it grows. A stricter rule should apply to political membership or to future claims. It should not remove citizenship from people who qualified under an earlier rule, because that would conflict with stable status and the avoidance of statelessness.
 
 
 

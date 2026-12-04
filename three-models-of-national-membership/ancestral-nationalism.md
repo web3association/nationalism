@@ -1,6 +1,14 @@
 # Ancestral nationalism
 
-Ancestral nationalism defines the nation through shared ancestry or lineage. Membership is something a person is born into rather than something fully acquired through citizenship, cultural adoption or political loyalty. The nation is closely connected to a people with a shared bloodline, historical origin or inherited identity. It may be understood as an extended kinship group in which descent is central to belonging. The argument for it as a pragmatic solution at the nation-state level is compelling for historical nation-states, because it protects the continuity of a people and, for a country changing from a civic system, is more practical nationally than stricter forms such as blood-and-soil nationalism. Local and regional choice is still needed alongside it.
+Ancestral nationalism defines the nation through shared ancestry or lineage. Membership is something a person is born into rather than something fully acquired through citizenship, cultural adoption or political loyalty. The term is used here as an umbrella for three forms that define the historical people in different ways: rooted ancestry, blood nationalism and blood-and-soil nationalism. The argument for it as a pragmatic solution at the nation-state level is compelling for historical nation-states, because it protects the continuity of a people and, in its rooted form, is more practical nationally for a country changing from a civic system than its stricter forms. Local and regional choice is still needed alongside it.
+
+
+
+## **Forms of ancestral nationalism**
+
+**Rooted ancestry** passes membership by descent from the people settled in the country on a fixed date, whatever their bloodline. **Blood nationalism** passes it by descent from the founding bloodline or bloodlines. **Blood-and-soil nationalism** requires both kinds of descent, and its stricter versions also require a person’s own lived connection to the homeland. Each is a valid way of defining membership, and they are ranked alongside milder membership rules in Related forms of nationalism and terminology.
+
+Where ancestral nationalism is recommended at the nation-state level, it means rooted ancestry unless stated otherwise. How the fixed date is chosen, and how it can later be moved, is set out in Descent-based membership: boundaries and contested cases.
 
 
 
@@ -46,7 +54,7 @@ The argument for separate thresholds is that legal belonging and political contr
 
 An ancestral model needs to determine:
 
-* Which historical population or populations define the nation.
+* Which form of ancestral nationalism is used, and which historical population or populations define the nation.
 * What qualifies as sufficient ancestral connection.
 * How mixed ancestry is handled.
 * How longstanding minority communities are treated.

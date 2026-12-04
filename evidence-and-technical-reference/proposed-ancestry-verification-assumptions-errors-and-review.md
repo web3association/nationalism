@@ -26,7 +26,9 @@ Those decisions are addressed in **Descent-based membership: boundaries and cont
 
 ## **Evidence sources**
 
-One potential suggested system could uses two broad forms of evidence. Documentary evidence can establish lineage, residence, family continuity and legal status. Genetic evidence can estimate biological ancestry and compare an individual with reference populations. Both of these evidence sources could be used together.
+A proposed system could use two broad forms of evidence. Documentary evidence can establish lineage, residence, family continuity and legal status. Genetic evidence can estimate biological ancestry and compare an individual with reference populations. Both could be used together.
+
+Which evidence leads depends on the membership rule. Rooted ancestry asks whether a person descends from someone resident on a fixed date, which birth, census and residence records can usually show, so most people could be verified from records alone. Genetic evidence would mainly be needed for bloodline thresholds, such as a stricter rule for national voting or local and regional membership, and where records are missing or disputed. The genetic methods below apply to those cases.
 
 
 
@@ -111,7 +113,7 @@ Without such rules, changes in evidence could make citizenship or political part
 
 ## **Routine individual testing**
 
-Once the panel exists, individuals could be compared with it. Autosomal SNP genotyping is the most scalable routine method because it is cheaper and easier to apply broadly than whole-genome sequencing. Higher-resolution testing could be reserved for reference-panel construction, research or difficult cases.
+Once the panel exists, people who need a bloodline result could be compared with it. Autosomal SNP genotyping is the most scalable routine method because it is cheaper and easier to apply broadly than whole-genome sequencing. Higher-resolution testing could be reserved for reference-panel construction, research or difficult cases.
 
 
 
@@ -211,7 +213,7 @@ A verified person might receive a credential recording the result. If the refere
 
 ## **Illustrative costs**
 
-A rough population-testing cost might be around $10 to $40 per person. For a population of ten million, that would amount to approximately $100 million to $400 million. The wider cost would also depend on:
+A rough population-testing cost might be around $10 to $40 per person. For a population of ten million, testing everyone would amount to approximately $100 million to $400 million. Under rooted ancestry, testing could be limited to people whose records are incomplete or who seek a bloodline-based status, so the total would be lower. The wider cost would also depend on:
 
 * Testing methods.
 * Population size.

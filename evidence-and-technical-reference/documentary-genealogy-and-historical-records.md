@@ -11,7 +11,7 @@ Official records and historical documents can help establish an individual’s l
 * Social endogamy.
 * Stable identity across generations.
 
-However, evidence that a family lived in a region for several generations does not necessarily establish that it shares the same genetic ancestry as the historical population. Documents may demonstrate rootedness in a country or culture without proving genetic purity, exclusive shared ancestry or the absence of admixture.
+However, evidence that a family lived in a region for several generations does not necessarily establish that it shares the same genetic ancestry as the historical population. Documents may demonstrate rootedness in a country or culture without proving genetic purity, exclusive shared ancestry or the absence of admixture. This matters for blood nationalism. Under rooted ancestry, which depends on descent from people living in the country on a fixed date, records of this kind are the main evidence.
 
 
 

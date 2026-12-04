@@ -77,7 +77,7 @@ Ancestral nationalism can permit temporary or long-term residence without granti
 
 ## **Why ancestral nationalism is more pragmatic nationally than stricter variants**
 
-At the nation-state level, ancestral nationalism is presented as the clearest term for preserving a historical population while retaining more flexibility than strict blood or blood-and-soil nationalism.
+At the nation-state level, ancestral nationalism in its rooted form is presented as the clearest way to preserve a historical population while retaining more flexibility than its strict blood and blood-and-soil forms.
 
 It occupies a middle position:
 
@@ -91,7 +91,7 @@ It can also incorporate cultural or territorial rootedness where these are consi
 
 **Historical complexity**
 
-Real nations do not always correspond to one biological bloodline. Founding populations may contain several groups. Long-settled minorities may have participated in national life for centuries and have no meaningful alternative homeland. Ancestral nationalism can recognise these complexities while retaining a descent-based understanding of the nation.
+Real nations do not always correspond to one biological bloodline. Founding populations may contain several groups. Long-settled minorities may have participated in national life for centuries and have no meaningful alternative homeland. Rooted ancestry can recognise these complexities while retaining a descent-based understanding of the nation.
 
 Blood nationalism is more precise where the objective is a particular biological lineage. Blood-and-soil nationalism is more precise where both descent and a formative connection to the homeland are essential.
 
@@ -114,7 +114,7 @@ Blood nationalism may be easier to envisage where those that will be excluded ha
 
 ## **A pragmatic starting point**
 
-For states previously organised on a civic basis, milder nativist or ancestral approaches may be more practical than strict blood nationalism. They could begin addressing demographic change without requiring membership to depend entirely on common blood.
+For states previously organised on a civic basis, milder nativist approaches or rooted ancestry may be more practical than strict blood nationalism. They could begin addressing demographic change without requiring membership to depend entirely on common blood.
 
 A proposed ancestral approach would allow existing citizens to remain unless the state can establish that they have stronger ancestral ties to another nation. This places the burden on the state rather than requiring every individual to prove inclusion in a narrowly defined biological group.
 

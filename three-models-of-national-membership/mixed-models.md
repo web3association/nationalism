@@ -33,7 +33,7 @@ A civic nationalist state could allow forms of ancestral or cultural self-organi
 * Federal arrangements.
 * Other recognised forms of self-government.
 
-These could allow historical groups to protect identity and culture without requiring the entire state to adopt ancestral membership. A group may pursue self-determination at several levels rather than rely on one national solution. This could be especially important where the historical population believes national politics no longer protects its preferred way of life. Some communities may choose a stricter form than ancestral nationalism, such as blood-and-soil nationalism.
+These could allow historical groups to protect identity and culture without requiring the entire state to adopt ancestral membership. A group may pursue self-determination at several levels rather than rely on one national solution. This could be especially important where the historical population believes national politics no longer protects its preferred way of life. Some communities may choose a stricter form of ancestral nationalism, such as blood-and-soil nationalism.
 
 
 

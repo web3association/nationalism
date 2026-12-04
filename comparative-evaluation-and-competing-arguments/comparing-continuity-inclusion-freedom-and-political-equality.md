@@ -195,7 +195,7 @@ The broader terminology includes approaches beyond the three principal models. T
 
 In a mild territorial form, nativism may treat people born and raised in the country as native, including children of immigrants. This can coexist with _jus soli_, although birthright citizenship is not inherently nativist.
 
-Stricter versions may require several generations of residence or at least a century of roots. The strictest versions approach ancestral, blood or blood-and-soil nationalism. Nativism can adopt cultural-preservation policies while slowing population change, but its flexibility makes it less precise about exactly what is preserved.
+Stricter versions may require several generations of residence or at least a century of roots. The strictest versions approach the forms of ancestral nationalism. Nativism can adopt cultural-preservation policies while slowing population change, but its flexibility makes it less precise about exactly what is preserved.
 
 
 
@@ -217,9 +217,9 @@ Where biological descent is the principal concern, blood nationalism provides on
 
 
 
-**Ancestral nationalism**
+**Rooted ancestry**
 
-Ancestral nationalism can include more than one historically rooted population. Its broadest interpretation may recognise groups that have participated in the nation’s formation or development over centuries without sharing the majority’s bloodline. This can reduce permanent exclusion and statelessness compared with strict blood nationalism.
+Because it counts everyone settled in the country on a fixed date, rooted ancestry can include more than one historically rooted population. It may recognise groups that have participated in the nation’s formation or development over centuries without sharing the majority’s bloodline. This can reduce permanent exclusion and statelessness compared with strict blood nationalism.
 
 
 

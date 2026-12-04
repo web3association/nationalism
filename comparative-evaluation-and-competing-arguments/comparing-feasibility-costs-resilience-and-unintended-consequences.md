@@ -55,7 +55,7 @@ Preservation requires continuing decisions about which practices count as accept
 
 ## **Ancestral verification costs**
 
-Ancestral nationalism can require a substantial initial administrative effort. The system needs to define the population, establish evidence standards and resolve uncertain cases. Questions arise around:
+Ancestral nationalism can require a substantial initial administrative effort, although less under rooted ancestry, which relies mainly on existing birth, census and residence records, than under bloodline thresholds that need genetic evidence. The system needs to define the population, establish evidence standards and resolve uncertain cases. Questions arise around:
 
 * Mixed ancestry.
 * Disputed lineage.

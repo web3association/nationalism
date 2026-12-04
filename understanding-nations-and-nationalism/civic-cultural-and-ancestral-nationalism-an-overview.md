@@ -38,7 +38,7 @@ Its national identity is partially flexible. New members are generally expected 
 
 ## **Ancestral nationalism**
 
-Ancestral nationalism defines the nation through continuity with a distinct historical people, including shared ancestry and lineage.
+Ancestral nationalism defines the nation through continuity with a distinct historical people, including shared ancestry and lineage. It is used here as an umbrella for rooted ancestry, blood nationalism and blood-and-soil nationalism, which differ in how strictly descent is defined.
 
 It prioritises people continuity, seeking to preserve the long-established ancestral population associated with the nation. This is often understood as the basis for preserving its culture and political inheritance as well.
 

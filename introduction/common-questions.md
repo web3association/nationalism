@@ -1,8 +1,10 @@
+---
+description: >-
+  Short answers to the questions most often raised, with links to the full
+  explanations.
+---
+
 # Common questions
-
-Short answers to the questions most often raised, with links to the full explanations.
-
-
 
 ## **What is nationalism?**
 

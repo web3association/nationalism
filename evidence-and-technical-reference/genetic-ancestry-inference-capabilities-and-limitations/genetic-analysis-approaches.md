@@ -1,3 +1,9 @@
+---
+description: >-
+  The main methods for analysing genetic ancestry, from relative matching and
+  single-line tracing to population comparison.
+---
+
 # Genetic analysis approaches
 
 Once genetic data have been collected, statistical, computational and comparative methods can be used to interpret them. Different methods address different questions. Some examine close relationships. Others investigate population similarity, historical admixture or demographic history.

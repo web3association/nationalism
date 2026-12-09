@@ -1,3 +1,9 @@
+---
+description: >-
+  How self-determination claims can be assessed and powers granted gradually,
+  with safeguards against opportunistic claims.
+---
+
 # Applying self-determination: powers, procedures and safeguards
 
 Self-determination can range from communities organising their own affairs to groups exercising recognised political or territorial authority. The appropriate arrangement depends on:

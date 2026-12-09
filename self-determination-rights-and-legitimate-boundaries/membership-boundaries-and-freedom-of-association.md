@@ -1,3 +1,9 @@
+---
+description: >-
+  How boundaries and freedom of association work in households, groups and
+  organisations, and how they apply to nation-states.
+---
+
 # Membership boundaries and freedom of association
 
 Boundaries, association, disassociation and exclusion help explain how groups preserve their character, function effectively and respond to changing circumstances.

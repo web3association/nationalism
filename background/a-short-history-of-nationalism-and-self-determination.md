@@ -1,3 +1,9 @@
+---
+description: >-
+  How ideas of nationhood and self-determination developed, from popular
+  sovereignty to international law, devolution and autonomy.
+---
+
 # A short history of nationalism and self-determination
 
 The ideas in this resource draw on more than two centuries of thinking about nations and self-determination. This page outlines the history of those ideas, rather than the history of particular nations.

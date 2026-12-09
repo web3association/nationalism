@@ -1,3 +1,9 @@
+---
+description: >-
+  How differences between populations can affect cohesion, conflict and trust in
+  institutions.
+---
+
 # Social cohesion, conflict and institutional trust
 
 Populations can differ in many ways. Some differences may create a higher likelihood of disputes or conflict. Others may be less disruptive but still affect whether people want to live together.

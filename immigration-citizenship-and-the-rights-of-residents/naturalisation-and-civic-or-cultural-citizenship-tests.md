@@ -1,3 +1,9 @@
+---
+description: >-
+  How naturalisation can work under civic and cultural nationalism, including
+  language, civic knowledge and residence requirements.
+---
+
 # Naturalisation and civic or cultural citizenship tests
 
 Civic and cultural nationalism can both provide routes through which people from outside the historical population become citizens. These routes may require several years of residence followed by tests or assessments. The principal difference is whether the assessment concerns civic knowledge and commitment alone or also requires cultural assimilation.

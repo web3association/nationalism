@@ -1,3 +1,9 @@
+---
+description: >-
+  The main ways genetic data is collected, from SNP genotyping and whole-genome
+  sequencing to Y-chromosome and mitochondrial tests.
+---
+
 # Genetic data collection methods
 
 Genetic data collection methods measure DNA and produce markers or sequences. These laboratory methods provide the raw information used by later ancestry, lineage and kinship analyses.

@@ -1,3 +1,9 @@
+---
+description: >-
+  What direct democracy adds to decisions about national membership, and who
+  should take part in them.
+---
+
 # Direct democracy and decisions about the nation
 
 Most political decisions concern how a nation is governed. Others concern who belongs to the nation and who has the power to govern it. This distinction provides a useful starting point for deciding when to use direct democracy.

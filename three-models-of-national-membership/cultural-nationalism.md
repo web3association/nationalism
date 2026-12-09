@@ -1,3 +1,9 @@
+---
+description: >-
+  How cultural nationalism centres the nation on shared culture, and what
+  conditional inclusion means for citizenship and voting.
+---
+
 # Cultural nationalism
 
 Cultural nationalism centres the nation on shared culture. This may include language, traditions, religion, customs, heritage, historical memory and social norms. It emphasises a common way of life rather than ancestry alone. People may belong if they adopt or participate in the dominant culture, even where they do not share the majority population’s descent.

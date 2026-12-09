@@ -1,3 +1,9 @@
+---
+description: >-
+  The criteria for evaluating civic, cultural and ancestral nationalism,
+  starting from the objective each is meant to serve.
+---
+
 # How should nationalist models be evaluated?
 
 Civic, cultural and ancestral nationalism offer different answers to what constitutes a nation, who belongs to it and what its political institutions should preserve. Their suitability depends on the objectives of the society considering them.

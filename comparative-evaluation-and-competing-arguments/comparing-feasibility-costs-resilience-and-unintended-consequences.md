@@ -1,3 +1,9 @@
+---
+description: >-
+  How civic, cultural and ancestral nationalism compare on administrative
+  feasibility, costs, resilience and unintended consequences.
+---
+
 # Comparing feasibility, costs, resilience and unintended consequences
 
 Membership principles need institutions capable of applying them. The practical comparison therefore concerns administration, testing, political incentives, demographic control, economic effects and transition risks.

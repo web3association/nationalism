@@ -1,3 +1,9 @@
+---
+description: >-
+  How civic, cultural and ancestral nationalism compare on continuity,
+  inclusion, individual freedom and political equality.
+---
+
 # Comparing continuity, inclusion, freedom and political equality
 
 The principal difference between civic, cultural and ancestral nationalism concerns the basis of national membership. That difference affects how each model approaches historical continuity, political equality and the inclusion of outsiders.

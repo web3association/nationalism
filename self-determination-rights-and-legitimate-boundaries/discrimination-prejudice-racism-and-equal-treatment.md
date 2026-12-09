@@ -1,3 +1,9 @@
+---
+description: >-
+  How discrimination, prejudice and racism are defined, and where preference
+  becomes harmful discrimination.
+---
+
 # Discrimination, prejudice, racism and equal treatment
 
 Understanding discrimination, prejudice and racism requires distinguishing their meanings and the contexts in which they are applied. The question considered here is whether some applications are fair and reasonable and where they become harmful or unjust.

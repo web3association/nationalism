@@ -1,3 +1,9 @@
+---
+description: >-
+  How liberalism's central commitments relate to nationalism, and the main
+  critiques each makes of the other.
+---
+
 # Liberalism, nationalism and the critiques
 
 Liberalism is one of the dominant political ideologies of the modern world. Its forms include classical, social, egalitarian and neoliberal traditions. Although they differ, they generally share commitments to individual moral worth, legal equality, basic rights and government by consent.

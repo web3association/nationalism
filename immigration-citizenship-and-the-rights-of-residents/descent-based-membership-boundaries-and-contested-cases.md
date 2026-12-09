@@ -1,3 +1,9 @@
+---
+description: >-
+  How descent-based membership could set its boundaries, and the problems with
+  very strict or very low thresholds.
+---
+
 # Descent-based membership: boundaries and contested cases
 
 Ancestral membership boundaries determine who belongs to the nation and who can receive citizenship, vote or become a national representative. The boundary is therefore central to ancestral nationalism. It must define the historical population, decide whether membership follows a fixed date, a bloodline or both, and address mixed ancestry, incomplete evidence and existing citizenship.

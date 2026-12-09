@@ -1,3 +1,9 @@
+---
+description: >-
+  How assimilation, integration and multiculturalism differ, and the assumptions
+  each makes about newcomers and the existing culture.
+---
+
 # Assimilation, integration and multiculturalism
 
 Countries take different approaches to how people from different backgrounds should live together. Some have been experimenting with becoming more multicultural. Others have preferred to remain more monocultural and homogeneous.

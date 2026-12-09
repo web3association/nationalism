@@ -1,3 +1,9 @@
+---
+description: >-
+  How civic, cultural and ancestral approaches would distribute constitutional
+  authority and political power.
+---
+
 # Constitutional authority and the distribution of political power
 
 Government decisions vary in their significance for a nation’s interests, identity and continuity. Some mainly affect day-to-day administration. Others determine who belongs to the political community, who holds authority and how future decisions will be made. Sovereign and constitutional decisions are particularly important because they shape the nation-state’s future decision-making power.

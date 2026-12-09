@@ -1,3 +1,9 @@
+---
+description: >-
+  How universalist and particularist, individualist and communitarian views
+  shape the balance between individual rights and collective interests.
+---
+
 # Individual rights and collective interests
 
 Political systems rarely satisfy all preferences and values equally. They involve trade-offs, including whether to prioritise individuals or collectives when their interests conflict. The comparisons below focus on national political systems, but they can also apply at regional and local levels. Different approaches may be adopted for different population groupings.

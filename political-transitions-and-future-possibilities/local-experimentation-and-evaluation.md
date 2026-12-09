@@ -1,3 +1,9 @@
+---
+description: >-
+  How local experiments could test civic, cultural and ancestral arrangements
+  before wider change, and how to evaluate them.
+---
+
 # Local experimentation and evaluation
 
 National political transformation involves legal barriers, institutional resistance, financial costs and the need for broad public support. Local and regional experiments may therefore be more realistic in the short term. They allow communities to test institutions, observe outcomes and revise arrangements. Wider adoption may follow, but it is not the only purpose. Local and regional arrangements are also a lasting way for people with different preferences to live as they choose.

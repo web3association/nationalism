@@ -1,3 +1,9 @@
+---
+description: >-
+  What genetic testing can and cannot establish about ancestry, including the
+  role and accuracy of reference panels.
+---
+
 # Genetic ancestry inference: capabilities and limitations
 
 Genetic testing has two principal proposed roles in ancestral verification. The first is examining direct lineage and family relationships. This can help verify descent and compare genetic findings with documentary evidence. The second is comparing an individual’s genetic markers with a reference population to estimate ancestral connections. These are related but distinct tasks.

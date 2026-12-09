@@ -1,3 +1,9 @@
+---
+description: >-
+  How credential-based digital identity could support local consultation and
+  remote participation, and why identity is not secure voting.
+---
+
 # Digital identity, consultation and democratic participation
 
 Local and regional communities provide opportunities to test digital identity and democratic participation systems. These systems could reduce administrative costs, make consultation more accessible and allow people to prove eligibility without repeatedly disclosing personal information. They may also provide foundations for wider institutional reform.

@@ -1,3 +1,9 @@
+---
+description: >-
+  How budgets, taxation, economic, housing and labour policy distribute public
+  resources and service capacity.
+---
+
 # Public resources, economic policy and service capacity
 
 Distributional decisions determine how wealth, land, employment, housing and public services are allocated. They can create disputes because they determine:

@@ -1,3 +1,9 @@
+---
+description: >-
+  The options for immigration policy, from none to high, and the difference
+  between temporary migration and permanent settlement.
+---
+
 # Immigration policy: scale, selection and duration
 
 Immigration policy determines who may enter a country, for what purpose, in what numbers and for how long. These decisions are related to national identity and citizenship, but they are not identical.

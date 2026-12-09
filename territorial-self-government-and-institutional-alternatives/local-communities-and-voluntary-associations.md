@@ -1,3 +1,9 @@
+---
+description: >-
+  How voluntary associations, community land trusts and new settlements let
+  communities shape their own local life.
+---
+
 # Local communities and voluntary associations
 
 Local communities allow people with shared preferences to live near one another, maintain institutions and coordinate their affairs without necessarily acquiring public authority. They may be informal, based on collective ownership or supported by particular legal arrangements. The central distinction is between organising a community’s own affairs and governing everyone within a territory.

@@ -1,3 +1,9 @@
+---
+description: >-
+  How immigration, emigration, births, deaths and intermarriage change a
+  nation's population, and why that change is hard to control.
+---
+
 # Demographic change: migration, births, deaths and intermarriage
 
 Each nation-state may contain one or multiple ancestral groups. It may also include people from the same ancestral group who came from different countries and have different cultures.

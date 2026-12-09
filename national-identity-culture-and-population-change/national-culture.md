@@ -1,3 +1,9 @@
+---
+description: >-
+  The beliefs, values, institutions, language, customs and symbols that make up
+  a national culture.
+---
+
 # National culture
 
 National culture covers a wide range of beliefs, practices, institutions and forms of expression. The following catalogue is not exhaustive. Its purpose is to show the different cultural aspects that a population may want to preserve and protect.

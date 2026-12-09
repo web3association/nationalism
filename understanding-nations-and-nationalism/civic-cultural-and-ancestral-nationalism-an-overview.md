@@ -1,3 +1,9 @@
+---
+description: >-
+  An overview of the three forms of nationalism used throughout, and how they
+  relate to multiracial and multicultural societies.
+---
+
 # Civic, cultural and ancestral nationalism: an overview
 
 Three distinct forms of nationalism are used throughout this analysis: civic nationalism, cultural nationalism and ancestral nationalism. Each defines the nation differently and prioritises a different form of continuity.

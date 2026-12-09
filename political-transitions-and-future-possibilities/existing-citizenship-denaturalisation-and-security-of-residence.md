@@ -1,3 +1,9 @@
+---
+description: >-
+  Whether and when existing citizenship could change, the case against
+  denaturalisation and the security of current residents.
+---
+
 # Existing citizenship, denaturalisation and security of residence
 
 Changing future admission rules is different from changing the status of people already living in a country. Existing citizens and long-term residents have established legal positions, family relationships and expectations. A transition between political systems therefore needs to consider not only the preferred future membership rule but also how existing arrangements will be handled.

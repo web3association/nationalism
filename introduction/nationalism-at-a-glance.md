@@ -1,3 +1,9 @@
+---
+description: >-
+  The central argument: every nation-state must decide who belongs, what to
+  preserve and how to govern itself, and each nation should make that choice.
+---
+
 # Nationalism at a glance
 
 Nationalism holds that a nation should form its own political community and have collective self-determination. Every nation-state therefore has to decide who belongs to it, what it wants to preserve and how it governs its own future. This page sets out the argument in brief.

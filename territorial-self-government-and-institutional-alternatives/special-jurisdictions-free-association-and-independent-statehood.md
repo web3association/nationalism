@@ -1,3 +1,9 @@
+---
+description: >-
+  The options from special economic zones and charter cities to free association
+  and full independence.
+---
+
 # Special jurisdictions, free association and independent statehood
 
 Beyond local communities and ordinary regional government, states can create territories with special economic, legal or administrative arrangements. Some primarily support investment and economic experimentation. Others provide broader political autonomy. At the furthest end of the spectrum are freely associated and fully sovereign states.

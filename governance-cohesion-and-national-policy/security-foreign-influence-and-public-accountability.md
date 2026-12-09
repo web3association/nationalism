@@ -1,3 +1,9 @@
+---
+description: >-
+  How defence, policing, border security, diplomacy and foreign ownership relate
+  to national self-government and accountability.
+---
+
 # Security, foreign influence and public accountability
 
 Security-sensitive decisions affect the independence, safety and survival of the state. They concern:

@@ -1,3 +1,9 @@
+---
+description: >-
+  How related terms such as ethno-nationalism, nativism and blood-and-soil
+  nationalism compare, ordered from mildest to strictest.
+---
+
 # Related forms of nationalism and terminology
 
 Civic, cultural and ancestral nationalism are not the only forms of nationalism.

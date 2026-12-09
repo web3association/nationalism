@@ -1,3 +1,9 @@
+---
+description: >-
+  How a nation could change its constitutional model with consent, gradually and
+  with democratic legitimacy.
+---
+
 # Constitutional change, consent and democratic legitimacy
 
 Political systems are difficult to change because they determine who holds power, who belongs to the political community and how collective decisions are made. Over time, a system becomes embedded in laws. institutions, education, public expectations and personal identity. Even where people believe another arrangement would be better, changing the existing system can therefore be slow, contested and complex.

@@ -1,3 +1,9 @@
+---
+description: >-
+  How genetic and genealogical data should be collected, accessed, stored and
+  kept separate, and the consent and privacy issues involved.
+---
+
 # Sensitive data, consent and privacy
 
 Genetic and genealogical information can reveal details not only about the person tested but also about relatives and wider family relationships. A verification system using such data therefore requires clear governance. Privacy protections affect public confidence, the risk of misuse and whether information gathered for one purpose is used for another.

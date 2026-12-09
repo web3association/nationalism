@@ -1,3 +1,9 @@
+---
+description: >-
+  How civic nationalism defines the nation by citizenship, values and
+  institutions, and what it means for membership and voting.
+---
+
 # Civic nationalism
 
 Civic nationalism defines the nation through citizenship, political values, laws and institutions. Belonging comes from commitment to the state and its principles rather than ancestry or cultural background.

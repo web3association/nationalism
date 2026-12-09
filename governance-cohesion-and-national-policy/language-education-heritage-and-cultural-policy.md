@@ -1,3 +1,9 @@
+---
+description: >-
+  How language, education, heritage, religion and media policy shape national
+  identity, and who should decide them.
+---
+
 # Language, education, heritage and cultural policy
 
 Identity-forming decisions influence how a nation understands itself and what it passes to future generations. They concern:

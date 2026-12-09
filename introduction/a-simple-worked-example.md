@@ -1,3 +1,9 @@
+---
+description: >-
+  One fictional region followed through civic, cultural and ancestral
+  nationalism, and a mixed approach.
+---
+
 # A simple worked example
 
 This example follows one fictional region through the three forms of nationalism. It shows how each answers the same questions differently, rather than recommending one.

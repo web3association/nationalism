@@ -1,3 +1,9 @@
+---
+description: >-
+  Why self-determination matters, which groups it should protect and the limits
+  that apply to it.
+---
+
 # Self-determination: principles, scope and limits
 
 Self-determination concerns a population’s political status and its ability to make collective decisions and control its future.

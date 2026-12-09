@@ -1,3 +1,9 @@
+---
+description: >-
+  When each form of nationalism is most suitable, and how mixed models can
+  combine elements of more than one.
+---
+
 # Context-dependent conclusions and mixed-model alternatives
 
 No single nationalist model is presented as equally suitable for every society. The appropriate arrangement depends on historical circumstances, the population’s priorities and the practical consequences of membership rules. The central distinction is between societies prioritising political openness, those prioritising culture and those prioritising ancestral continuity.

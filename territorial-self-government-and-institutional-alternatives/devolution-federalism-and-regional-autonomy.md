@@ -1,3 +1,9 @@
+---
+description: >-
+  How autonomous regions, federalism and devolution let different communities
+  govern themselves within one state.
+---
+
 # Devolution, federalism and regional autonomy
 
 Local and regional self-government can provide more substantial authority than private associations while remaining within an existing state. These arrangements allow territories to make some decisions independently rather than relying entirely on the national government. They can protect cultural or ancestral continuity, accommodate different preferences and support institutional experimentation.

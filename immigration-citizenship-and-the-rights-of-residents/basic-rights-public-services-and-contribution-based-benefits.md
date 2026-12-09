@@ -1,3 +1,9 @@
+---
+description: >-
+  The minimum rights every resident keeps, and the options for equal or
+  reciprocal access to public services and benefits.
+---
+
 # Basic rights, public services and contribution-based benefits
 
 Countries may benefit from migration because of labour shortages, skills gaps or demographic pressures. They may also admit migrants because of historical relationships or collective preferences.

@@ -1,3 +1,9 @@
+---
+description: >-
+  The difference between nations, states and nation-states, and what national
+  self-determination and membership mean.
+---
+
 # Nations, states and nation-states
 
 Nationalism is an ideology or political movement that holds that a nation should form its own political community and have collective self-determination.

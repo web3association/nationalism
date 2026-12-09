@@ -1,3 +1,9 @@
+---
+description: >-
+  How ancestral nationalism defines the nation by shared ancestry, and what it
+  means for membership, citizenship and voting.
+---
+
 # Ancestral nationalism
 
 Ancestral nationalism defines the nation through shared ancestry or lineage. Membership is something a person is born into rather than something fully acquired through citizenship, cultural adoption or political loyalty. The term is used here as an umbrella for three forms that define the historical people in different ways: rooted ancestry, blood nationalism and blood-and-soil nationalism. The argument for it as a pragmatic solution at the nation-state level is compelling for historical nation-states, because it protects the continuity of a people and, in its rooted form, is more practical nationally for a country changing from a civic system than its stricter forms. Local and regional choice is still needed alongside it.

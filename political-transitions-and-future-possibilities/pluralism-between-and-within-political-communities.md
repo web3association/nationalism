@@ -1,3 +1,9 @@
+---
+description: >-
+  Why different communities may choose different foundations for national life,
+  and the problem with one compulsory model.
+---
+
 # Pluralism between and within political communities
 
 The future of nation-states need not involve one form of nationalism replacing all others. Different societies may prefer different combinations of civic institutions, cultural identity and ancestral continuity. A wider range of arrangements could allow people and communities to govern themselves according to their priorities. The principle is that nobody needs to be oppressed by someone else’s preference about how the nation is defined.

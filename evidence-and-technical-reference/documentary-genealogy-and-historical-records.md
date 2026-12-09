@@ -1,3 +1,9 @@
+---
+description: >-
+  How civil registration, censuses, local registers and church records can help
+  establish ancestry, and where coverage is limited.
+---
+
 # Documentary genealogy and historical records
 
 Official records and historical documents can help establish an individual’s lineage and the length of a family’s connection to a locality, region or nation-state. They can provide evidence of:

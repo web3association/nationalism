@@ -1,3 +1,9 @@
+---
+description: >-
+  How ancestry, genetics, heritage, culture and ethnicity contribute to group
+  identity, and concerns about dilution and replacement.
+---
+
 # Ancestry, genetics, heritage and cultural identity
 
 Ancestry, genetics, heritage and culture can all be important parts of a group’s identity. Some nations may want to protect and preserve these differences. Nationalism can provide a political solution intended to achieve that outcome.

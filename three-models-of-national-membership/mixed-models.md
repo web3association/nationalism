@@ -1,3 +1,9 @@
+---
+description: >-
+  How nations can combine elements of civic, cultural and ancestral membership
+  with different immigration policies.
+---
+
 # Mixed models
 
 A nation-state does not have to adopt a wholly civic, cultural or ancestral approach. It can combine different membership principles, cultural expectations and territorial arrangements. Political membership, immigration levels, residence rights and cultural policies are related but separate choices.

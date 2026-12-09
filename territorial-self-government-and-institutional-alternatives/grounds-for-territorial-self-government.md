@@ -1,3 +1,9 @@
+---
+description: >-
+  When territorial self-government can be justified, weighed against the case
+  for freedom of movement.
+---
+
 # Grounds for territorial self-government
 
 Groups have stronger claims to self-government when they form enduring historical or territorial communities and have substantial interests in preserving their identity, culture, institutions or way of life. However, three questions should be distinguished:

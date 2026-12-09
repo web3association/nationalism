@@ -1,3 +1,9 @@
+---
+description: >-
+  The assumptions, sources of error and review processes behind any proposed
+  system for verifying ancestry.
+---
+
 # Proposed ancestry verification: assumptions, errors and review
 
 Once membership boundaries have been defined, a verification process would be needed to apply them. The proposed process would determine whether an individual has sufficient ancestral ties for:

@@ -1,3 +1,9 @@
+---
+description: >-
+  How residence, citizenship and national belonging differ, and what each form
+  of membership would grant.
+---
+
 # Residence, citizenship and national belonging
 
 Residence, citizenship and national belonging describe related but different relationships with a country. A person may live and work in a state without being a citizen. They may possess citizenship without being widely accepted as part of the historical nation. They may also participate extensively in national life while remaining a long-term non-citizen resident. These distinctions matter when deciding what rights and expectations should accompany different forms of membership.

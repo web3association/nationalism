@@ -1,3 +1,9 @@
+---
+description: >-
+  How to recognise outward and inward oppression, and how dissent and minorities
+  can be protected within communities.
+---
+
 # Oppression, internal dissent and minority protection
 
 Oppression concerns the unjust or cruel use of authority and power. Different definitions emphasise unfair treatment, restricted freedom or the denial of opportunities. Examples include:

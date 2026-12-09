@@ -1,3 +1,9 @@
+---
+description: >-
+  Who should vote in national and local elections, how residents can be
+  represented and who may hold public office.
+---
+
 # Voting, representation and eligibility for public office
 
 Political participation determines who can influence national leadership, laws and long-term priorities. Three related questions need to be considered:

@@ -1,3 +1,9 @@
+---
+description: >-
+  Why culture changes, how it is passed on between generations and how
+  continuity can be balanced with adaptation.
+---
+
 # Cultural continuity, transmission and change
 
 Culture is a shared and learned system of meanings, values, norms, symbols and practices. It helps people understand the world and organise their lives. It is transmitted between generations, but it also evolves over time.

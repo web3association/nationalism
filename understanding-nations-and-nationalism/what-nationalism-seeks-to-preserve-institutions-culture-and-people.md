@@ -1,3 +1,9 @@
+---
+description: >-
+  What nationalism may seek to preserve, institutions, culture or people, and
+  the limits of preservation.
+---
+
 # What nationalism seeks to preserve: institutions, culture and people
 
 What nationalism seeks to preserve depends on how the nation is defined. Different forms of nationalism prioritise different kinds of continuity. These can be grouped into civic-state continuity, cultural continuity and people continuity.

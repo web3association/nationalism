@@ -12,7 +12,7 @@ A civic nation is generally built around constitutional government, equal citize
 
 
 
-## **Principal objective**
+## Principal objective
 
 The goal is to build and maintain a unified political community based on:
 
@@ -21,11 +21,11 @@ The goal is to build and maintain a unified political community based on:
 * Loyalty to common laws.
 * Loyalty to common institutions.
 
-Anyone from any ancestral background or culture may become a member if they accept the country’s laws and civic values. Civic nationalism seeks unity by emphasising what citizens share politically rather than what distinguishes them culturally or ancestrally.
+Anyone from any ancestral background or culture may become a member if they accept the country's laws and civic values. Civic nationalism seeks unity by emphasising what citizens share politically rather than what distinguishes them culturally or ancestrally.
 
 
 
-## **Inclusive membership**
+## Inclusive membership
 
 Civic nationalism is inclusive in principle. People from different ancestral, racial, linguistic or religious backgrounds can become members by accepting the shared political framework.
 
@@ -33,15 +33,15 @@ It is therefore more open to immigrants, outsiders and minority groups than nati
 
 
 
-## **Flexible national identity**
+## Flexible national identity
 
 Because membership is based on citizenship and political values, national identity and culture can change over time. New groups may influence public values, cultural life and understandings of national identity. Civic identity is also commonly combined with expectations involving language, history and public culture.
 
 
 
-## **Citizenship**
+## Citizenship
 
-Citizenship may be granted to people who accept the state’s laws, institutions and political values. Eligible people may include:
+Citizenship may be granted to people who accept the state's laws, institutions and political values. Eligible people may include:
 
 * People born in the country.
 * Immigrants who naturalise.
@@ -51,19 +51,19 @@ Membership is acquired through commitment, participation and legal recognition r
 
 
 
-## **Voting**
+## Voting
 
 Voting power is given equally to citizens who meet the applicable eligibility requirements. Their political status does not depend on ancestry or cultural background. The underlying principle is that citizens are equal members of the political community.
 
 
 
-## **Representation and public office**
+## Representation and public office
 
 Representation is based on citizenship rather than ancestry. Citizens may become representatives if they meet requirements such as age, residence or electoral eligibility. Representatives derive legitimacy from the support of citizens, not membership of a particular ancestral group.
 
 
 
-## **Summary of advantages and disadvantages**
+## Summary of advantages and disadvantages
 
 The following summarises the advantages and disadvantages identified in this analysis. Detailed comparisons appear in the **Comparative evaluation and competing arguments** section.
 
@@ -71,28 +71,28 @@ The following summarises the advantages and disadvantages identified in this ana
 
 **Advantages**
 
-* **Adaptability in mixed societies** - Provides a shared political identity where no single ancestral or cultural identity dominates.
-* **Simple membership principles** - Citizenship can be based on laws, institutions and civic responsibilities without requiring ancestry verification or a comprehensive assessment of cultural assimilation.
-* **Comparatively inexpensive administration** - Standardised language and civic-knowledge tests can make naturalisation relatively predictable and cost-effective.
-* **Global talent attraction** - Broadly inclusive membership and a path to equal citizenship can attract global talent seeking lasting belonging.
-* **Migrant security and retention** - Secure residence and citizenship can encourage migrants to stay and invest, but that can also mean retaining those with lower economic contributions or limited integration.
+* **Adaptability in mixed societies:** Provides a shared political identity where no single ancestral or cultural identity dominates.
+* **Simple membership principles:** Citizenship can be based on laws, institutions and civic responsibilities without requiring ancestry verification or a comprehensive assessment of cultural assimilation.
+* **Comparatively inexpensive administration:** Standardised language and civic-knowledge tests can make naturalisation relatively predictable and cost-effective.
+* **Global talent attraction:** Broadly inclusive membership and a path to equal citizenship can attract global talent seeking lasting belonging.
+* **Migrant security and retention:** Secure residence and citizenship can encourage migrants to stay and invest, but that can also mean retaining those with lower economic contributions or limited integration.
 
 
 
 **Disadvantages and risks**
 
-* **Limited protection for ancestral continuity** - Open membership can reduce the historical population’s demographic share and over the long-term this could contribute to the loss of distinct populations and global diversity.
-* **Cultural change and parallel societies** - Equal legal membership does not guarantee cultural assimilation. Communities may remain socially separate or gradually reshape the historical culture.
-* **Demographic change and self-determination** - Once newcomers become citizens and voters, the historical population may find it harder to retain political control or reverse earlier membership decisions.
-* **Unequal effects between countries** - States receiving substantial migration may experience greater changes to identity and culture than states receiving little migration.
-* **Inherited-characteristic concerns** - Dysgenic effects on average population behaviours and intelligence could become a problem due to factors such as migration and intermixing.
-* **Government incentives and strategic naturalisation** - Governments may reshape the electorate through admission policy, while applicants may seek citizenship mainly for passports, benefits, security or political influence.
-* **Foreign influence and crisis resilience** - Transnational loyalties or weak cohesion may become more consequential during economic, diplomatic or security crises.
-* **Weaker emotional attachment** - A nation defined mainly through institutions and political values may generate less attachment than one grounded in shared culture or ancestry.
+* **Limited protection for ancestral continuity:** Open membership can reduce the historical population's demographic share and over the long-term this could contribute to the loss of distinct populations and global diversity.
+* **Cultural change and parallel societies:** Equal legal membership does not guarantee cultural assimilation. Communities may remain socially separate or gradually reshape the historical culture.
+* **Demographic change and self-determination:** Once newcomers become citizens and voters, the historical population may find it harder to retain political control or reverse earlier membership decisions.
+* **Unequal effects between countries:** States receiving substantial migration may experience greater changes to identity and culture than states receiving little migration.
+* **Inherited-characteristic concerns:** Dysgenic effects on average population behaviours and intelligence could become a problem due to factors such as migration and intermixing.
+* **Government incentives and strategic naturalisation:** Governments may reshape the electorate through admission policy, while applicants may seek citizenship mainly for passports, benefits, security or political influence.
+* **Foreign influence and crisis resilience:** Transnational loyalties or weak cohesion may become more consequential during economic, diplomatic or security crises.
+* **Weaker emotional attachment:** A nation defined mainly through institutions and political values may generate less attachment than one grounded in shared culture or ancestry.
 
 
 
-## **Questions for evaluation**
+## Questions for evaluation
 
 The model raises questions about:
 

@@ -10,7 +10,7 @@ Genetic and genealogical information can reveal details not only about the perso
 
 
 
-## **What information is collected?**
+## What information is collected?
 
 The system needs to define the data required for its stated purpose. Potential material includes:
 
@@ -27,7 +27,7 @@ The rules should make clear what is collected and how it is used.
 
 
 
-## **Access**
+## Access
 
 There should be defined limits on who can access raw data, supporting records and results. The system must distinguish between the information needed for:
 
@@ -41,7 +41,7 @@ Access to a credential need not automatically require access to all underlying i
 
 
 
-## **Storage and retention**
+## Storage and retention
 
 Rules are needed for:
 
@@ -55,7 +55,7 @@ People should understand whether they can request deletion or limitations on pro
 
 
 
-## **Separation from other databases**
+## Separation from other databases
 
 Separating from unrelated medical, policing and commercial databases can help with creating a safer model. Combining them could create risks of:
 
@@ -68,7 +68,7 @@ Separating from unrelated medical, policing and commercial databases can help wi
 
 
 
-## **Secondary uses**
+## Secondary uses
 
 Information gathered for ancestry verification may also be useful for healthcare, family-history research or other purposes. However, those uses are separate from the original membership assessment.
 
@@ -76,7 +76,7 @@ Secondary use should require explicit legal authorisation and strong oversight. 
 
 
 
-## **Public health opportunities and governance**
+## Public health opportunities and governance
 
 Population testing could support health screening alongside ancestry analysis. Possible benefits include information about disease risk, medication response, carrier status and inherited conditions.
 
@@ -84,13 +84,13 @@ Those opportunities do not remove the need for rules about how medical findings 
 
 
 
-## **Commercial collaboration**
+## Commercial collaboration
 
 Using data from existing companies introduces additional questions. A company may have collected samples under terms that restrict sharing or reuse. Collaboration therefore depends on privacy commitments and legal agreements, not only technical access. A state cannot assume that a commercially developed panel is freely available for a different purpose.
 
 
 
-## **Digital credentials**
+## Digital credentials
 
 Credentials could reduce the need to repeatedly disclose underlying personal information. For example, someone might prove that an authorised body verified a status without showing every supporting document. However, credentials still require:
 
@@ -105,13 +105,13 @@ Their privacy benefits depend on implementation rather than following automatica
 
 
 
-## **Genetic information and family privacy**
+## Genetic information and family privacy
 
 Genetic information can disclose relationships or characteristics involving relatives who were not the direct applicant. This makes it unusually sensitive. The effects of disclosure extend beyond an ordinary administrative record concerning only one person. Data governance therefore needs to recognise the wider family implications of testing and storage.
 
 
 
-## **Changing results**
+## Changing results
 
 Reference-panel updates can alter ancestry estimates. This creates questions about:
 
@@ -125,12 +125,12 @@ Stable administrative procedures are important because evidence changes may othe
 
 
 
-## **Independent review**
+## Independent review
 
 Appeals and oversight should cover not only membership outcomes but also errors or misuse within the data system. The broader verification process requires transparency, reviewability and public confidence. People should have a way to challenge incorrect records, disputed results and administrative mistakes.
 
 
 
-## **Privacy as part of feasibility**
+## Privacy as part of feasibility
 
 Privacy is not separate from the practical viability of the proposed system. Poor governance could produce public distrust, resistance and harmful secondary uses. Data collection, storage, access, retention, deletion and secondary use are some of the core design questions to resolve alongside test accuracy and administrative cost.

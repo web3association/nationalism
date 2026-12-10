@@ -16,7 +16,7 @@ A positive answer to one does not automatically settle the others.
 
 
 
-## **What is being preserved?**
+## What is being preserved?
 
 Preservation can concern:
 
@@ -29,11 +29,11 @@ Preservation can concern:
 * A distinctive local economy.
 * A preferred way of life.
 
-A community should explain which interests it seeks to protect and how the proposed arrangement would support them. Preservation does not require every practice or institution to remain unchanged. The objective may be to preserve the community’s ability to shape its own development rather than freeze its present characteristics. Its institutions should therefore provide a way for members to decide which changes represent legitimate development and which threaten continuity.
+A community should explain which interests it seeks to protect and how the proposed arrangement would support them. Preservation does not require every practice or institution to remain unchanged. The objective may be to preserve the community's ability to shape its own development rather than freeze its present characteristics. Its institutions should therefore provide a way for members to decide which changes represent legitimate development and which threaten continuity.
 
 
 
-## **The case for freedom of movement**
+## The case for freedom of movement
 
 Freedom of movement can give people greater opportunities to pursue employment, education, family relationships, safety and a preferred way of life. It can allow people to leave communities whose institutions or expectations they no longer support and seek places where they feel more comfortable.
 
@@ -41,15 +41,15 @@ People do not choose where they are born, yet their birthplace can strongly infl
 
 Receiving communities may also value newcomers for their skills, contributions, relationships and cultural exchange. Some communities actively prefer openness and welcome people from different backgrounds.
 
-These interests deserve consideration alongside a community’s interest in continuity. The question is how to provide meaningful opportunities for movement and personal choice while allowing established communities to influence their own development.
+These interests deserve consideration alongside a community's interest in continuity. The question is how to provide meaningful opportunities for movement and personal choice while allowing established communities to influence their own development.
 
 
 
-## **Why territorial self-government can matter**
+## Why territorial self-government can matter
 
 People have different preferences about the communities in which they live. Some value substantial cultural mixing and openness. Others place greater importance on living among people who share their language, ancestry, traditions, religion or outlook. Preferences also differ within the same ancestral population and can change over time.
 
-Settlement can affect a community’s everyday environment even when newcomers are friendly, contribute economically and do not participate in politics. Changes in language, institutions, social expectations and settlement patterns can alter the character of a place. Where an established community opposes those changes but has no meaningful influence over them, its members may experience the outcome as an imposed way of life.
+Settlement can affect a community's everyday environment even when newcomers are friendly, contribute economically and do not participate in politics. Changes in language, institutions, social expectations and settlement patterns can alter the character of a place. Where an established community opposes those changes but has no meaningful influence over them, its members may experience the outcome as an imposed way of life.
 
 Territorial self-government can provide a means for communities to express and practise their preferences in areas with which they have an established connection. Its purpose may include protecting ancestral continuity, language, culture, heritage or institutions while retaining the ability to decide how those things develop.
 
@@ -59,7 +59,7 @@ However, authority over land use or public services does not automatically estab
 
 
 
-## **Distinct ancestral populations**
+## Distinct ancestral populations
 
 Indigenous and other long-established ancestral populations may seek self-determination to preserve their continuity within a homeland to which they have deep historical ties. Their interests may include:
 
@@ -76,7 +76,7 @@ A territorial claim becomes stronger where it is supported by longstanding resid
 
 
 
-## **Settler populations and established societies**
+## Settler populations and established societies
 
 Settler populations may develop distinct societies over generations. Their claims can concern both the society they created and continuity of its founding population. Relevant interests include Infrastructure and land development, institutions, historical contributions, cultural traditions or a shared way of life.
 
@@ -84,7 +84,7 @@ A society may have been established by one ancestral population or several. Its 
 
 
 
-## **Historical communities formed from several populations**
+## Historical communities formed from several populations
 
 Historical belonging need not be fixed permanently at the moment a state is founded. Later arrivals and their descendants may become integral to a community through sustained participation and shared experience.
 
@@ -92,7 +92,7 @@ Several ancestral populations may develop deep connections to the same homeland,
 
 
 
-## **Linguistic and historically self-governing communities**
+## Linguistic and historically self-governing communities
 
 Internal communities may seek autonomy because their language or institutions differ from those of the wider population. A linguistic community may want control over education and public language use. A historically self-governing community may seek to maintain or restore earlier institutions.
 
@@ -100,7 +100,7 @@ These claims can overlap with ancestry, culture, religion or territory, but thei
 
 
 
-## **Religious communities**
+## Religious communities
 
 Religious communities may have grounds for autonomy where their institutions, practices and local connections are longstanding. Autonomy could help preserve religious education, places of worship, community institutions, traditions and particular aspects of communal life.
 
@@ -108,11 +108,11 @@ The significance of the location matters. Stewardship of a historic building, re
 
 Newly formed religions would need to establish sustained traditions and meaningful local roots before making comparable territorial claims.
 
-A community’s religious identity is also different from compulsory religious conformity. The protection of converts, non-believers and internal dissenters is discussed in **Oppression, internal dissent and minority protection**.
+A community's religious identity is also different from compulsory religious conformity. The protection of converts, non-believers and internal dissenters is discussed in **Oppression, internal dissent and minority protection**.
 
 
 
-## **Cultural communities**
+## Cultural communities
 
 Cultural groups may have strong relationships with buildings, landscapes or places where important traditions are practised. These connections need not depend on shared ancestry. The appropriate arrangement might involve ownership, protected access, stewardship, joint management or authority over specified activities.
 
@@ -120,7 +120,7 @@ Cultural significance supports a claim to the powers needed for preservation. It
 
 
 
-## **Geographically distinct communities**
+## Geographically distinct communities
 
 Islands, remote settlements and other geographically distinct communities may seek autonomy because their circumstances differ substantially from those of the wider population. Their justification may concern accessibility, practical administration, locally appropriate services, distance from national institutions and distinct economic conditions.
 
@@ -128,7 +128,7 @@ They do not necessarily need a separate ancestry or culture to demonstrate a pra
 
 
 
-## **Preference-based communities**
+## Preference-based communities
 
 People may form communities around shared beliefs, friendships, work, interests or preferred ways of living. These preferences can support meaningful opportunities for association and communal organisation. A shared preference about how the nation is defined, whether civic, cultural, ancestral or stricter, deserves particular weight, because people should be able to express it and live that way.
 
@@ -138,7 +138,7 @@ Over time, enduring cultural or historical characteristics might strengthen a te
 
 
 
-## **Characteristics that do not ordinarily establish territorial claims**
+## Characteristics that do not ordinarily establish territorial claims
 
 Groups can form around characteristics such as aesthetics, height, athleticism, intelligence, personality, interests and hobbies. These may provide reasons for voluntary association, but they do not ordinarily establish a shared homeland or a need for public authority over territory.
 
@@ -148,7 +148,7 @@ Using such characteristics to determine citizenship or political rights could cr
 
 
 
-## **Access to a secure home and access to every territory**
+## Access to a secure home and access to every territory
 
 A meaningful opportunity to live securely and pursue a preferred way of life does not necessarily require unrestricted settlement in every territory. A person may have substantial opportunities within one country or region without being able to settle in every other community.
 
@@ -162,7 +162,7 @@ The decision should weigh why the community needs the boundary against how it wo
 
 
 
-## **Proportionality**
+## Proportionality
 
 Different preservation interests require different powers. Protecting a language may require educational authority and support for cultural institutions. Maintaining a particular community may require collective ownership, local services or influence over development. Protecting a broader historical way of life may support a case for regional autonomy.
 
@@ -170,7 +170,7 @@ The starting point should be the least extensive authority capable of meeting th
 
 
 
-## **Competing historical claims**
+## Competing historical claims
 
 Several populations can have credible connections to the same territory. This is particularly difficult where an ancestral population and a longstanding settler society occupy the same country. Particular weight is given to ancestral populations in their own homelands as they have nowhere else to go.
 
@@ -178,7 +178,7 @@ However, that priority does not eliminate the interests of people who have built
 
 
 
-## **Australia as an example**
+## Australia as an example
 
 British settlers colonised Australia and developed a distinct society, while Aboriginal peoples inhabited the land before colonisation. Suppose Aboriginal peoples sought self-determination and custody over land taken historically.
 
@@ -188,7 +188,7 @@ Indigenous claims should take priority over other groups because of their deeper
 
 
 
-## **Compensation and reparations**
+## Compensation and reparations
 
 Offering compensation to settler populations for the infrastructure that has been built could be one possible element of a negotiated settlement. Any calculation would also need to consider warranted reparations for historical losses of land, infrastructure and life.
 
@@ -198,7 +198,7 @@ Compensation addresses some material consequences. It does not, by itself, estab
 
 
 
-## **Negotiated and shared arrangements**
+## Negotiated and shared arrangements
 
 Historical disputes may require compromise rather than a single exclusive territorial outcome. Possible arrangements include:
 
@@ -213,6 +213,6 @@ The powers actually needed should be examined before assuming that one group mus
 
 
 
-## **From a claim to an arrangement**
+## From a claim to an arrangement
 
-Recognising a community’s interest is different from deciding which powers it should exercise. The following pages describe the available institutional forms. The application, assessment and safeguarding framework is set out in **Applying self-determination: powers, procedures and safeguards**.
+Recognising a community's interest is different from deciding which powers it should exercise. The following pages describe the available institutional forms. The application, assessment and safeguarding framework is set out in **Applying self-determination: powers, procedures and safeguards**.

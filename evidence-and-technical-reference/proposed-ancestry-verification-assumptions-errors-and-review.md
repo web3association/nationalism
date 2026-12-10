@@ -17,7 +17,7 @@ It could be used during a transition from civic to ancestral membership and for 
 
 
 
-## **Boundaries come before verification**
+## Boundaries come before verification
 
 Verification applies a rule; it does not decide what the rule should be. The system must first establish:
 
@@ -30,7 +30,7 @@ Those decisions are addressed in **Descent-based membership: boundaries and cont
 
 
 
-## **Evidence sources**
+## Evidence sources
 
 A proposed system could use two broad forms of evidence. Documentary evidence can establish lineage, residence, family continuity and legal status. Genetic evidence can estimate biological ancestry and compare an individual with reference populations. Both could be used together.
 
@@ -38,13 +38,13 @@ Which evidence leads depends on the membership rule. Rooted ancestry asks whethe
 
 
 
-## **Defining the reference population**
+## Defining the reference population
 
 Before constructing a genetic panel, the state would need to define the historical population forming the basis of membership. This would involve historical, legal, demographic and genealogical evidence. The definition cannot be produced by genetic analysis alone. If too narrow, it may exclude legitimate historical members. If too broad, it may weaken the intended membership boundary.
 
 
 
-## **Constructing the reference panel**
+## Constructing the reference panel
 
 A reference panel is a selected dataset of DNA samples used as the comparison standard. Its quality affects every later result. The proposed panel would draw on individuals whose ancestry is supported by several forms of evidence, including:
 
@@ -58,7 +58,7 @@ The objective is to avoid reliance on random or poorly documented samples.
 
 
 
-## **High-resolution reference data**
+## High-resolution reference data
 
 Whole-genome sequencing may be particularly useful for building the panel because it provides detailed genetic information. Other methods could add supporting evidence:
 
@@ -71,7 +71,7 @@ These methods would not independently define the population but could support th
 
 
 
-## **Understanding internal population structure**
+## Understanding internal population structure
 
 After collecting suitable samples, modelling could investigate:
 
@@ -85,7 +85,7 @@ Family trees connected to DNA matches could help triangulate ancestors and compa
 
 
 
-## **Existing commercial panels**
+## Existing commercial panels
 
 The state could create its own reference panel or collaborate with existing ancestry services. Building from scratch introduces costs and requires substantial data collection. Collaboration may reduce some duplication but raises questions about:
 
@@ -97,13 +97,13 @@ The state could create its own reference panel or collaborate with existing ance
 
 
 
-## **External comparison data**
+## External comparison data
 
 A panel representing the national population may not be sufficient by itself. Comparisons with other populations can be necessary to distinguish overlapping or closely related ancestry. This may require reference data from other regions or countries. The quality of those external panels can affect confidence in the result.
 
 
 
-## **Reviewing the reference panel**
+## Reviewing the reference panel
 
 A panel should not be treated as permanently complete. New evidence may reveal that it inadequately represents particular regions, families, classes or historical subgroups. Revision may therefore be necessary. However, panel changes can alter previous results. The system would need rules concerning:
 
@@ -117,19 +117,19 @@ Without such rules, changes in evidence could make citizenship or political part
 
 
 
-## **Routine individual testing**
+## Routine individual testing
 
 Once the panel exists, people who need a bloodline result could be compared with it. Autosomal SNP genotyping is the most scalable routine method because it is cheaper and easier to apply broadly than whole-genome sequencing. Higher-resolution testing could be reserved for reference-panel construction, research or difficult cases.
 
 
 
-## **Clear and uncertain results**
+## Clear and uncertain results
 
 An estimate should not be treated as perfectly exact. Results depend on the panel, analytical methods and similarity between populations. A process will need to distinguish between clear inclusion, clear exclusion and borderline or uncertain cases. Uncertain cases would require further review rather than an immediate definitive outcome.
 
 
 
-## **False positives and false negatives**
+## False positives and false negatives
 
 A false positive occurs where someone is recognised as qualifying when they should not. A false negative occurs where someone with genuine qualifying ties is rejected. Both are risks. Reducing them requires:
 
@@ -141,7 +141,7 @@ A false positive occurs where someone is recognised as qualifying when they shou
 
 
 
-## **Possible administrative outcomes**
+## Possible administrative outcomes
 
 The process could produce:
 
@@ -154,7 +154,7 @@ A person meeting the citizenship standard would obtain or retain citizenship. A 
 
 
 
-## **Exclusion does not establish another nationality**
+## Exclusion does not establish another nationality
 
 Failure to qualify for one historical population does not prove that another country will admit or recognise the person. A genetic connection is not automatically a legal citizenship entitlement.
 
@@ -162,7 +162,7 @@ Where external ancestry is identified, diplomatic coordination may be needed to 
 
 
 
-## **Status during review**
+## Status during review
 
 The proposed approach is to retain legal status until a secure alternative exists. Possible arrangements identified include:
 
@@ -175,7 +175,7 @@ The central intention is to avoid statelessness while evidence or alternative ar
 
 
 
-## **Appeals**
+## Appeals
 
 Disputes may concern:
 
@@ -191,7 +191,7 @@ A dedicated appeal process would therefore be required.
 
 
 
-## **Evidence during an appeal**
+## Evidence during an appeal
 
 Individuals could be able to:
 
@@ -205,19 +205,19 @@ The reviewing body could correct administrative mistakes or identify weaknesses 
 
 
 
-## **Protection while an appeal is unresolved**
+## Protection while an appeal is unresolved
 
 People should retain existing or temporary protected status during review. This prevents errors, uncertainty or administrative delays from immediately removing rights. The same principle applies where a result changes because of an updated panel.
 
 
 
-## **Credentials and updated results**
+## Credentials and updated results
 
 A verified person might receive a credential recording the result. If the reference panel changes, the credential may no longer reflect the current estimate. There could be a need for arrangements that allow credentials to be updated or revoked when the results change. Some individuals might need to resubmit markers or undergo another assessment. This creates an additional reason for clear rules about the relationship between a technical result and established legal status.
 
 
 
-## **Illustrative costs**
+## Illustrative costs
 
 A rough population-testing cost might be around $10 to $40 per person. For a population of ten million, testing everyone would amount to approximately $100 million to $400 million. Under rooted ancestry, testing could be limited to people whose records are incomplete or who seek a bloodline-based status, so the total would be lower. The wider cost would also depend on:
 
@@ -232,7 +232,7 @@ Whole-genome sequencing is more expensive and is therefore proposed mainly for p
 
 
 
-## **Staged implementation**
+## Staged implementation
 
 Testing the entire population immediately would be less realistic than a phased process. The proposed sequence is to:
 
@@ -247,6 +247,6 @@ The intention is to reduce large-scale error and allow the system to improve bef
 
 
 
-## **Verification and political legitimacy**
+## Verification and political legitimacy
 
 A technically functioning system does not eliminate disputes about the membership rule itself. People may challenge both the quality of the evidence and the legitimacy of using ancestry to determine rights. The constitutional and democratic issues are therefore separate from the laboratory and administrative process. They are addressed in **Constitutional change, consent and democratic legitimacy**.

@@ -18,7 +18,7 @@ Technical and administrative decisions also matter, although they are often less
 
 
 
-## **National budgets and public spending**
+## National budgets and public spending
 
 National budgets may fund:
 
@@ -52,7 +52,7 @@ Ancestral nationalists may prioritise the historical population. This is particu
 
 
 
-## **Taxation**
+## Taxation
 
 Tax policy determines how revenue is raised, who contributes, which activities are taxed and who receives relief. Taxes can include:
 
@@ -114,7 +114,7 @@ Preferred policies may protect access to housing, land, family formation, owners
 
 
 
-## **Economic and industrial policy**
+## Economic and industrial policy
 
 Economic policy shapes growth, innovation, ownership and labour demand. Relevant decisions include:
 
@@ -134,7 +134,7 @@ Economic policy shapes growth, innovation, ownership and labour demand. Relevant
 
 
 
-## **Housing, settlement and regional development**
+## Housing, settlement and regional development
 
 Housing and planning decisions influence:
 
@@ -154,7 +154,7 @@ Relevant policies include social housing, urban planning, refugee settlement and
 
 
 
-## **Land use and zoning**
+## Land use and zoning
 
 Land-use decisions may involve:
 
@@ -177,7 +177,7 @@ Although commonly local, they can have national implications.
 
 
 
-## **Labour markets and employment**
+## Labour markets and employment
 
 Employment policy concerns:
 
@@ -198,7 +198,7 @@ Employment policy concerns:
 
 
 
-## **Healthcare and public health**
+## Healthcare and public health
 
 Public health policy may cover:
 
@@ -222,7 +222,7 @@ The specific rights of migrant residents are considered in **Basic rights, publi
 
 
 
-## **Family and demographic policy**
+## Family and demographic policy
 
 Family policy can influence both everyday welfare and long-term population continuity. Relevant decisions include:
 
@@ -239,13 +239,13 @@ Family policy can influence both everyday welfare and long-term population conti
 
 **Civic nationalists** may prioritise equal rights, child welfare, gender equality and stable family support.
 
-**Cultural nationalists** may assess whether family norms sustain the nation’s culture.
+**Cultural nationalists** may assess whether family norms sustain the nation's culture.
 
 **Ancestral nationalists** may be particularly concerned with fertility, intermarriage and family formation because of their effects on ancestral continuity.
 
 
 
-## **Census categories and demographic information**
+## Census categories and demographic information
 
 The categories used by the state shape its understanding of:
 
@@ -264,7 +264,7 @@ The categories used by the state shape its understanding of:
 
 
 
-## **Infrastructure standards and engineering**
+## Infrastructure standards and engineering
 
 Many infrastructure decisions can be evaluated through technical expertise and common standards. Examples include:
 
@@ -287,7 +287,7 @@ Many infrastructure decisions can be evaluated through technical expertise and c
 
 
 
-## **National infrastructure**
+## National infrastructure
 
 Major infrastructure includes:
 
@@ -306,11 +306,11 @@ It can be assessed through engineering expertise, economic evidence and public n
 
 **Cultural nationalists** may consider effects on historical towns, landscapes and cultural sites.
 
-**Ancestral nationalists** may accept expert technical management while retaining strategic oversight to ensure that any new pieces of infrastructure are aligned with the historical population’s interests.
+**Ancestral nationalists** may accept expert technical management while retaining strategic oversight to ensure that any new pieces of infrastructure are aligned with the historical population's interests.
 
 
 
-## **Standards, regulation and consumer protection**
+## Standards, regulation and consumer protection
 
 Technical regulation can include:
 
@@ -330,7 +330,7 @@ Technical regulation can include:
 
 
 
-## **Science, technology and innovation**
+## Science, technology and innovation
 
 Scientific and technological investment often requires specialist knowledge. Areas include:
 
@@ -351,7 +351,7 @@ Scientific and technological investment often requires specialist knowledge. Are
 
 
 
-## **Local budgets and services**
+## Local budgets and services
 
 Local budgets may support:
 
@@ -371,7 +371,7 @@ Local budgets may support:
 
 
 
-## **Local infrastructure**
+## Local infrastructure
 
 Local facilities may include:
 
@@ -399,7 +399,7 @@ These are commonly used by all residents and can often be governed through broad
 
 
 
-## **Capacity and contribution**
+## Capacity and contribution
 
 Resources and infrastructure have both financial and practical limits. A person may contribute fairly while still adding demand to an overstretched service. Conversely, restricting access to some services can create broader costs, such as untreated health problems or unreported exploitation.
 
@@ -407,7 +407,7 @@ The detailed proposed distinctions between minimum rights, reciprocal access and
 
 
 
-## **National priorities and technical administration**
+## National priorities and technical administration
 
 Some decisions are primarily questions of political priority: who receives support, which communities are protected and what outcomes matter most. Others are primarily questions of implementation: how to build safely, manage efficiently or apply standards consistently. A workable system needs to recognise both.
 

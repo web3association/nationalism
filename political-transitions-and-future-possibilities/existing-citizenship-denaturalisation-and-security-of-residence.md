@@ -10,15 +10,15 @@ Changing future admission rules is different from changing the status of people 
 
 
 
-## **When can existing citizenship change?**
+## When can existing citizenship change?
 
 Groups have the right to associate with one another and to end an association. A nation seeking ancestral self-determination may therefore reconsider whom it recognises as a citizen. That choice matters when groups no longer wish to share a government.
 
-Revising the rules for future citizens is one decision. Applying those rules to people who already hold citizenship is another. Existing citizens rely on their status for political rights, legal protection and a secure place to live. Under the proposal, any decision to withdraw a person’s citizenship would require an individual review and confirmation that the person already holds another secure nationality.
+Revising the rules for future citizens is one decision. Applying those rules to people who already hold citizenship is another. Existing citizens rely on their status for political rights, legal protection and a secure place to live. Under the proposal, any decision to withdraw a person's citizenship would require an individual review and confirmation that the person already holds another secure nationality.
 
 
 
-## **Why a population might seek change**
+## Why a population might seek change
 
 A historically homogeneous population may become substantially more diverse after an extended period of immigration and naturalisation. Arrangements initially accepted may later become disputed because of:
 
@@ -32,7 +32,7 @@ A historical population may then seek a different political or demographic direc
 
 
 
-## **Denaturalisation**
+## Denaturalisation
 
 Denaturalisation is the revocation of citizenship previously granted through naturalisation. Most states already permit citizenship revocation in limited circumstances.
 
@@ -42,13 +42,13 @@ This would change some peoples established legal status and can lead to risks ar
 
 
 
-## **Existing citizens are not merely applicants**
+## Existing citizens are not merely applicants
 
 People already recognised as citizens are members under the current legal order. They possess rights and generally have voting power. They are therefore likely to resist reforms that reduce their status, and other citizens may support them on grounds of civic equality. This is one reason a transition from civic to ancestral membership is more difficult than the simpler decision around deciding who may naturalise in the future.
 
 
 
-## **Historical records and recent naturalisation**
+## Historical records and recent naturalisation
 
 Where a state seeks to reconsider naturalisation from recent decades, existing administrative records may provide broad or near-complete coverage. The task would focus on identifying people for exclusion rather than verifying the ancestry of every person in the country.
 
@@ -58,7 +58,7 @@ It would move the system back toward an earlier population position while leavin
 
 
 
-## **Preserving status while cases are reviewed**
+## Preserving status while cases are reviewed
 
 A transition may encounter people whose ancestral position is unclear. Reasons may include:
 
@@ -73,26 +73,26 @@ The proposed approach is that people retain legal status while evidence is revie
 
 
 
-## **Statelessness**
+## Statelessness
 
 Citizenship deprivation may leave someone without any nationality if no other state recognises them. To avoid this, citizenship should not be revoked unless another secure nationality has already been obtained or is guaranteed through an enforceable arrangement. A connection by ancestry is not the same as an existing legal right to citizenship.
 
 
 
-## **Refusal by a receiving state**
+## Refusal by a receiving state
 
 A state is not automatically required to admit someone merely because their ancestors came from there. This is particularly important where the person:
 
 * Was born elsewhere.
 * Grew up elsewhere.
-* Has never held that country’s citizenship.
+* Has never held that country's citizenship.
 * Has little practical connection to it.
 
 A proposed receiving state may refuse admission or nationality. The state seeking to change membership therefore cannot assume that an ancestral destination is available.
 
 
 
-## **Alternative receiving arrangements**
+## Alternative receiving arrangements
 
 When an ancestral state refuses admission, agreements might be negotiated with another state willing to provide secure residence and citizenship. Financial assistance or other compensation could form part of such an agreement.
 
@@ -100,7 +100,7 @@ The proposed safeguards are that citizenship be genuine and durable, and admissi
 
 
 
-## **Repatriation and departure**
+## Repatriation and departure
 
 A historical population may seek the voluntary or compulsory departure of residents it does not regard as members of the ancestral nation. Different measures need to be distinguished:
 
@@ -109,39 +109,39 @@ A historical population may seek the voluntary or compulsory departure of reside
 * Deportation.
 * Compulsory population transfer.
 
-These are not interchangeable arrangements. Any proposed departure requires consideration of the person’s legal destination and whether secure residence or citizenship is actually available.
+These are not interchangeable arrangements. Any proposed departure requires consideration of the person's legal destination and whether secure residence or citizenship is actually available.
 
 
 
-## **Residence without citizenship**
+## Residence without citizenship
 
 Long-term or perpetual visas are proposed elsewhere in the analysis as an alternative to naturalisation. They can allow people to live and work in a country without acquiring citizenship.
 
-The potential advantage of this is that visa conditions can be changed, or residence ended, where the historical population’s preferences or circumstances change.
+The potential advantage of this is that visa conditions can be changed, or residence ended, where the historical population's preferences or circumstances change.
 
 However, people may build families and substantial connections while living under such arrangements. The security offered by the visa therefore matters to whether migrants will choose to settle.
 
 
 
-## **Grace periods**
+## Grace periods
 
 The proposed response to disruption from visa revocation is to provide sufficient time to leave. A grace period could be fixed, variable or related to historical contribution. The purpose would be to reduce sudden disruption to employment, children and family life. The residence arrangements themselves are set out in **Residence, citizenship and national belonging**.
 
 
 
-## **Political rights and legal residence**
+## Political rights and legal residence
 
 A transition might distinguish citizenship from political membership. Some people could retain legal belonging while having more limited national voting or office-holding rights. Such an arrangement may reduce statelessness but create unequal political status. The stricter the national participation rules, the more important that local autonomy, clearly defined rights, appeals, due process and limits on national power become. The proposed boundaries are examined in **Descent-based membership: boundaries and contested cases**.
 
 
 
-## **Territorial separation**
+## Territorial separation
 
 Not every membership dispute needs to be addressed through individual citizenship changes. Where populations have deeply incompatible identities or constitutional aspirations, national separation may be considered. This requires decisions about boundaries, consent, citizenship, property and institutions and minorities remaining within each new jurisdiction. Territorial alternatives are discussed in **Special jurisdictions, free association and independent statehood**.
 
 
 
-## **Transitional principles**
+## Transitional principles
 
 Reclaiming ancestral self-determination could come with several practical requirements:
 

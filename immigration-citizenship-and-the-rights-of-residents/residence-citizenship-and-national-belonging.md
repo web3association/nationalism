@@ -10,18 +10,18 @@ Residence, citizenship and national belonging describe related but different rel
 
 
 
-## **Citizenship**
+## Citizenship
 
-Citizenship is the legal status of belonging to a country. It defines a person’s formal relationship with the state. It commonly includes:
+Citizenship is the legal status of belonging to a country. It defines a person's formal relationship with the state. It commonly includes:
 
-* **Rights** - Residence, work, voting and legal protection.
-* **Responsibilities** - Obeying laws, paying taxes and sometimes military or jury service.
-* **Identity and belonging** - Official recognition as a national member, commonly accompanied by a passport.
-* **Access to services** - Healthcare, education, transport or welfare, although these are not necessarily exclusive to citizens.
+* **Rights:** Residence, work, voting and legal protection.
+* **Responsibilities:** Obeying laws, paying taxes and sometimes military or jury service.
+* **Identity and belonging:** Official recognition as a national member, commonly accompanied by a passport.
+* **Access to services:** Healthcare, education, transport or welfare, although these are not necessarily exclusive to citizens.
 
 
 
-## **Ancestral membership**
+## Ancestral membership
 
 Under an ancestral model, the nation is a historical community associated with ancestry, language, religion, culture or inherited traditions. Membership is closely connected to descent from an established national population.
 
@@ -29,7 +29,7 @@ This can promote historical continuity and shared identity, but can make it diff
 
 
 
-## **Cultural membership**
+## Cultural membership
 
 A cultural model allows people from different backgrounds to become members if they adopt the national language, customs, traditions, institutions and central values. Ancestry is not necessarily decisive, but adaptation is expected.
 
@@ -37,7 +37,7 @@ Requirements can range from language competence and respect for constitutional p
 
 
 
-## **Civic membership**
+## Civic membership
 
 A civic model defines the nation through citizenship, laws, institutions and participation. People can belong regardless of ancestry, race or religion if they accept the constitutional order and fulfil civic responsibilities.
 
@@ -45,7 +45,7 @@ In practice, civic identity is often accompanied by expectations about language,
 
 
 
-## **Residence-based membership**
+## Residence-based membership
 
 Residence-based arrangements allow migrants to live and work in the country without necessarily becoming citizens. Long-term residents may receive social, economic or political rights because they participate in the country and are affected by its laws. These can include:
 
@@ -59,7 +59,7 @@ National voting, some public offices and security-sensitive employment may remai
 
 
 
-## **Potential problems with granting citizenship**
+## Potential problems with granting citizenship
 
 
 
@@ -89,35 +89,35 @@ Citizenship permits permanent residence. Immigration may be easier to control th
 
 **Persistent group differences**
 
-New citizens may come from backgrounds with differences in culture, preferences or behaviour. As their demographic share grows, those differences could become increasingly prominent or dominant. The historical population would need to accept that the incoming groups’ way of life could eventually become the predominant national pattern.
+New citizens may come from backgrounds with differences in culture, preferences or behaviour. As their demographic share grows, those differences could become increasingly prominent or dominant. The historical population would need to accept that the incoming groups' way of life could eventually become the predominant national pattern.
 
 
 
-## **Is citizenship necessary for a fulfilling life?**
+## Is citizenship necessary for a fulfilling life?
 
 The position presented here is that migrants do not require citizenship to live productive and fulfilling lives in another country. Equal treatment when using essential services and infrastructure, together with opportunities in non-security-sensitive employment, can often be sufficient. A state can grant residents access to services and employment without granting citizenship.
 
 
 
-## **Long-term and perpetual visas**
+## Long-term and perpetual visas
 
 One alternative is to offer long-term visas, such as visas lasting ten years. Another is a perpetual visa allowing migrants to remain for as long as they wish, subject to the conditions of that arrangement. Either could allow people to live and work throughout the country and access essential services. Access to publicly funded services does not need to depend solely on citizenship. For example, migrants who have made sufficient tax contributions could receive free healthcare or education. Eligibility in one year could depend on contributions made during the previous year.
 
 
 
-## **Why a visa-based approach may be preferred**
+## Why a visa-based approach may be preferred
 
 A perpetual or long-term visa retains a distinction between residence and citizenship. If group differences become problematic, or the ancestral population no longer wants particular migrants to remain, their visas could be revoked. If service costs are excessive or free-riding emerges, the conditions governing access could be changed. If demographic change becomes a concern, the state could stop issuing visas and revoke some existing ones. This is presented as a way to address the difficulty of revising citizenship decisions once people have built their lives around them while retaining opportunities for migrants to live and work in the country.
 
 
 
-## **Stability for migrants and their families**
+## Stability for migrants and their families
 
 Some migrants will be reluctant to settle where they can be required to leave. This is especially important where they have children and departure would disrupt schooling, family life or employment. The proposed response is to provide a sufficient grace period following revocation. That could be a fixed number of years or a variable period reflecting historical contributions. The wider questions concerning changes to legal status and departure arrangements are considered in **Existing citizenship, denaturalisation and security of residence**.
 
 
 
-## **Membership and informed policy choices**
+## Membership and informed policy choices
 
 A country needs to determine:
 

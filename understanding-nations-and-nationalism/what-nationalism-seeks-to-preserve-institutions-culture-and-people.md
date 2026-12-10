@@ -10,7 +10,7 @@ What nationalism seeks to preserve depends on how the nation is defined. Differe
 
 
 
-## **Civic-state continuity**
+## Civic-state continuity
 
 Civic-state continuity prioritises preserving:
 
@@ -22,11 +22,11 @@ Civic-state continuity prioritises preserving:
 * Systems of governance.
 * Political identity.
 
-In this approach, the nation’s continuity is principally understood through the persistence of its political institutions and shared civic life.
+In this approach, the nation's continuity is principally understood through the persistence of its political institutions and shared civic life.
 
 
 
-## **Cultural continuity**
+## Cultural continuity
 
 Cultural continuity prioritises preserving:
 
@@ -38,11 +38,11 @@ Cultural continuity prioritises preserving:
 * Public culture.
 * A shared way of life.
 
-This approach is concerned with whether the nation’s culture continues to be practised and passed between generations.
+This approach is concerned with whether the nation's culture continues to be practised and passed between generations.
 
 
 
-## **People continuity**
+## People continuity
 
 People continuity prioritises preserving the nation as a distinct historical people. This includes:
 
@@ -54,9 +54,9 @@ This approach is concerned not only with whether institutions or cultural practi
 
 
 
-## **Combining these priorities**
+## Combining these priorities
 
-These priorities can be combined. Some nationalists argue that preserving the continuity of a distinct people is also the best way to preserve that people’s culture and civic-state. In this view, demographic continuity supports cultural and civic-state continuity. Others place greater emphasis on cultural continuity. They argue that a nation can endure even if its population changes, provided newcomers adopt its language, customs, values and way of life.
+These priorities can be combined. Some nationalists argue that preserving the continuity of a distinct people is also the best way to preserve that people's culture and civic-state. In this view, demographic continuity supports cultural and civic-state continuity. Others place greater emphasis on cultural continuity. They argue that a nation can endure even if its population changes, provided newcomers adopt its language, customs, values and way of life.
 
 Civic nationalists may instead see civic-state continuity as the core requirement. From this perspective, the nation-state persists as long as its laws, institutions, citizenship and shared political values remain intact.
 
@@ -64,7 +64,7 @@ In this sense, civic-state continuity can be seen as the most minimal form of pr
 
 
 
-## **The limits of preservation**
+## The limits of preservation
 
 Certain nationalist systems may be designed to promote particular forms of civic, cultural or demographic continuity, but no political system can prevent all forms of change. Even a highly homogeneous and self-governing population may substantially alter its:
 
@@ -81,11 +81,11 @@ Culture is inherently one of the most difficult things to preserve because it co
 
 Civic-states can be easier to preserve when their institutions function as intended and their political values are easy to adopt and agree with.
 
-The level of preservation of a nation’s distinct population can vary more drastically across different forms of nationalism.
+The level of preservation of a nation's distinct population can vary more drastically across different forms of nationalism.
 
 
 
-## **Choosing what matters most**
+## Choosing what matters most
 
 Each nation needs to decide which aspects of its identity it wants to preserve. Those priorities help determine which form of nationalism, or combination of forms, is most suitable. The choice does not have to be the same at every level. People within a nation may want to preserve different things, and local and regional solutions allow them to do so without imposing one priority on everyone.
 

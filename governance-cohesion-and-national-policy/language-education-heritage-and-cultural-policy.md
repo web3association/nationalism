@@ -19,7 +19,7 @@ These decisions matter because culture, heritage and identity are transmitted th
 
 
 
-## **Culture, heritage and national symbols**
+## Culture, heritage and national symbols
 
 Cultural policy can include:
 
@@ -58,7 +58,7 @@ Ancestral nationalists commonly regard culture and heritage as closely connected
 
 
 
-## **Language policy**
+## Language policy
 
 Language decisions can concern:
 
@@ -91,7 +91,7 @@ The historical population may be regarded as the traditional carrier of the nati
 
 
 
-## **Education and curriculum**
+## Education and curriculum
 
 Education is one of the most important institutions through which national identity is formed. Relevant decisions include:
 
@@ -123,7 +123,7 @@ Education may emphasise the settlement, lineage, continuity and achievements of 
 
 
 
-## **National and local education decisions**
+## National and local education decisions
 
 Not every educational decision needs to be made nationally. Local choices can include teaching methods, extracurricular activities, school events and optional community projects. However, national curriculum, history, language and civic education remain identity-forming matters.
 
@@ -135,7 +135,7 @@ Not every educational decision needs to be made nationally. Local choices can in
 
 
 
-## **Religion and state authority**
+## Religion and state authority
 
 Religion-state relations may concern:
 
@@ -164,17 +164,17 @@ Cultural nationalists may support a historical religion where it is closely conn
 
 **Ancestral nationalism**
 
-Ancestral nationalists may regard the historical religion as part of the population’s inherited identity even where many members are no longer religious.
+Ancestral nationalists may regard the historical religion as part of the population's inherited identity even where many members are no longer religious.
 
 
 
 **Religious identity and individual dissent**
 
-A community’s historical religious identity is different from compulsory religious conformity. A population may maintain its religious institutions while protecting conscience and equal citizenship. Problems arise where full membership depends on religious adherence or government power is used to enforce observance. These questions are addressed in **Oppression, internal dissent and minority protection**.
+A community's historical religious identity is different from compulsory religious conformity. A population may maintain its religious institutions while protecting conscience and equal citizenship. Problems arise where full membership depends on religious adherence or government power is used to enforce observance. These questions are addressed in **Oppression, internal dissent and minority protection**.
 
 
 
-## **Media and public broadcasting**
+## Media and public broadcasting
 
 Media policy can include:
 
@@ -207,7 +207,7 @@ Ancestral nationalists may be concerned that media controlled by non-ancestral o
 
 
 
-## **Family life and cultural transmission**
+## Family life and cultural transmission
 
 Family practices can influence how culture is passed between generations. Questions about marriage, child-rearing and family norms are therefore connected to cultural continuity as well as personal life.
 
@@ -221,7 +221,7 @@ The fiscal and demographic aspects of these policies are considered in **Public 
 
 
 
-## **Local culture, sports and recreation**
+## Local culture, sports and recreation
 
 Local residents can often manage:
 
@@ -239,12 +239,12 @@ Local residents can often manage:
 
 
 
-## **Heritage and the built environment**
+## Heritage and the built environment
 
 Culture is also affected by land use, planning and infrastructure. Historic buildings, landscapes and culturally important sites can be altered by development decisions. A technically efficient project may therefore still raise cultural questions. The planning and distributional dimensions are discussed in **Public resources, economic policy and service capacity**.
 
 
 
-## **Cultural requirements and prohibitions**
+## Cultural requirements and prohibitions
 
 Some states may seek to protect culture through rules restricting particular practices. The proposed uses and limitations of such prohibitions, including the difficulty of regulating private behaviour, are discussed in **Naturalisation and civic or cultural citizenship tests**. The broader problem is that culture cannot be reduced to a list of visible practices. Language, institutions, family life, habits and personal preferences all contribute to its continuity.

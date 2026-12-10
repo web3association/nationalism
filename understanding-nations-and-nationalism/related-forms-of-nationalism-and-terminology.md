@@ -18,19 +18,19 @@ These people-continuity approaches define membership differently and allow diffe
 
 
 
-## **Ethno-nationalism and ethnic nationalism**
+## Ethno-nationalism and ethnic nationalism
 
 The word _ethnos_ is derived from Greek and refers to a people understood as a cultural-historical community. In modern discussion, it is often used interchangeably with _ethnic_, although the two are not always identical in meaning.
 
 _Ethnos_ generally refers to a community bound together by shared identity, culture, language, history, traditions and often a sense of common ancestry. It expresses the idea of peoplehood: a distinct cultural group that may be understood separately from a political nation-state.
 
-In ancient Greek usage, however, _ethnos_ did not always refer to a strictly defined cultural group. Its meanings were broader and could include a “band”, “tribe”, “caste”, “crowd” or simply a number of people accustomed to living together.
+In ancient Greek usage, however, _ethnos_ did not always refer to a strictly defined cultural group. Its meanings were broader and could include a "band", "tribe", "caste", "crowd" or simply a number of people accustomed to living together.
 
 The term _ethnic_ is also broad and has been defined in several ways:
 
-* “Related or belonging to a group of people who can be seen as distinct because they have a shared culture, tradition, language, history, etc.” - [**Cambridge Dictionary**](https://dictionary.cambridge.org/dictionary/english/ethnic)
-* “Of or relating to large groups of people classed according to common racial, national, tribal, religious, linguistic, or cultural origin or background” - [**Merriam-Webster Dictionary**](https://www.merriam-webster.com/dictionary/ethnic)
-* “Means connected with or related to different racial or cultural groups of people” - [**Collins Dictionary**](https://www.collinsdictionary.com/dictionary/english/ethnic)
+* "Related or belonging to a group of people who can be seen as distinct because they have a shared culture, tradition, language, history, etc."—[**Cambridge Dictionary**](https://dictionary.cambridge.org/dictionary/english/ethnic)
+* "Of or relating to large groups of people classed according to common racial, national, tribal, religious, linguistic, or cultural origin or background"—[**Merriam-Webster Dictionary**](https://www.merriam-webster.com/dictionary/ethnic)
+* "Means connected with or related to different racial or cultural groups of people"—[**Collins Dictionary**](https://www.collinsdictionary.com/dictionary/english/ethnic)
 
 Both _ethnos_ and _ethnic_ tend to combine ancestry and cultural aspects into a single concept. Depending on their interpretation, they may also allow someone outside the group to join the nation through sufficient cultural assimilation.
 
@@ -38,13 +38,13 @@ Because culture and ancestry are distinct aspects of group identity, it can be m
 
 For this reason, **cultural nationalism** and **ancestral nationalism** are used here as distinct terms. Separating them makes it clearer whether national membership is defined through assimilation into a culture or descent from a historic population.
 
-A cultural nationalist is primarily concerned with preserving the nation’s culture, traditions and way of life. An ancestral nationalist is primarily concerned with preserving the continuity of its ancestral group.
+A cultural nationalist is primarily concerned with preserving the nation's culture, traditions and way of life. An ancestral nationalist is primarily concerned with preserving the continuity of its ancestral group.
 
 An ancestral nationalist may also care deeply about cultural preservation, but ancestral nationalism is the more explicit term when descent principally defines the nation.
 
 
 
-## **Nativist nationalism**
+## Nativist nationalism
 
 Nativist nationalism prioritises the interests and political influence of people considered native to a country over immigrants, outsiders or newer arrivals.
 
@@ -54,7 +54,7 @@ It does not set one membership rule. Its mildest versions treat anyone born in t
 
 
 
-## **Racial nationalism**
+## Racial nationalism
 
 Racial nationalism defines national belonging through membership in a racial group. Instead of defining the nation through citizenship, culture, language or descent from a specific ancestral population, it uses a broader racial category.
 
@@ -68,46 +68,46 @@ Racial nationalism is therefore better understood as a form of broad racial-grou
 
 
 
-## **Blood nationalism**
+## Blood nationalism
 
-Blood nationalism is the bloodline form of ancestral nationalism. It defines national membership primarily through shared blood and genealogical or biological descent. A person belongs because they are understood to share a common biological background with the nation’s people. A nation may contain multiple related bloodlines, but membership remains inherited and rooted in biological descent. Descent can be shown through documented lineage, with genetic evidence where records run out.
+Blood nationalism is the bloodline form of ancestral nationalism. It defines national membership primarily through shared blood and genealogical or biological descent. A person belongs because they are understood to share a common biological background with the nation's people. A nation may contain multiple related bloodlines, but membership remains inherited and rooted in biological descent. Descent can be shown through documented lineage, with genetic evidence where records run out.
 
-Rooted ancestry, the mildest form of ancestral nationalism, counts descent from everyone settled in the country on a fixed date, even when those peoples did not share a single biological bloodline. If several distinct groups participated in a nation’s formation, their descendants could all be included.
+Rooted ancestry, the mildest form of ancestral nationalism, counts descent from everyone settled in the country on a fixed date, even when those peoples did not share a single biological bloodline. If several distinct groups participated in a nation's formation, their descendants could all be included.
 
-Blood nationalism creates a narrower membership boundary when it requires a stronger degree of common biological descent. Rooted ancestry may be more pragmatic where individuals or minority groups have had ancestral ties to a nation for centuries without sharing the majority’s primary bloodline. Such groups may be deeply integrated into the historical population and have no meaningful connection to another nation over an extended period. This permits a broader understanding of inherited national belonging than strict blood-based nationalism.
+Blood nationalism creates a narrower membership boundary when it requires a stronger degree of common biological descent. Rooted ancestry may be more pragmatic where individuals or minority groups have had ancestral ties to a nation for centuries without sharing the majority's primary bloodline. Such groups may be deeply integrated into the historical population and have no meaningful connection to another nation over an extended period. This permits a broader understanding of inherited national belonging than strict blood-based nationalism.
 
 If the main priority is descent from the founding or long-established peoples, **rooted ancestry** is usually the more suitable form. If the priority is preserving a distinct biological group defined by common blood, **blood nationalism** is more precise.
 
 
 
-## **Blood-and-soil nationalism**
+## Blood-and-soil nationalism
 
-Blood-and-soil nationalism, the strictest form of ancestral nationalism, combines bloodline descent with ancestral rootedness in a particular homeland. The “blood” element refers to shared blood and biological descent. The “soil” element refers to a family’s rootedness in a specific land, territory or ancestral homeland.
+Blood-and-soil nationalism, the strictest form of ancestral nationalism, combines bloodline descent with ancestral rootedness in a particular homeland. The "blood" element refers to shared blood and biological descent. The "soil" element refers to a family's rootedness in a specific land, territory or ancestral homeland.
 
 Blood nationalism can be geographically portable. A person may be considered part of the nation because of descent even if they live abroad or were raised elsewhere.
 
-Blood-and-soil nationalism is stricter because a person’s family must also be rooted in the homeland itself. Its soil element is the same test that rooted ancestry uses on its own: descent from people settled in the homeland on a fixed date. Only those who meet both the bloodline and soil tests qualify, although descendants living abroad can still do so through their family’s tie.
+Blood-and-soil nationalism is stricter because a person's family must also be rooted in the homeland itself. Its soil element is the same test that rooted ancestry uses on its own: descent from people settled in the homeland on a fixed date. Only those who meet both the bloodline and soil tests qualify, although descendants living abroad can still do so through their family's tie.
 
-Stricter versions also require a person’s own lived connection to the homeland. A blood-and-soil nationalist may argue that full national belonging requires a formative connection to the ancestral land, its culture and its historical community, and not only the correct descent. These versions can exclude diaspora members who have the ancestry but were raised abroad.
+Stricter versions also require a person's own lived connection to the homeland. A blood-and-soil nationalist may argue that full national belonging requires a formative connection to the ancestral land, its culture and its historical community, and not only the correct descent. These versions can exclude diaspora members who have the ancestry but were raised abroad.
 
 
 
-## **Membership rules from mildest to strictest**
+## Membership rules from mildest to strictest
 
-Membership rules can be ranked by how soon a newcomer’s family can become members, from mildest to strictest:
+Membership rules can be ranked by how soon a newcomer's family can become members, from mildest to strictest:
 
-1. **Residence-based membership** - A person qualifies after living in the country for a minimum number of years. Newcomers themselves become members. This is the usual civic route to naturalisation.
-2. **Birthplace membership** - Anyone born in the country qualifies, a rule known as jus soli. Newcomers’ children become members.
-3. **Multigenerational membership** - A family qualifies after living in the country for a minimum number of generations or years, such as three generations or 100 years. Newcomers’ grandchildren or later descendants become members.
-4. **Fixed-date membership (rooted ancestry)** - Membership passes by descent from the people settled in the country on a fixed date, a test of a family’s rootedness in the land rather than of its bloodline. The earlier the date, the more closely it preserves the historical people. Later arrivals do not become members automatically, and the founding population can include several bloodlines and long-settled minorities.
-5. **Bloodline membership (blood nationalism)** - Membership passes by descent from the nation’s founding bloodline or bloodlines, wherever the family has lived since, sometimes with a minimum share of ancestry. Long-settled minorities outside that bloodline may not qualify.
-6. **Bloodline-and-soil membership (blood-and-soil nationalism)** - Membership requires both the bloodline and descent from people settled in the homeland on a fixed date. Stricter versions also require the person to have grown up or live there, so descendants raised abroad may not qualify.
+1. **Residence-based membership:** A person qualifies after living in the country for a minimum number of years. Newcomers themselves become members. This is the usual civic route to naturalisation.
+2. **Birthplace membership:** Anyone born in the country qualifies, a rule known as jus soli. Newcomers' children become members.
+3. **Multigenerational membership:** A family qualifies after living in the country for a minimum number of generations or years, such as three generations or 100 years. Newcomers' grandchildren or later descendants become members.
+4. **Fixed-date membership (rooted ancestry):** Membership passes by descent from the people settled in the country on a fixed date, a test of a family's rootedness in the land rather than of its bloodline. The earlier the date, the more closely it preserves the historical people. Later arrivals do not become members automatically, and the founding population can include several bloodlines and long-settled minorities.
+5. **Bloodline membership (blood nationalism):** Membership passes by descent from the nation's founding bloodline or bloodlines, wherever the family has lived since, sometimes with a minimum share of ancestry. Long-settled minorities outside that bloodline may not qualify.
+6. **Bloodline-and-soil membership (blood-and-soil nationalism):** Membership requires both the bloodline and descent from people settled in the homeland on a fixed date. Stricter versions also require the person to have grown up or live there, so descendants raised abroad may not qualify.
 
 The first three slow demographic change but do not preserve a particular people, because every settled family qualifies in time. From the fourth onward, membership is fixed by descent, and these are the forms of ancestral nationalism. Rooted ancestry and blood nationalism use different tests, so neither is narrower for everyone: rooted ancestry includes more of the people living in the country, while blood nationalism includes more descendants whose families left before the date. Blood-and-soil nationalism requires both tests, which makes it the strictest. Different rules can apply at different levels, for example fixed-date citizenship nationally, a bloodline threshold for national voting and blood-and-soil membership in a local area.
 
 
 
-## **Why focus on ancestral nationalism**
+## Why focus on ancestral nationalism
 
 The argument for using ancestral nationalism as the main comparison with civic and cultural nationalism is compelling because it is the only one of the three that actually protects a distinct people, and because, as an umbrella term, it covers every form of nationalism that does so. Civic and cultural nationalism, like the first three membership rules above, can at most delay demographic change. Ancestral nationalism fixes membership by descent, so the nation stays tied to its historical people.
 

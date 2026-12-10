@@ -10,25 +10,25 @@ Local and regional self-government can provide more substantial authority than p
 
 
 
-## **Autonomous regions**
+## Autonomous regions
 
 An autonomous region has its own institutions and defined legal powers while remaining part of a larger state. Scotland within the United Kingdom is one example of a region with its own autonomy. The scope of authority depends on the arrangement. Autonomy can provide communities with greater control over local affairs without requiring full sovereignty.
 
 
 
-## **Federalism**
+## Federalism
 
 Federalism constitutionally divides authority between a central government and federal units. Examples include Russia, Canada, Germany or the United States. The division of powers creates a durable framework through which different territories govern some matters themselves while participating in a wider state.
 
 
 
-## **Devolution and local self-government**
+## Devolution and local self-government
 
 Devolution distributes authority from the central government to regional or local institutions. A more decentralised arrangement can allow communities to maintain different institutions, traditions and priorities within a shared national framework. This is needed where people disagree about the preferred balance between civic, cultural and ancestral principles, or prefer a stricter form.
 
 
 
-## **Ancestral autonomy within civic states**
+## Ancestral autonomy within civic states
 
 Historical populations may seek regional authority where the national government remains civic nationalist. Autonomous regions or federal units could use democratic processes to determine whether the local ancestral population wants stronger self-government or particular protections. Possible objectives include:
 
@@ -42,21 +42,21 @@ The historical population could pursue national, regional and local options simu
 
 
 
-## **Civic autonomy within ancestral states**
+## Civic autonomy within ancestral states
 
 An autonomous or federal region within an ancestral nationalist country could prefer more civic arrangements. The historical population might decide to admit migrants to live and work locally and permit broader participation in local decisions. It could retain authority over broader settlement questions while creating a more open regional environment. This would allow different approaches to coexist within the same national framework.
 
 
 
-## **Why decentralisation is needed**
+## Why decentralisation is needed
 
 Even if one political model produces stronger economic outcomes or greater cohesion, people may still prefer another because they value different things. Some prioritise continuity and collective identity. Others prioritise autonomy, openness or equal citizenship.
 
-Evidence about one outcome does not eliminate those differences. A decentralised system can recognise that lasting agreement on a single political ideal is neither realistic nor always necessary. It lets people live under the arrangements they prefer and change them over time, so that no one’s preference has to be imposed on everyone else.
+Evidence about one outcome does not eliminate those differences. A decentralised system can recognise that lasting agreement on a single political ideal is neither realistic nor always necessary. It lets people live under the arrangements they prefer and change them over time, so that no one's preference has to be imposed on everyone else.
 
 
 
-## **Areas of regional decision-making**
+## Areas of regional decision-making
 
 Within their lawful powers, communities may make distinct choices about:
 
@@ -72,13 +72,13 @@ This allows experimentation without requiring the whole nation to adopt a new po
 
 
 
-## **Minority protection and internal disagreement**
+## Minority protection and internal disagreement
 
-Regional autonomy does not eliminate disagreements. Residents may differ over the region’s identity, membership expectations or political direction. Meaningful choice therefore requires opportunities to challenge decisions and revise arrangements, not merely an expectation that dissenters leave. A national majority should not have unchecked authority over regions, but local majorities should not have unchecked authority over their own minorities either.
+Regional autonomy does not eliminate disagreements. Residents may differ over the region's identity, membership expectations or political direction. Meaningful choice therefore requires opportunities to challenge decisions and revise arrangements, not merely an expectation that dissenters leave. A national majority should not have unchecked authority over regions, but local majorities should not have unchecked authority over their own minorities either.
 
 
 
-## **Shared obligations and coordination**
+## Shared obligations and coordination
 
 Decentralised communities still need to resolve questions about:
 
@@ -93,7 +93,7 @@ Preferences may change, requiring arrangements to be reviewed or renegotiated. L
 
 
 
-## **Fiscal and administrative capacity**
+## Fiscal and administrative capacity
 
 Smaller communities may not have enough revenue or administrative expertise to exercise extensive powers. Wealthier regions may benefit more readily from autonomy than poorer ones.
 
@@ -101,19 +101,19 @@ These differences create practical limits and may require shared funding or nati
 
 
 
-## **Advantages of regional experimentation**
+## Advantages of regional experimentation
 
 Regional arrangements allow people to observe different systems in practice. Successful approaches can be adopted elsewhere, while unsuccessful ones can be revised. Failures may be more contained than in a nationwide experiment. The approach can also reduce national conflict by allowing communities to pursue different preferences without requiring sovereign separation.
 
 
 
-## **Regional autonomy as an incremental path and a lasting solution**
+## Regional autonomy as an incremental path and a lasting solution
 
 For communities seeking stronger recognition of ancestral continuity, local or regional self-government may provide a more realistic short-term route than national transformation. They could develop cultural and civic institutions reflecting historical identity while respecting the rights of other residents. Over time, experience may inform wider reform. If support continued to grow, that could include national adoption of ancestral nationalism. Regional autonomy can also be a lasting solution in its own right, whether or not national change follows. Any expansion would still need to remain legally accountable, financially sustainable and responsive to those affected.
 
 
 
-## **The place of autonomy within a mixed system**
+## The place of autonomy within a mixed system
 
 A state could combine:
 

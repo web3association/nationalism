@@ -6,17 +6,17 @@ description: >-
 
 # Constitutional authority and the distribution of political power
 
-Government decisions vary in their significance for a nation’s interests, identity and continuity. Some mainly affect day-to-day administration. Others determine who belongs to the political community, who holds authority and how future decisions will be made. Sovereign and constitutional decisions are particularly important because they shape the nation-state’s future decision-making power.
+Government decisions vary in their significance for a nation's interests, identity and continuity. Some mainly affect day-to-day administration. Others determine who belongs to the political community, who holds authority and how future decisions will be made. Sovereign and constitutional decisions are particularly important because they shape the nation-state's future decision-making power.
 
 
 
-## **Political goals and technical implementation**
+## Political goals and technical implementation
 
 Political systems need to distinguish between deciding objectives and implementing them. Experts can help determine how to achieve a goal efficiently, safely and consistently. Elected or constitutionally authorised institutions generally decide which goals should be pursued. Technical expertise therefore does not remove political questions about priorities, membership or the distribution of authority.
 
 
 
-## **Membership and constitutional authority**
+## Membership and constitutional authority
 
 Migration, citizenship, voting eligibility and eligibility for office affect the composition of the political community. These decisions concern:
 
@@ -31,25 +31,25 @@ The detailed membership arrangements are discussed in **Immigration, citizenship
 
 
 
-## **Civic approaches to political authority**
+## Civic approaches to political authority
 
 Civic nationalists generally believe that citizens should have equal political rights regardless of ancestry. Once a person becomes a citizen, they are part of the civic nation. The constitution should represent the whole citizenry and protect democratic participation, common institutions and equal rights.
 
 
 
-## **Cultural approaches to political authority**
+## Cultural approaches to political authority
 
 Cultural nationalists may support equal political rights for citizens while requiring stronger cultural adaptation before naturalisation. This can include language competence, integration and commitment to the national culture. They may also seek constitutional protection for language, heritage, symbols, cultural institutions and historical traditions.
 
 
 
-## **Ancestral approaches to political authority**
+## Ancestral approaches to political authority
 
-Ancestral nationalists may argue that national voting and office-holding should remain primarily with the long-established ancestral population. They may seek constitutional protection for that population’s self-determination and continuity. A particular concern is that demographic change could enable constitutional amendments that reduce the ancestral group’s political control.
+Ancestral nationalists may argue that national voting and office-holding should remain primarily with the long-established ancestral population. They may seek constitutional protection for that population's self-determination and continuity. A particular concern is that demographic change could enable constitutional amendments that reduce the ancestral group's political control.
 
 
 
-## **Constitutions and basic laws**
+## Constitutions and basic laws
 
 Constitutions establish how the state is organised and how political authority is exercised. They may determine:
 
@@ -65,11 +65,11 @@ Different nationalist approaches place different priorities on these arrangement
 
 **Cultural nationalism** may additionally protect the national language, heritage, symbols and cultural traditions.
 
-**Ancestral nationalism** may seek explicit protection for the historical population’s self-determination and continued political authority.
+**Ancestral nationalism** may seek explicit protection for the historical population's self-determination and continued political authority.
 
 
 
-## **Elections and democratic governance**
+## Elections and democratic governance
 
 Electoral arrangements influence who gains power and how political preferences become government policy. Relevant decisions include:
 
@@ -90,7 +90,7 @@ Electoral arrangements influence who gains power and how political preferences b
 
 
 
-## **Courts and constitutional interpretation**
+## Courts and constitutional interpretation
 
 Courts interpret laws, review government action and determine how constitutional principles apply. Judicial appointments and constitutional review can have substantial long-term consequences.
 
@@ -98,11 +98,11 @@ Courts interpret laws, review government action and determine how constitutional
 
 **Cultural nationalists** may expect courts to respect inherited legal traditions and cultural continuity.
 
-**Ancestral nationalists** may be concerned that courts could interpret citizenship or equality provisions in ways that weaken ancestral self-determination. They may prefer judges who understand and prioritise the historical nation’s continuity.
+**Ancestral nationalists** may be concerned that courts could interpret citizenship or equality provisions in ways that weaken ancestral self-determination. They may prefer judges who understand and prioritise the historical nation's continuity.
 
 
 
-## **Federalism, devolution and regional authority**
+## Federalism, devolution and regional authority
 
 The distribution of power determines whether decisions are concentrated nationally or assigned to regions, provinces, states, municipalities or distinct communities. This can be especially important in multinational states or countries containing indigenous peoples, historical minorities or strong regional identities.
 
@@ -116,7 +116,7 @@ The different territorial arrangements are described in **Territorial self-gover
 
 
 
-## **Local participation and national authority**
+## Local participation and national authority
 
 Local decisions often concern services and preferences shared by residents regardless of their national membership. They may therefore permit broader participation than national constitutional decisions. However, a local decision can become nationally significant where it affects:
 
@@ -130,7 +130,7 @@ The distinction is not simply between national and local government. It also con
 
 
 
-## **Local public administration**
+## Local public administration
 
 Local administration can include:
 
@@ -150,7 +150,7 @@ Local administration can include:
 
 
 
-## **Balancing national and local decision-making**
+## Balancing national and local decision-making
 
 Different categories of decision may justify different levels of participation. A country could allow broad resident involvement in ordinary services while applying more restrictive membership rules to constitutional identity or national citizenship policy.
 

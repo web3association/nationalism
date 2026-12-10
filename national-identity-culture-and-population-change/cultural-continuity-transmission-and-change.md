@@ -10,7 +10,7 @@ Culture is a shared and learned system of meanings, values, norms, symbols and p
 
 
 
-## **Culture and heritage**
+## Culture and heritage
 
 Heritage is the cultural, historical and material legacy passed down from previous generations. Traditions, values, artefacts and historical infrastructure can all form part of that inheritance.
 
@@ -20,7 +20,7 @@ A nation may therefore care about both preserving what it has inherited and main
 
 
 
-## **Why culture changes**
+## Why culture changes
 
 Preserving culture is inherently difficult because the culture of a nation-state can constantly evolve. Changes in technology, economic conditions and social preferences can alter the environment in which people live and lead to new cultural practices. Some existing cultural aspects may become less prominent or be replaced by other forms of culture.
 
@@ -32,7 +32,7 @@ Cultural nationalism can help slow the rate of change and make a nation more del
 
 
 
-## **Culture must be transmitted**
+## Culture must be transmitted
 
 Culture is not inherited biologically. It must be taught, practised and passed between generations.
 
@@ -42,9 +42,9 @@ Preserving the populations that created and transmitted a national culture can p
 
 
 
-## **Ancestral and genetic influences on culture**
+## Ancestral and genetic influences on culture
 
-When considering whether groups can assimilate into another country’s culture, an important question is how much ancestry and genetics influence the culture itself.
+When considering whether groups can assimilate into another country's culture, an important question is how much ancestry and genetics influence the culture itself.
 
 One factor is differences in general intelligence between populations.
 
@@ -54,13 +54,13 @@ It is difficult to say that every distinct ancestral group has the intellectual 
 
 Even if intelligence were not a factor, assimilation would still depend on whether those groups want to adopt another culture fully and abandon their own.
 
-Ancestral ties to culture and heritage may also influence people’s interest in preserving another group’s culture at the expense of giving up their own.
+Ancestral ties to culture and heritage may also influence people's interest in preserving another group's culture at the expense of giving up their own.
 
-Even where people can adopt another group’s culture, it remains a question whether they will want to keep it unchanged if their own ancestral group becomes more dominant and gains greater voting power.
+Even where people can adopt another group's culture, it remains a question whether they will want to keep it unchanged if their own ancestral group becomes more dominant and gains greater voting power.
 
 
 
-## **Continuity and cultural adaptation**
+## Continuity and cultural adaptation
 
 A population may want to preserve its culture without preventing every form of change. The difficulty is deciding how much change is acceptable and who has the authority to decide.
 
@@ -70,7 +70,7 @@ Efforts to preserve culture can therefore develop into cultural gatekeeping, nos
 
 
 
-## **Shared culture and social cohesion**
+## Shared culture and social cohesion
 
 Where people share a common culture, there may be fewer differences over ways of life and fewer opportunities for conflict over those differences.
 
@@ -82,7 +82,7 @@ Where assimilation is possible, it can help maintain a common culture. Where it 
 
 
 
-## **Preserving culture through institutions**
+## Preserving culture through institutions
 
 Culture and heritage can be transmitted through institutions over time. Schools, language policy, cultural institutions, archives, museums, public broadcasting, national symbols and commemorations can all influence what is passed to future generations.
 

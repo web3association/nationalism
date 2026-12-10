@@ -10,7 +10,7 @@ The principal difference between civic, cultural and ancestral nationalism conce
 
 
 
-## **Civic nationalism and civic-state continuity**
+## Civic nationalism and civic-state continuity
 
 Civic nationalism makes citizenship and political membership the main basis of the nation. Its institutions can persist as people from different backgrounds become citizens, provided those citizens continue to support the political order.
 
@@ -18,7 +18,7 @@ However, distinct populations have not all created the same institutions or held
 
 
 
-## **Cultural nationalism and civic-state continuity**
+## Cultural nationalism and civic-state continuity
 
 Cultural nationalism is generally more selective because newcomers are expected to demonstrate assimilation. Greater cultural and political alignment may help protect civic institutions.
 
@@ -26,7 +26,7 @@ However, cultural knowledge or participation does not guarantee enduring commitm
 
 
 
-## **Ancestral nationalism and civic-state continuity**
+## Ancestral nationalism and civic-state continuity
 
 Ancestral nationalism may preserve civic institutions more reliably by maintaining the population that established, inherited and developed them. Its membership boundary is more selective because it is connected to descent from the historical population.
 
@@ -34,7 +34,7 @@ Nevertheless, ancestral continuity does not guarantee stable political beliefs. 
 
 
 
-## **Civic nationalism and cultural continuity**
+## Civic nationalism and cultural continuity
 
 Civic nationalism can support an official language, shared history, national symbols, public culture and cultural institutions. However, it generally permits citizens from different ancestral and cultural backgrounds to belong on equal terms. Their traditions may therefore become increasingly prominent or eventually predominant.
 
@@ -42,7 +42,7 @@ Where civic membership is prioritised over cultural preservation, the historical
 
 
 
-## **Cultural nationalism and cultural continuity**
+## Cultural nationalism and cultural continuity
 
 Cultural nationalism directly seeks to preserve language, customs, symbols, traditions and social norms. By linking membership to cultural adaptation, it can maintain a stronger connection with the identity that historically shaped the nation. This can support continuity in:
 
@@ -56,7 +56,7 @@ It is therefore presented as more effective than civic nationalism at cultural p
 
 
 
-## **Ancestral nationalism and cultural continuity**
+## Ancestral nationalism and cultural continuity
 
 Ancestral nationalism anchors the nation in a continuing historical population. Because that population created and transmitted the culture, preserving it can provide the strongest basis for maintaining inherited traditions, language, symbols and memory.
 
@@ -64,7 +64,7 @@ The model does not depend on outsiders successfully assimilating as a route to f
 
 
 
-## **Civic nationalism and ancestral continuity**
+## Civic nationalism and ancestral continuity
 
 Civic nationalism does not require descent from the historical population. It therefore provides no inherent guarantee that the ancestral population will retain its historical demographic position.
 
@@ -72,15 +72,15 @@ Naturalisation can produce growing communities whose lineage differs from that o
 
 
 
-## **Cultural nationalism and ancestral continuity**
+## Cultural nationalism and ancestral continuity
 
-Cultural membership can be acquired by people from different ancestral backgrounds. Even successful assimilation therefore does not preserve the historical population’s lineage.
+Cultural membership can be acquired by people from different ancestral backgrounds. Even successful assimilation therefore does not preserve the historical population's lineage.
 
 Cultural requirements may slow demographic change by making membership more demanding, but they do not prevent it. For those who regard ancestry as essential to nationhood, cultural nationalism remains insufficient.
 
 
 
-## **Ancestral nationalism and population preservation**
+## Ancestral nationalism and population preservation
 
 Ancestral nationalism is the most direct of the three models for preserving the historical population because citizenship is linked to descent. It reduces the extent to which naturalisation changes the core national membership.
 
@@ -88,15 +88,15 @@ For those who regard ancestry as essential, this provides the strongest protecti
 
 
 
-## **Civic membership and political equality**
+## Civic membership and political equality
 
 Civic nationalism treats citizens as equal members regardless of ancestry. This can be particularly suitable for mixed societies where no single ancestral or cultural identity dominates. It provides a shared political identity without requiring agreement about a common lineage.
 
-Its openness also means that the historical population does not retain an exclusive right to determine the nation’s future. As new citizens gain influence, political authority increasingly reflects the whole electorate.
+Its openness also means that the historical population does not retain an exclusive right to determine the nation's future. As new citizens gain influence, political authority increasingly reflects the whole electorate.
 
 
 
-## **Cultural membership and political equality**
+## Cultural membership and political equality
 
 Cultural nationalism can also provide equal political rights once someone becomes a citizen. The main distinction concerns the conditions for entry. This can combine political equality with a shared public culture, but it makes the assessment of cultural membership especially important.
 
@@ -104,7 +104,7 @@ People may satisfy formal requirements while remaining socially separate. Others
 
 
 
-## **Ancestral membership and unequal political status**
+## Ancestral membership and unequal political status
 
 Ancestral nationalism may distinguish between legal citizenship and political membership. People with limited ancestral ties may receive legal belonging but not the same national voting or representation rights. This can protect ancestral self-determination while producing unequal citizenship.
 
@@ -112,17 +112,17 @@ Even where legal protections exist, unequal political influence can create resen
 
 
 
-## **Self-determination**
+## Self-determination
 
-Under civic nationalism, new citizens become equal participants in deciding the country’s future. As the electorate changes, the historical population may find it harder to preserve its preferred way of life or reverse earlier migration decisions.
+Under civic nationalism, new citizens become equal participants in deciding the country's future. As the electorate changes, the historical population may find it harder to preserve its preferred way of life or reverse earlier migration decisions.
 
 Cultural nationalism can produce a similar outcome because assimilated newcomers also receive political influence. Even substantial cultural adaptation does not eliminate disagreements about whose preferences should guide the nation.
 
-Ancestral nationalism is designed to retain political authority primarily within the historical population. For supporters, this is a central advantage: the nation’s laws and institutions remain more directly connected to that population’s interests and priorities.
+Ancestral nationalism is designed to retain political authority primarily within the historical population. For supporters, this is a central advantage: the nation's laws and institutions remain more directly connected to that population's interests and priorities.
 
 
 
-## **Emotional attachment**
+## Emotional attachment
 
 A nation defined mainly through political values may struggle to generate the same depth of attachment as one grounded in shared history, culture or ancestry.
 
@@ -134,7 +134,7 @@ Ancestral nationalism can create a particularly strong connection between people
 
 
 
-## **Solidarity and cultural cohesion**
+## Solidarity and cultural cohesion
 
 Where cultural assimilation is achievable, cultural nationalism can reinforce trust, belonging and mutual obligation. It may support cooperation, civic duty, public participation and collective sacrifice. However, the more complex the culture, the harder complete assimilation becomes.
 
@@ -144,7 +144,7 @@ Ancestral nationalism reduces reliance on assimilation as a path to citizenship,
 
 
 
-## **Cultural stagnation and personal freedom**
+## Cultural stagnation and personal freedom
 
 Preserving culture raises questions about who defines it and how much change is acceptable. If standards become rigid, preservation can turn into cultural gatekeeping, nostalgia politics, resistance to beneficial adaptation and disputes over authenticity. Newcomers may feel pressured to suppress parts of their background.
 
@@ -152,7 +152,7 @@ Members of the historical population may also disagree with the dominant cultura
 
 
 
-## **Intelligence, inherited characteristics and dysgenic concerns**
+## Intelligence, inherited characteristics and dysgenic concerns
 
 Differences in general intelligence and behaviours between populations can be highly relevant to long-term outcomes. Some differences may be reduced through environmental improvements, including nutrition and education.
 
@@ -166,7 +166,7 @@ It is therefore seen as a more effective solution for reducing uncertainty about
 
 
 
-## **Diversity within states and between nations**
+## Diversity within states and between nations
 
 Civic and cultural nationalism can increase diversity within a state by admitting people from different backgrounds. However, if historical identities and cultures are eventually replaced, the diversity between distinct nations could decline.
 
@@ -176,9 +176,9 @@ Ancestral nationalism is presented as a way to protect global diversity by prese
 
 
 
-## **Intergenerational orientation**
+## Intergenerational orientation
 
-Ancestral nationalism’s focus on descent naturally emphasises future generations. It may give greater priority to:
+Ancestral nationalism's focus on descent naturally emphasises future generations. It may give greater priority to:
 
 * Family formation.
 * Birth rates.
@@ -191,7 +191,7 @@ Its political horizon is therefore connected to both ancestors and descendants r
 
 
 
-## **Other people-continuity models**
+## Other people-continuity models
 
 The broader terminology includes approaches beyond the three principal models. Their preservation effects differ according to how they define the protected population.
 
@@ -225,7 +225,7 @@ Where biological descent is the principal concern, blood nationalism provides on
 
 **Rooted ancestry**
 
-Because it counts everyone settled in the country on a fixed date, rooted ancestry can include more than one historically rooted population. It may recognise groups that have participated in the nation’s formation or development over centuries without sharing the majority’s bloodline. This can reduce permanent exclusion and statelessness compared with strict blood nationalism.
+Because it counts everyone settled in the country on a fixed date, rooted ancestry can include more than one historically rooted population. It may recognise groups that have participated in the nation's formation or development over centuries without sharing the majority's bloodline. This can reduce permanent exclusion and statelessness compared with strict blood nationalism.
 
 
 

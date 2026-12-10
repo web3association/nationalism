@@ -20,7 +20,7 @@ These areas often involve sensitive information or powers that justify stronger 
 
 
 
-## **Defence and national security**
+## Defence and national security
 
 Relevant decisions include:
 
@@ -40,7 +40,7 @@ Relevant decisions include:
 
 
 
-## **Policing and internal security**
+## Policing and internal security
 
 Internal security includes:
 
@@ -60,7 +60,7 @@ Internal security includes:
 
 
 
-## **Border security and immigration enforcement**
+## Border security and immigration enforcement
 
 Border enforcement concerns:
 
@@ -81,7 +81,7 @@ The choice of whom to admit is considered in **Immigration policy: scale, select
 
 
 
-## **International relations and diplomacy**
+## International relations and diplomacy
 
 Foreign-policy decisions include:
 
@@ -104,7 +104,7 @@ Foreign-policy decisions include:
 
 
 
-## **Foreign ownership and strategic assets**
+## Foreign ownership and strategic assets
 
 Ownership can affect sovereignty where it concerns:
 
@@ -126,7 +126,7 @@ Ownership can affect sovereignty where it concerns:
 
 
 
-## **Foreign influence through communities**
+## Foreign influence through communities
 
 States, parties, religious authorities and organisations can seek influence through diaspora communities. This may involve:
 
@@ -154,7 +154,7 @@ Not every job raises the same level of risk. Sensitive positions may provide acc
 
 
 
-## **Administrative oversight**
+## Administrative oversight
 
 Public accountability requires institutions that can identify misconduct, misuse of resources and improper influence. Relevant mechanisms include:
 
@@ -173,7 +173,7 @@ Public accountability requires institutions that can identify misconduct, misuse
 
 
 
-## **Security, accountability and institutional design**
+## Security, accountability and institutional design
 
 Security policy is not only about identifying potential threats. It also concerns how institutions remain competent, transparent and accountable while exercising sensitive powers. The appropriate arrangements may differ between military command, public office, technical infrastructure, policing and ordinary employment.
 

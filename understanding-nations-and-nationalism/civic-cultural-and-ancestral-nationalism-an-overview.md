@@ -10,7 +10,7 @@ Three distinct forms of nationalism are used throughout this analysis: civic nat
 
 
 
-## **Civic nationalism**
+## Civic nationalism
 
 Civic nationalism defines the nation through shared citizenship, laws, political institutions, civic values and participation in a common public life. It prioritises civic-state continuity, seeking to preserve:
 
@@ -20,7 +20,7 @@ Civic nationalism defines the nation through shared citizenship, laws, political
 * Civic unity.
 * Equal citizenship.
 
-Belonging to the nation comes from a person’s commitment to the state and its principles rather than their ancestral or cultural background.
+Belonging to the nation comes from a person's commitment to the state and its principles rather than their ancestral or cultural background.
 
 A civic nation is usually built around constitutional government, equal citizenship, rule of law, individual rights and participation in public life. People from different backgrounds can belong to the same civic nation if they accept and support its shared political framework.
 
@@ -28,13 +28,13 @@ Civic nationalism is inclusive in principle. Its national identity and culture c
 
 
 
-## **Cultural nationalism**
+## Cultural nationalism
 
 Cultural nationalism defines the nation through a shared culture, including language, customs, traditions, beliefs, social norms, historical memory and a way of life.
 
-It prioritises cultural continuity, seeking to preserve and transmit the nation’s culture across generations. Education, assimilation and common cultural practices can support that objective.
+It prioritises cultural continuity, seeking to preserve and transmit the nation's culture across generations. Education, assimilation and common cultural practices can support that objective.
 
-The nation is understood as a cultural community. People may be considered part of it if they adopt or participate in its dominant culture, even when they do not share the majority population’s ancestry.
+The nation is understood as a cultural community. People may be considered part of it if they adopt or participate in its dominant culture, even when they do not share the majority population's ancestry.
 
 Cultural nationalism is conditionally inclusive. Outsiders may gain belonging through cultural assimilation or integration, but cultural adaptation is expected.
 
@@ -42,7 +42,7 @@ Its national identity is partially flexible. New members are generally expected 
 
 
 
-## **Ancestral nationalism**
+## Ancestral nationalism
 
 Ancestral nationalism defines the nation through continuity with a distinct historical people, including shared ancestry and lineage. It is used here as an umbrella for rooted ancestry, blood nationalism and blood-and-soil nationalism, which differ in how strictly descent is defined.
 
@@ -54,7 +54,7 @@ Ancestral nationalism is exclusive in principle. People without the required anc
 
 
 
-## **Multiracial and multicultural societies**
+## Multiracial and multicultural societies
 
 Nationalism does not necessarily require a nation-state to be ancestrally homogeneous or monocultural. Each nation-state may adopt different rules for membership, residence and cultural expectations.
 
@@ -66,7 +66,7 @@ Nationalism does not necessarily require a nation-state to be ancestrally homoge
 
 
 
-## **Related but distinct policy choices**
+## Related but distinct policy choices
 
 Immigration levels, citizenship rules, national identity and integration policies should be considered as separate dimensions rather than points on a single political spectrum.
 

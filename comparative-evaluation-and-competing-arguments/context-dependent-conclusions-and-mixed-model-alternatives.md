@@ -6,13 +6,13 @@ description: >-
 
 # Context-dependent conclusions and mixed-model alternatives
 
-No single nationalist model is presented as equally suitable for every society. The appropriate arrangement depends on historical circumstances, the population’s priorities and the practical consequences of membership rules. The central distinction is between societies prioritising political openness, those prioritising culture and those prioritising ancestral continuity.
+No single nationalist model is presented as equally suitable for every society. The appropriate arrangement depends on historical circumstances, the population's priorities and the practical consequences of membership rules. The central distinction is between societies prioritising political openness, those prioritising culture and those prioritising ancestral continuity.
 
-The conclusions below apply at two levels. At the nation-state level, they identify which model may be the most pragmatic for a whole country. At the local and regional level, communities should be able to choose differently, including forms stricter or more open than the national one, so that nobody’s preference is imposed on everyone else.
+The conclusions below apply at two levels. At the nation-state level, they identify which model may be the most pragmatic for a whole country. At the local and regional level, communities should be able to choose differently, including forms stricter or more open than the national one, so that nobody's preference is imposed on everyone else.
 
 
 
-## **When civic nationalism is most suitable**
+## When civic nationalism is most suitable
 
 Civic nationalism is most suitable for newly formed, mixed or institution-based states that prioritise:
 
@@ -40,7 +40,7 @@ However, it can still require strict immigration controls if the population want
 
 
 
-## **When cultural nationalism is most suitable**
+## When cultural nationalism is most suitable
 
 Cultural nationalism is most suitable where the population wants a stable common culture but does not regard ancestry as the essential basis of membership. It allows outsiders to join if they adopt the language, customs, public norms and political framework. It therefore suits societies seeking some openness while placing more weight on cultural continuity than a purely civic approach.
 
@@ -54,7 +54,7 @@ For this reason, the model is presented as most effective where only a relativel
 
 
 
-## **When ancestral nationalism is most suitable**
+## When ancestral nationalism is most suitable
 
 Ancestral nationalism is most suitable for historical nation-states prioritising population continuity, self-determination, inherited identity, historical culture, heritage and long-term preservation.
 
@@ -81,7 +81,7 @@ Ancestral nationalism can permit temporary or long-term residence without granti
 
 
 
-## **Why ancestral nationalism is more pragmatic nationally than stricter variants**
+## Why ancestral nationalism is more pragmatic nationally than stricter variants
 
 At the nation-state level, ancestral nationalism in its rooted form is presented as the clearest way to preserve a historical population while retaining more flexibility than its strict blood and blood-and-soil forms.
 
@@ -118,7 +118,7 @@ Blood nationalism may be easier to envisage where those that will be excluded ha
 
 
 
-## **A pragmatic starting point**
+## A pragmatic starting point
 
 For states previously organised on a civic basis, milder nativist approaches or rooted ancestry may be more practical than strict blood nationalism. They could begin addressing demographic change without requiring membership to depend entirely on common blood.
 
@@ -130,13 +130,13 @@ For the same reason, it is impractical in the short term to change a whole count
 
 
 
-## **The overall case for ancestral nationalism**
+## The overall case for ancestral nationalism
 
 Where preserving a historical population is the priority, the argument for ancestral nationalism as a pragmatic solution at the nation-state level is compelling because it balances protecting that population with accommodating practical complexity, and because it is more workable nationally than stricter alternatives, particularly in the short term. This does not imply that national adoption will be easy or that every state will choose it. Nor does it rank ancestral nationalism above the forms that local and regional communities may prefer for themselves.
 
 
 
-## **Local and regional solutions alongside national ones**
+## Local and regional solutions alongside national ones
 
 Local and regional solutions are needed whichever model a nation-state adopts, because people within it have different preferences. A population seeking stronger continuity protections could pursue:
 
@@ -152,7 +152,7 @@ Communities could choose stricter forms than a nation-state would, such as blood
 
 
 
-## **Combining models within states**
+## Combining models within states
 
 An ancestral nationalist state could permit more civic participation in:
 
@@ -166,13 +166,13 @@ An ancestral nationalist state could also permit stricter arrangements, such as 
 
 
 
-## **Preserving old societies and creating new ones**
+## Preserving old societies and creating new ones
 
 The proposed broader combination is to protect historical populations and cultures while leaving room for new civic or cultural societies. Older nations may place greater value on inherited continuity. New communities may accept a fluid identity from their beginning. The world could therefore preserve existing diversity while creating additional ways for people to live together.
 
 
 
-## **Why a single model is insufficient**
+## Why a single model is insufficient
 
 Communities remain uncertain about outcomes until they observe institutions in practice. They may also disagree about values even after outcomes are known.
 
@@ -182,7 +182,7 @@ Local and regional alternatives can allow comparison and voluntary adoption with
 
 
 
-## **Pluralism within each model**
+## Pluralism within each model
 
 The same principle should apply whichever approach becomes dominant, including liberalism. Communities favouring civic openness should retain meaningful room within societies emphasising ancestry or culture. Communities favouring historical continuity, including those preferring stricter forms than the national one, should retain meaningful room within civic, cultural and ancestral societies.
 
@@ -190,6 +190,6 @@ Private association and territorial government remain different, however. Where 
 
 
 
-## **From comparison to political change**
+## From comparison to political change
 
 The conclusions above identify the settings in which each model is considered most suitable. They do not settle how an existing society can move from one arrangement to another. Changing citizenship, political participation or territorial authority creates additional questions of consent, constitutional procedure, existing rights, transition costs, international obligations and institutional legitimacy. Those questions are addressed in the next section.

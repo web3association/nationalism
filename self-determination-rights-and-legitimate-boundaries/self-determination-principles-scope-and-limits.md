@@ -6,15 +6,15 @@ description: >-
 
 # Self-determination: principles, scope and limits
 
-Self-determination concerns a population’s political status and its ability to make collective decisions and control its future.
+Self-determination concerns a population's political status and its ability to make collective decisions and control its future.
 
-The underlying idea is that distinct groups should be able to govern themselves and be free from the control and power of other groups. Each group should be able to decide how it is governed, and no group’s choice should become a means of oppressing another.
+The underlying idea is that distinct groups should be able to govern themselves and be free from the control and power of other groups. Each group should be able to decide how it is governed, and no group's choice should become a means of oppressing another.
 
 Self-determination is recognised in international law and reflected in treaties and United Nations instruments recognising the right of peoples to determine their political status and pursue economic, social and cultural development. Its purpose is to protect distinct groups and their ability to govern themselves.
 
 
 
-## **Why self-determination matters**
+## Why self-determination matters
 
 Groups may want to preserve and pass on:
 
@@ -28,13 +28,13 @@ Every meaningful group has boundaries concerning who belongs, who participates, 
 
 For nations and peoples, those boundaries may concern language, religion, legal traditions, historical memory, ancestry, political institutions or relationships to a homeland.
 
-If another group gains control over a people’s political future, that people may lose the ability to protect these things. Schools, laws, public symbols, land use, migration rules, cultural institutions and political priorities may gradually be shaped by others.
+If another group gains control over a people's political future, that people may lose the ability to protect these things. Schools, laws, public symbols, land use, migration rules, cultural institutions and political priorities may gradually be shaped by others.
 
 Self-determination gives communities a means of establishing collective boundaries around what matters most to them.
 
 
 
-## **Historical connections to a homeland**
+## Historical connections to a homeland
 
 Self-determination is particularly important where a group has a longstanding connection to a homeland.
 
@@ -46,17 +46,17 @@ Groups ranging from small communities to nations should be able to govern themse
 
 
 
-## **Internal and external self-determination**
+## Internal and external self-determination
 
-**Internal self-determination** concerns a people’s pursuit of political, economic, social and cultural development within an existing state.
+**Internal self-determination** concerns a people's pursuit of political, economic, social and cultural development within an existing state.
 
-**External self-determination** concerns a people’s international political status in relation to other states, particularly in colonial or occupied contexts.
+**External self-determination** concerns a people's international political status in relation to other states, particularly in colonial or occupied contexts.
 
 The distinction concerns where the right is exercised and what it seeks to change.
 
 
 
-## **Equal participation and collective continuity**
+## Equal participation and collective continuity
 
 Internal self-determination is sometimes presented as a right protecting political participation, representation, equality and non-discrimination.
 
@@ -66,9 +66,9 @@ If new groups receive voting rights, their relative population size may grow thr
 
 Their political and cultural influence may increase until they become dominant. Over the long term, they might replace the historical population.
 
-From the historical population’s perspective, this can mean losing self-determination because another group’s interests increasingly shape national life.
+From the historical population's perspective, this can mean losing self-determination because another group's interests increasingly shape national life.
 
-If the historical population then wants to end that influence, separating the country into two states may not appear fair. The newer group entered through the historical population’s invitation, yet separation might give it territory and a state against the original population’s wishes.
+If the historical population then wants to end that influence, separating the country into two states may not appear fair. The newer group entered through the historical population's invitation, yet separation might give it territory and a state against the original population's wishes.
 
 Giving migrants citizenship and political participation therefore does not always produce desirable outcomes.
 
@@ -78,29 +78,29 @@ The demographic mechanisms underlying these concerns are discussed in **Demograp
 
 
 
-## **Which groups should self-determination protect?**
+## Which groups should self-determination protect?
 
 The central questions are:
 
-* Which group’s self-determination should take priority at the national level?
-* Which group’s continuity needs protection?
+* Which group's self-determination should take priority at the national level?
+* Which group's continuity needs protection?
 * What makes one claim stronger than another?
 
 Historically rooted ancestral groups and distinct societies with long-developed cultural and political institutions are proposed here as the two most compelling groupings at the national level. Priority at that level does not exclude others. Local and regional self-government allow several groups, including those defined by civic, cultural or stricter preferences, to exercise self-determination within the same state.
 
 
 
-## **Protecting distinct ancestries**
+## Protecting distinct ancestries
 
 Ancestry concerns descent and origin. People may share a similar genetic ancestry through lineage extending across many generations. Shared ancestry may include adaptations associated with visible differences such as height, facial features, bone structure and skin colour. Such populations may want to protect their continuity as distinct groups.
 
 One of the most reliable ways to do so is to secure self-determination in the homeland from which they originated. Ancestrally based self-determination can help prevent external groups from negatively influencing continuity.
 
-Self-government can allow the group to prioritise its members’ access to housing, food, education and public services, supporting livelihoods and continued existence. Protecting distinct ancestral backgrounds is presented here as a compelling way to preserve human diversity.
+Self-government can allow the group to prioritise its members' access to housing, food, education and public services, supporting livelihoods and continued existence. Protecting distinct ancestral backgrounds is presented here as a compelling way to preserve human diversity.
 
 
 
-## **Protecting distinct societies**
+## Protecting distinct societies
 
 A distinct society may develop its own culture and heritage over generations, alongside land development and infrastructure.
 
@@ -112,7 +112,7 @@ They have the closest connection to what they developed and experience of how it
 
 
 
-## **Distinct ancestries and distinct societies**
+## Distinct ancestries and distinct societies
 
 Protecting ancestry often means protecting both the people and the society they built in their homeland.
 
@@ -128,7 +128,7 @@ A more detailed Australia example and the proposed ways of handling these compet
 
 
 
-## **Proportionality and forms of self-government**
+## Proportionality and forms of self-government
 
 Self-determination can be exercised through:
 
@@ -143,13 +143,13 @@ Different communities may require different levels of authority. Preserving a la
 
 In some circumstances, a stronger claim to independence may arise. A legitimate interest in continuity does not automatically establish the need for a separate state if other arrangements are sufficient.
 
-The question is what degree of authority addresses the community’s concerns while respecting others affected.
+The question is what degree of authority addresses the community's concerns while respecting others affected.
 
 
 
-## **Self-determination and political membership**
+## Self-determination and political membership
 
-Protecting a distinct group’s self-determination may mean not giving other people citizenship or political membership within the same system.
+Protecting a distinct group's self-determination may mean not giving other people citizenship or political membership within the same system.
 
 Giving other groups voting rights can create competing power relationships. If another group grows into a majority, the original group may lose the capacity to govern its own future.
 
@@ -161,6 +161,6 @@ Applied to these communities, self-determination can provide a more reliable mea
 
 
 
-## **Resources**
+## Resources
 
 International IDEA, _Self-determination_: [\*\*](https://www.idea.int/sites/default/files/publications/self-determination-constitution-brief.pdf)[https://www.idea.int/sites/default/files/publications/self-determination-constitution-brief.pdf\*\*](https://www.idea.int/sites/default/files/publications/self-determination-constitution-brief.pdf**)

@@ -8,27 +8,27 @@ description: >-
 
 Most political decisions concern how a nation is governed. Others concern who belongs to the nation and who has the power to govern it. This distinction provides a useful starting point for deciding when to use direct democracy.
 
-Representatives can handle most government responsibilities, while citizens have a direct voice in selected foundational decisions - particularly major changes to migration, citizenship and voting arrangements. The purpose is not to replace representative government, but to identify decisions for which explicit public consent is especially important.
+Representatives can handle most government responsibilities, while citizens have a direct voice in selected foundational decisions—particularly major changes to migration, citizenship and voting arrangements. The purpose is not to replace representative government, but to identify decisions for which explicit public consent is especially important.
 
 
 
-## **What direct democracy adds**
+## What direct democracy adds
 
-Direct democracy allows people to vote on a specific proposal rather than delegate the decision entirely to elected representatives. Its central advantage is that a person can express a preference independently of a party’s wider programme.
+Direct democracy allows people to vote on a specific proposal rather than delegate the decision entirely to elected representatives. Its central advantage is that a person can express a preference independently of a party's wider programme.
 
-Someone might support a party’s education and economic policies while strongly disagreeing with its approach to citizenship. A general election cannot neatly communicate that distinction; a separate public vote can.
+Someone might support a party's education and economic policies while strongly disagreeing with its approach to citizenship. A general election cannot neatly communicate that distinction; a separate public vote can.
 
-Representative democracy asks: **“Who should decide on our behalf?”**
+Representative democracy asks: **"Who should decide on our behalf?"**
 
-Direct democracy asks: **“What should we decide?”**
+Direct democracy asks: **"What should we decide?"**
 
 Both have a place. The challenge is choosing which decisions benefit from direct public involvement and which are better delegated.
 
 
 
-## **Why we cannot vote on everything**
+## Why we cannot vote on everything
 
-Expecting everyone to investigate and vote on every government decision would demand too much time and attention. Some matters require specialist knowledge, confidential information or an immediate response. Others concern detailed administration rather than a meaningful choice about society’s direction. Direct democracy is most compelling where:
+Expecting everyone to investigate and vote on every government decision would demand too much time and attention. Some matters require specialist knowledge, confidential information or an immediate response. Others concern detailed administration rather than a meaningful choice about society's direction. Direct democracy is most compelling where:
 
 * The proposal and its trade-offs can be explained clearly.
 * There is sufficient time for public discussion.
@@ -40,13 +40,13 @@ Consequences matter too. A decision that is difficult to reverse deserves strong
 
 
 
-## **Why membership decisions are different**
+## Why membership decisions are different
 
 Migration, citizenship and voting arrangements address connected but distinct questions:
 
-* **Migration** - Who may enter, live and settle in the country?
-* **Citizenship** - Who may become a recognised member of the political community, and under what conditions?
-* **Voting arrangements** - Who may participate in collective decisions, and how is political influence organised?
+* **Migration:** Who may enter, live and settle in the country?
+* **Citizenship:** Who may become a recognised member of the political community, and under what conditions?
+* **Voting arrangements:** Who may participate in collective decisions, and how is political influence organised?
 
 These decisions concern not only government policy but also the composition and future authority of the political community.
 
@@ -58,7 +58,7 @@ Direct public approval can provide an additional check. It does not eliminate th
 
 
 
-## **Major frameworks rather than every adjustment**
+## Major frameworks rather than every adjustment
 
 Direct democracy need not mean holding a referendum on every visa category, administrative adjustment or individual application. A public vote could instead address a clearly defined framework, such as:
 
@@ -72,30 +72,30 @@ Representatives and administrators could then implement the approved framework w
 
 
 
-## **Who should participate?**
+## Who should participate?
 
 The electorate should be identified before the proposal is decided. Different decisions may involve different populations:
 
 * National membership questions concern the national political community.
 * Local infrastructure decisions may justify participation by a broader range of residents.
-* Internal association decisions may concern the association’s members.
+* Internal association decisions may concern the association's members.
 * Territorial autonomy proposals may affect both the group seeking recognition and other residents.
 
-A vote demonstrating what a community wants does not automatically establish its authority over everyone affected. For example, a consultation among members of an ancestral, cultural or religious community can express that community’s preference for autonomy. Whether the requested public powers should be granted is a further question.
+A vote demonstrating what a community wants does not automatically establish its authority over everyone affected. For example, a consultation among members of an ancestral, cultural or religious community can express that community's preference for autonomy. Whether the requested public powers should be granted is a further question.
 
 
 
-## **The difficulty of voting on voting rights**
+## The difficulty of voting on voting rights
 
 A proposal to change the electorate creates a particular problem: who should vote on that change?
 
-If the proposal excludes some existing voters, defining the referendum electorate according to the proposed new rules would already assume part of the outcome. The process therefore needs an independently justified basis for participation rather than allowing the proposal’s supporters simply to define the electorate most likely to approve it.
+If the proposal excludes some existing voters, defining the referendum electorate according to the proposed new rules would already assume part of the outcome. The process therefore needs an independently justified basis for participation rather than allowing the proposal's supporters simply to define the electorate most likely to approve it.
 
 This does not prevent communities from conducting their own consultations. It distinguishes an expression of group preference from a binding decision about the wider political order. The broader issue is discussed in **Constitutional change, consent and democratic legitimacy**.
 
 
 
-## **Evidence informs the choice; it cannot make the choice**
+## Evidence informs the choice; it cannot make the choice
 
 There is no single answer to how open a nation should be, what citizenship should require or how much continuity it should prioritise.
 
@@ -107,7 +107,7 @@ Preferences help determine the goals. Evidence helps assess whether the proposed
 
 
 
-## **Other compelling uses of direct democracy**
+## Other compelling uses of direct democracy
 
 
 
@@ -135,7 +135,7 @@ Direct input may help establish broad priorities. Professional and operational d
 
 
 
-## **Decisions better left to representatives and specialists**
+## Decisions better left to representatives and specialists
 
 Direct democracy is less compelling for:
 
@@ -149,7 +149,7 @@ Individual court cases should not become popularity contests. Nor should individ
 
 
 
-## **Designing a meaningful public vote**
+## Designing a meaningful public vote
 
 A referendum is useful only if people understand what they are deciding. The process should make clear:
 
@@ -164,11 +164,11 @@ Questions should avoid combining several separable decisions into a single packa
 
 
 
-## **Direct democracy and safeguards**
+## Direct democracy and safeguards
 
 Public approval is important, but it does not resolve every question of justification. A majority preference does not, by itself, establish that a particular restriction on citizenship, residence or political participation is appropriate.
 
-Proposals affecting established status require separate consideration of their effects, alternatives and safeguards. Likewise, a local majority’s preference does not automatically settle a neighbouring community’s claim or authorise coercive measures. The relevant distinction is between:
+Proposals affecting established status require separate consideration of their effects, alternatives and safeguards. Likewise, a local majority's preference does not automatically settle a neighbouring community's claim or authorise coercive measures. The relevant distinction is between:
 
 * Establishing what people want.
 * Deciding what authority they may legitimately exercise.
@@ -178,7 +178,7 @@ The community-level framework is developed in **Applying self-determination: pow
 
 
 
-## **Participation without constant voting**
+## Participation without constant voting
 
 Direct involvement can include consultation and deliberation before a binding decision. Not every request for public input needs to become a referendum.
 
@@ -188,11 +188,11 @@ Digital tools may make participation easier, but lower administrative costs do n
 
 
 
-## **Start with the decisions that define the nation**
+## Start with the decisions that define the nation
 
 Local projects may be the easiest place to introduce direct democracy. Ease of implementation, however, is not the same as democratic importance. If the objective is explicit consent over foundational choices, major migration, citizenship and voting arrangements make a particularly strong case.
 
-They concern who may settle, who becomes a member and who helps determine the country’s future. This is a reasoned priority, not an objective ranking applicable in every circumstance. The proposal must still be clear, the electorate justified, alternatives workable and affected people’s rights considered.
+They concern who may settle, who becomes a member and who helps determine the country's future. This is a reasoned priority, not an objective ranking applicable in every circumstance. The proposal must still be clear, the electorate justified, alternatives workable and affected people's rights considered.
 
 The guiding principle is straightforward:
 

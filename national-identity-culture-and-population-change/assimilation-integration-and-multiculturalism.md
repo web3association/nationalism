@@ -12,7 +12,7 @@ These approaches involve different expectations about whether newcomers should a
 
 
 
-## **Monocultural and multicultural societies**
+## Monocultural and multicultural societies
 
 A monocultural society is one in which everyone adopts the same culture. A multicultural society contains multiple distinct cultural groups, each with its own culture.
 
@@ -22,7 +22,7 @@ People with different heritages and cultures may live together in peace and harm
 
 
 
-## **Assimilation**
+## Assimilation
 
 Assimilation occurs when migrants adopt the dominant culture, language, norms, values and behaviours of the host society to such an extent that their original cultural distinctiveness largely disappears.
 
@@ -34,7 +34,7 @@ Cultural differences can potentially be adopted by immigrant groups, so assimila
 
 
 
-## **The difficulty of full assimilation**
+## The difficulty of full assimilation
 
 In practice, assimilation can be extremely difficult because of the number of differences migrants would need to abandon to adopt the host culture fully.
 
@@ -44,27 +44,27 @@ People may abandon some practices without stripping themselves of their historic
 
 
 
-## **Assimilation and immigration levels**
+## Assimilation and immigration levels
 
 Assimilation becomes more difficult as immigration increases. When many migrants arrive during a similar period, they can more easily find others who share their background. This makes it easier to maintain their own culture and norms, or adopt those of other immigrant communities, without experiencing the host culture as extensively.
 
 If assimilation is to occur without changing the host culture, it will likely require relatively small annual inflows. This allows newcomers time and exposure to adopt the existing culture.
 
-Even then, intermixing could change the country’s genetic composition, including physical traits. The host population would need to accept that certain differences could become more dominant.
+Even then, intermixing could change the country's genetic composition, including physical traits. The host population would need to accept that certain differences could become more dominant.
 
-If it wants to remain homogeneous to protect its ancestral group’s way of life, it may prefer to prevent immigration from groups that do not share its ancestral background.
+If it wants to remain homogeneous to protect its ancestral group's way of life, it may prefer to prevent immigration from groups that do not share its ancestral background.
 
 
 
-## **Assumptions about the ability to assimilate**
+## Assumptions about the ability to assimilate
 
-A society may want to preserve its traditions while inviting migrants to join it. One potential problem is assuming that all groups can assimilate into another group’s culture.
+A society may want to preserve its traditions while inviting migrants to join it. One potential problem is assuming that all groups can assimilate into another group's culture.
 
 If a culture produces greater prosperity, there would be an argument for other nations to duplicate its most important features. Although this may be logical, it is not something regularly observed.
 
 One potential explanation is intellectual capacity. Some groups are more intelligent than others, and genetics influences this.
 
-Culture is downstream from the people who form the nation. In some instances, groups may be unable to replicate another group’s culture because of differences in general intelligence.
+Culture is downstream from the people who form the nation. In some instances, groups may be unable to replicate another group's culture because of differences in general intelligence.
 
 A second explanation is the practical reality of assimilation. Adopting another way of life can require abandoning practices and norms learned while growing up.
 
@@ -72,9 +72,9 @@ People may be willing or able to abandon some aspects without fully giving up th
 
 
 
-## **Integration**
+## Integration
 
-Integration occurs when migrants participate fully in the host country’s social, economic and political life without being forced to abandon their cultural identity. The aim is mutual respect rather than complete cultural uniformity.
+Integration occurs when migrants participate fully in the host country's social, economic and political life without being forced to abandon their cultural identity. The aim is mutual respect rather than complete cultural uniformity.
 
 Integration is a two-way process of adaptation. The host society must be open to cultural differences, while immigrants must find ways to contribute and connect with the host population.
 
@@ -82,19 +82,19 @@ Integration is possible and much easier to achieve than assimilation. However, i
 
 
 
-## **Uncertainty about integration**
+## Uncertainty about integration
 
 It is difficult to understand the full range of differences between two groups before they live together in the same country.
 
 Differences that were initially unproblematic may become increasingly disliked or problematic over time. Integration is therefore more risky and potentially problematic because it is difficult to predict how cultures will coexist or which differences will produce disputes.
 
-Changing demographics may eventually make the incoming groups’ cultural differences dominant. Because demographics are difficult to influence and control, integration can introduce permanent cultural changes that later become the predominant way of life.
+Changing demographics may eventually make the incoming groups' cultural differences dominant. Because demographics are difficult to influence and control, integration can introduce permanent cultural changes that later become the predominant way of life.
 
 The host population needs to understand that possibility before inviting large numbers of immigrants where integration is the only expectation.
 
 
 
-## **Choosing between assimilation and integration**
+## Choosing between assimilation and integration
 
 If a host population wants to protect its culture from being changed by immigration, it realistically wants assimilation rather than integration.
 
@@ -108,7 +108,7 @@ Sometimes an informed decision will only become possible after living with other
 
 
 
-## **Advantages of monocultural societies**
+## Advantages of monocultural societies
 
 Monocultural societies can increase the likelihood of maintaining cohesion.
 
@@ -122,7 +122,7 @@ Monocultural societies can maintain traditions with less disruption. Cultural ev
 
 
 
-## **Disadvantages of monocultural societies**
+## Disadvantages of monocultural societies
 
 The main risks concern changes in the working-age population. If there are insufficient young and economically active people, supporting a growing elderly population may become more difficult.
 
@@ -134,7 +134,7 @@ Monocultural societies may also lack skills that could improve prosperity. Bring
 
 
 
-## **Advantages of multicultural societies**
+## Advantages of multicultural societies
 
 Multicultural societies may fill skill gaps more quickly if they are open to external talent that brings its own traditions and preferences. This openness can improve adaptability to sudden economic or demographic changes.
 
@@ -142,7 +142,7 @@ Such societies may also offer more languages, arts, cuisines and perspectives, w
 
 
 
-## **Disadvantages of multicultural societies**
+## Disadvantages of multicultural societies
 
 Rapid demographic change can reduce cohesion and trust as people become less familiar with one another and with the preferences, morals and values of different groups.
 
@@ -164,11 +164,11 @@ These characteristics are not equal and can differ substantially. The long-estab
 
 
 
-## **Differences, preferences and the decision to accept migration**
+## Differences, preferences and the decision to accept migration
 
 Although assimilation may reduce some differences, others can persist. Even where assimilation is possible, the ancestral population does not have to accept migration.
 
-Similarly, the absence of substantial differences does not mean a group cannot reject another group’s settlement in its country. A nation’s population can decide whom it wants to live with.
+Similarly, the absence of substantial differences does not mean a group cannot reject another group's settlement in its country. A nation's population can decide whom it wants to live with.
 
 Considering group differences is useful because it helps a population assess how those differences may affect its future. The relevant questions include:
 

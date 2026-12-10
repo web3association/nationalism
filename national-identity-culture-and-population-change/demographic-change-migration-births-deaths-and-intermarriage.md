@@ -8,25 +8,25 @@ description: >-
 
 Each nation-state may contain one or multiple ancestral groups. It may also include people from the same ancestral group who came from different countries and have different cultures.
 
-Changes in the population’s ancestral and cultural composition can affect how society is governed.
+Changes in the population's ancestral and cultural composition can affect how society is governed.
 
-Understanding demographic change is important when considering how a nation’s population, politics and culture may evolve following decisions about migration, citizenship and voting power.
+Understanding demographic change is important when considering how a nation's population, politics and culture may evolve following decisions about migration, citizenship and voting power.
 
 Four main factors influence demographic change: immigration, emigration, reproduction and death.
 
 
 
-## **Immigration**
+## Immigration
 
 Immigration occurs when people move into a country. A nation decides whom it wants to invite, and that decision directly affects its demographic composition. This is the easiest form of demographic change to control. A nation can decide to stop allowing further immigrants at any point and can change which countries it accepts immigration from.
 
 
 
-## **Emigration**
+## Emigration
 
 Emigration occurs when people move out of a country. People can emigrate where other countries offer visas for which they qualify. A nation cannot easily force another country not to accept its people. Emigration is difficult to control because preventing people from moving elsewhere would be excessively authoritarian.
 
-Problems caused by immigration could influence people’s desire to emigrate. If incoming migrants commit crimes or exhibit behaviours the ancestral population dislikes, some members of that population may decide to leave.
+Problems caused by immigration could influence people's desire to emigrate. If incoming migrants commit crimes or exhibit behaviours the ancestral population dislikes, some members of that population may decide to leave.
 
 Welfare usage can also be a factor. If incoming migrants rely more heavily on state welfare, higher taxes may be needed to pay for those costs. Some members of the ancestral population may then move to countries with lower tax rates.
 
@@ -34,7 +34,7 @@ Even small amounts of immigration from certain groups could therefore contribute
 
 
 
-## **Reproduction**
+## Reproduction
 
 Two key variables affecting population growth are:
 
@@ -47,9 +47,9 @@ All groups may be having more or fewer children than required to reach replaceme
 
 
 
-## **Death**
+## Death
 
-When someone dies, they are no longer part of the population’s demographics. Average age at death and causes of death may differ between groups.
+When someone dies, they are no longer part of the population's demographics. Average age at death and causes of death may differ between groups.
 
 Genetic factors can play a role through predispositions to diseases and different health risks.
 
@@ -65,7 +65,7 @@ If sanitation, vaccination, healthcare access, medical screening and other healt
 
 
 
-## **Intermarriage**
+## Intermarriage
 
 Another reproductive factor is whether people have children with members of their own ancestral group or other groups. Choices about whom to reproduce with change the ancestral demographics of the nation.
 
@@ -73,7 +73,7 @@ A nation could try to protect a particular ancestral group through targeted ince
 
 
 
-## **The difficulty of controlling demographic change**
+## The difficulty of controlling demographic change
 
 Immigration, emigration, reproduction and death all influence demographic change. Immigration is the only one of these factors that is easy to control. A nation can stop further immigration at any point.
 
@@ -93,7 +93,7 @@ Over the long term, migration decisions could contribute to ancestral replacemen
 
 
 
-## **Citizenship and voting power**
+## Citizenship and voting power
 
 The difficulty of controlling demographic change makes decisions about citizenship and voting power particularly important.
 

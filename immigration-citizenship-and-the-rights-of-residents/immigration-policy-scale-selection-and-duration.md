@@ -12,7 +12,7 @@ A country can admit few immigrants while offering citizenship to those it accept
 
 
 
-## **Purposes of immigration**
+## Purposes of immigration
 
 Countries may accept migrants for several reasons:
 
@@ -28,7 +28,7 @@ Some migration is temporary, such as a period of employment or study. Other arra
 
 
 
-## **No or near-zero immigration**
+## No or near-zero immigration
 
 A literal zero-immigration policy would prevent foreign nationals from moving into the country for temporary or permanent residence. In practice, this is rare because governments may still admit diplomats, refugees, close family members or essential specialists.
 
@@ -43,7 +43,7 @@ This can reduce the pace of change and pressures associated with new arrivals. H
 
 
 
-## **Low immigration**
+## Low immigration
 
 Low immigration permits a limited number of people to enter, generally through selected routes such as:
 
@@ -56,9 +56,9 @@ It allows a country to acquire particular skills and meet family or internationa
 
 
 
-## **Moderate immigration**
+## Moderate immigration
 
-Moderate immigration allows continuing movement through a wider range of employment, family, education and humanitarian routes. It is often intended to balance migration’s economic and social benefits against the capacity to provide housing, infrastructure and public services. It can:
+Moderate immigration allows continuing movement through a wider range of employment, family, education and humanitarian routes. It is often intended to balance migration's economic and social benefits against the capacity to provide housing, infrastructure and public services. It can:
 
 * Support gradual population growth.
 * Expand the workforce.
@@ -69,7 +69,7 @@ Its effects depend on migrant selection, settlement patterns and whether governm
 
 
 
-## **High immigration**
+## High immigration
 
 High or large-scale immigration, sometimes described as mass migration, involves admitting substantial numbers relative to the existing population. A country may adopt it to address:
 
@@ -83,7 +83,7 @@ It can increase the supply of workers and skills, create businesses and strength
 
 
 
-## **Temporary migration and permanent settlement**
+## Temporary migration and permanent settlement
 
 Temporary migration allows people to enter for a defined purpose and period without necessarily settling in the country or acquiring citizenship. Permanent settlement creates a different relationship. Residents may establish families, develop lasting social ties and seek citizenship.
 
@@ -91,7 +91,7 @@ A country may accept substantial temporary migration while keeping permanent set
 
 
 
-## **Different nationalist approaches**
+## Different nationalist approaches
 
 **Civic nationalists** define membership primarily through citizenship, law and institutions. They may accept people from many backgrounds if they follow the civic order and become loyal citizens. Civic nationalism can still support strict borders, controlled immigration and demanding naturalisation requirements.
 
@@ -101,7 +101,7 @@ A country may accept substantial temporary migration while keeping permanent set
 
 
 
-## **Combining policy choices**
+## Combining policy choices
 
 Countries can combine identity, citizenship and immigration policies in different ways. One may define itself as an ancestral and cultural community, grant citizenship mainly by descent and admit little discretionary migration. Another may define membership civically, offer accessible naturalisation and accept moderate or high immigration.
 
@@ -113,7 +113,7 @@ An ancestral conception of the nation is not necessarily hostile to outsiders, a
 
 
 
-## **Left and right approaches**
+## Left and right approaches
 
 The political left generally emphasises equality, social welfare, labour rights and reducing hierarchy. The political right generally emphasises order, continuity, private property, sovereignty and established institutions. Both traditions contain moderate and democratic positions.
 
@@ -131,7 +131,7 @@ Immigration restriction is not necessarily far-right, and support for immigratio
 | **Scale of immigration**        | Often more permissive, although labour-oriented movements may favour controls protecting wages and conditions.                   | Usually substantially lower or more selective immigration.                                                     |
 | **Selection**                   | Humanitarian need, family unity and equal treatment rather than wealth or skills alone.                                          | Skills, economic benefit, security, cultural compatibility or connections to the national population.          |
 | **Temporary labour**            | May oppose insecure status because it enables exploitation; often supports equal labour rights and permanent residence pathways. | May accept temporary workers while restricting permanent membership.                                           |
-| **Asylum and refugees**         | Universal obligations, humanitarian protection and displaced people’s rights.                                                    | National discretion, border control, security, capacity and deterrence of unfounded claims.                    |
+| **Asylum and refugees**         | Universal obligations, humanitarian protection and displaced people's rights.                                                    | National discretion, border control, security, capacity and deterrence of unfounded claims.                    |
 | **Naturalisation**              | Accessible citizenship for long-term residents.                                                                                  | Longer residence and stronger language, loyalty, character or assimilation requirements.                       |
 | **Birthright citizenship**      | Broad eligibility to prevent inherited exclusion.                                                                                | Conditional eligibility based on parental citizenship or status.                                               |
 | **Dual citizenship**            | Generally accepts overlapping citizenships and identities.                                                                       | More likely to prefer exclusive citizenship or renunciation of previous nationality.                           |

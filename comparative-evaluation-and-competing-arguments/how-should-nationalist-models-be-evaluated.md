@@ -12,21 +12,21 @@ A system that prioritises openness and equal citizenship may be judged different
 
 
 
-## **Begin with the intended objective**
+## Begin with the intended objective
 
 Three broad preservation objectives are relevant:
 
-* **Civic-state continuity** - Preserving sovereignty, institutions, laws, citizenship, constitutional arrangements and political identity.
-* **Cultural continuity** - Preserving language, customs, traditions, historical memory, social norms and a way of life.
-* **People continuity** - Preserving the historical ancestral population and its descendants as a distinct group.
+* **Civic-state continuity:** Preserving sovereignty, institutions, laws, citizenship, constitutional arrangements and political identity.
+* **Cultural continuity:** Preserving language, customs, traditions, historical memory, social norms and a way of life.
+* **People continuity:** Preserving the historical ancestral population and its descendants as a distinct group.
 
 These objectives overlap, but they are not identical. A state may retain its institutions while its culture and population change. A population may retain its ancestry while changing its religion, language or political values. The first question is therefore what the population wants its political system to protect.
 
 
 
-## **Membership and political control**
+## Membership and political control
 
-Membership rules determine who can influence the nation’s future. Relevant questions include:
+Membership rules determine who can influence the nation's future. Relevant questions include:
 
 * Who can become a citizen?
 * Who can vote?
@@ -39,7 +39,7 @@ These decisions influence future migration policy, constitutional change, educat
 
 
 
-## **Continuity and inclusion**
+## Continuity and inclusion
 
 Each model makes a different trade-off between inherited continuity and openness to new members.
 
@@ -49,11 +49,11 @@ Each model makes a different trade-off between inherited continuity and openness
 
 **Ancestral nationalism** prioritises historical population continuity and generally makes membership less accessible to outsiders.
 
-Whether a particular level of inclusion is an advantage or disadvantage depends partly on the population’s priorities.
+Whether a particular level of inclusion is an advantage or disadvantage depends partly on the population's priorities.
 
 
 
-## **Individual and collective interests**
+## Individual and collective interests
 
 Political systems also differ in how they resolve conflicts between individual freedom and collective continuity. Relevant considerations include:
 
@@ -70,7 +70,7 @@ Most systems combine individual and collective principles rather than adopting o
 
 
 
-## **Practical feasibility**
+## Practical feasibility
 
 A political model must also be assessed according to whether it can be administered. Questions include:
 
@@ -86,7 +86,7 @@ A simple principle can become more difficult to implement where real populations
 
 
 
-## **Social and economic outcomes**
+## Social and economic outcomes
 
 The analysis also considers effects on:
 
@@ -104,7 +104,7 @@ These outcomes are connected, but success in one area does not settle every othe
 
 
 
-## **Historical context**
+## Historical context
 
 The same model may not be equally suitable everywhere. Relevant differences include whether the society is:
 
@@ -120,7 +120,7 @@ The existence of a clearly identifiable historical population, established cultu
 
 
 
-## **Limits of preservation**
+## Limits of preservation
 
 No political system can prevent every form of change. Even a homogeneous, self-governing population may alter its:
 
@@ -135,7 +135,7 @@ Migration, emigration and intermarriage may also change population composition. 
 
 
 
-## **The conceptual preservation comparison**
+## The conceptual preservation comparison
 
 The following preservation comparison is intended as a conceptual estimate, not a guarantee of outcomes. It compares how different nationalist models may preserve civic institutions, culture and the historical population.
 
@@ -145,6 +145,6 @@ The detailed comparisons are developed in the following pages.
 
 
 
-## **Evidence does not eliminate differences in preference**
+## Evidence does not eliminate differences in preference
 
 Even if a model produces stronger economic outcomes or greater cohesion in a particular setting, people may still prefer another arrangement. Some value ancestral continuity and inherited culture more highly. Others prioritise individual autonomy, openness or equal citizenship. Political evaluation therefore involves both expected outcomes and disagreements about which outcomes matter most.

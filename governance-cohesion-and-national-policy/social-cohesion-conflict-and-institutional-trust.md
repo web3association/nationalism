@@ -12,7 +12,7 @@ A historical population may prefer not to accept particular differences even whe
 
 
 
-## **Differences and collective preferences**
+## Differences and collective preferences
 
 Some differences can diminish through assimilation. Others can persist. The possibility of assimilation does not mean a population must accept migration. Even where groups are similar, a nation may prefer not to admit additional residents. Its population can decide whom it wants to live with. The relevant questions include:
 
@@ -26,7 +26,7 @@ Assimilation and integration are discussed separately in **Assimilation, integra
 
 
 
-## **Crime and public safety**
+## Crime and public safety
 
 Differences in crime rates and types of offending can create serious conflict. Relevant issues include gang activity, domestic violence, fraud, public disorder and attitudes toward police. Crime rates may be affected by group differences, but they can also be affected by:
 
@@ -43,7 +43,7 @@ These factors influence how crime differences should be understood.
 
 
 
-## **Political preferences**
+## Political preferences
 
 Groups may differ in their preferences concerning:
 
@@ -59,7 +59,7 @@ As population shares change, these differences can alter voting power and majori
 
 
 
-## **Religion**
+## Religion
 
 Religious traditions and movements can have political dimensions. They may seek to influence:
 
@@ -74,19 +74,19 @@ Differences may also involve sexuality, proselytising, public religious expressi
 
 
 
-## **Work ethic and economic outcomes**
+## Work ethic and economic outcomes
 
 Groups may differ in willingness or ambition to work, producing differences in access to jobs and business opportunities. Unequal outcomes can generate wealth gaps. Groups may also differ in how they interpret success and failure, or in their willingness to rely on state welfare. These differences can contribute to disputes about contribution, fairness and public support.
 
 
 
-## **Historical grievances**
+## Historical grievances
 
 Past events may affect relationships between groups. These include wars, colonisation, oppression, genocide and expulsions. Communities may retain distrust because of what another group did historically. They may also bring competing accounts of history and victimhood into a shared society.
 
 
 
-## **Diaspora politics and imported conflicts**
+## Diaspora politics and imported conflicts
 
 Migrant communities may retain connections to contemporary foreign conflicts, independence movements or sectarian disputes. Those conflicts can reappear through:
 
@@ -101,7 +101,7 @@ The security and sovereignty dimensions are considered further in **Security, fo
 
 
 
-## **Intelligence**
+## Intelligence
 
 Differences in intelligence between groups could contribute to:
 
@@ -110,15 +110,15 @@ Differences in intelligence between groups could contribute to:
 * Unequal wealth outcomes.
 * Uneven distributions of skills across economic sectors.
 
-Lower intelligence can be associated with higher crime and impulsivity, and greater vulnerability to misinformation, exploitation and poor decision-making. Differences in reproduction, migration and acceptance of cousin marriage could contribute to a decline in the population’s average intelligence over time. A decline could make other issues, including crime, work ethic and politics, increasingly problematic. Lower intelligence does not necessarily create disputes directly. However, it can produce conditions in which problems arise more frequently and lead to conflict.
+Lower intelligence can be associated with higher crime and impulsivity, and greater vulnerability to misinformation, exploitation and poor decision-making. Differences in reproduction, migration and acceptance of cousin marriage could contribute to a decline in the population's average intelligence over time. A decline could make other issues, including crime, work ethic and politics, increasingly problematic. Lower intelligence does not necessarily create disputes directly. However, it can produce conditions in which problems arise more frequently and lead to conflict.
 
 
 
-## **Gender norms and child welfare**
+## Gender norms and child welfare
 
-Differences in views about gender and family authority can create conflict where cultural or religious expectations contradict the host society’s legal standards. Relevant issues include:
+Differences in views about gender and family authority can create conflict where cultural or religious expectations contradict the host society's legal standards. Relevant issues include:
 
-* Women’s rights.
+* Women's rights.
 * Domestic authority.
 * Forced marriage.
 * Child marriage.
@@ -126,13 +126,13 @@ Differences in views about gender and family authority can create conflict where
 * Female genital mutilation.
 * Divorce rights.
 * Inheritance.
-* Girls’ education.
+* Girls' education.
 * LGBT rights.
 * Parental authority.
 
 
 
-## **Clan, caste, tribal and kinship structures**
+## Clan, caste, tribal and kinship structures
 
 Some communities organise life strongly around extended families, clans, castes, tribes or lineages. These structures can provide mutual aid. They can also produce:
 
@@ -148,7 +148,7 @@ The same structure may therefore support internal cooperation while complicating
 
 
 
-## **Foreign influence and transnational repression**
+## Foreign influence and transnational repression
 
 External states, parties, religious authorities or organisations may:
 
@@ -162,7 +162,7 @@ These activities can create sovereignty and security concerns. They may also aff
 
 
 
-## **Language and communication**
+## Language and communication
 
 Differences in language, dialect and communication style affect:
 
@@ -176,13 +176,13 @@ Communication failures can produce misunderstanding and disputes. A shared langu
 
 
 
-## **Parallel societies and segregation**
+## Parallel societies and segregation
 
 Groups may concentrate in particular neighbourhoods or regions and maintain separate social networks. Such arrangements can reinforce distinct identities and practices. They may also create parallel societies and produce disputes with the host population.
 
 
 
-## **Differences that may be less conflict-prone**
+## Differences that may be less conflict-prone
 
 Other differences may be easier to tolerate but still influence preferences about association and settlement. Their cumulative effect may lead a population to accept or reject migration from particular groups. Any of these differences could contribute to conflict, but they may be less likely to do so than the issues above.
 
@@ -196,7 +196,7 @@ Differences in ancestry, racial or ethnic identity and physical appearance can m
 
 **Heritage**
 
-Traditions, rituals, festivals, performing arts, music and dance may differ. A population with less familiarity or connection to the historical nation’s heritage may place a different value on preserving it. Demographic change can therefore affect the long-term support for inherited cultural practices.
+Traditions, rituals, festivals, performing arts, music and dance may differ. A population with less familiarity or connection to the historical nation's heritage may place a different value on preserving it. Demographic change can therefore affect the long-term support for inherited cultural practices.
 
 
 
@@ -242,7 +242,7 @@ Groups may differ in:
 
 **Religious practices**
 
-Beyond religion’s political dimensions, communities may differ in worship, dress and religious holidays.
+Beyond religion's political dimensions, communities may differ in worship, dress and religious holidays.
 
 
 
@@ -259,7 +259,7 @@ Differences may concern:
 * Inheritance.
 * Nuclear or extended-family structures.
 * Burial practices.
-* Women’s roles in domestic and public life.
+* Women's roles in domestic and public life.
 
 
 
@@ -355,6 +355,6 @@ Social arrangements that function during stable periods may become strained duri
 
 
 
-## **Understanding differences before making decisions**
+## Understanding differences before making decisions
 
 It is difficult to understand every difference between populations in advance. Some become apparent only through living together. Nevertheless, a population benefits from considering both current differences and how their importance may change with demographic growth. The purpose is not only to identify immediate conflict. It is also to decide which changes to identity, public life and daily experience the existing population is willing to accept.

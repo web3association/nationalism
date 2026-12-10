@@ -12,7 +12,7 @@ Boundaries, association, disassociation and exclusion help explain how groups pr
 
 **Association and disassociation** concern how people enter, participate in and leave a group, and whether the group can end an association.
 
-**Exclusion** means membership or participation is not automatically available to everyone. Admission depends on the agreement of those entitled to decide, the group’s purposes and any obligations governing that decision.
+**Exclusion** means membership or participation is not automatically available to everyone. Admission depends on the agreement of those entitled to decide, the group's purposes and any obligations governing that decision.
 
 For many relationships, private groups, professional teams and organisations, non-membership is the starting point. Most people remain outside, and only a small number are invited or accepted. Some groups are not looking for additional members at all.
 
@@ -22,9 +22,9 @@ Financial gain, greater output or additional talent therefore does not automatic
 
 
 
-## **Couples and households**
+## Couples and households
 
-Imagine a couple living in a two-bedroom home. A sociable friend offers to rent the spare room, pay good rent and share household work. The couple declines. They value privacy, intimacy and having a home together more than the additional income or assistance. Their spare room is not an invitation, and the friend’s suitability does not create a vacancy they are obliged to fill.
+Imagine a couple living in a two-bedroom home. A sociable friend offers to rent the spare room, pay good rent and share household work. The couple declines. They value privacy, intimacy and having a home together more than the additional income or assistance. Their spare room is not an invitation, and the friend's suitability does not create a vacancy they are obliged to fill.
 
 
 
@@ -32,7 +32,7 @@ Imagine a couple living in a two-bedroom home. A sociable friend offers to rent 
 
 The boundary protects a particular relationship and domestic environment. The couple can speak privately, establish routines and spend time together without accommodating another resident. Even an excellent housemate would change those conditions.
 
-Their preference does not require them to dislike the friend. Enjoying someone’s company is different from wanting to share a household with them. A boundary would provide little protection if every beneficial offer created an obligation to reconsider it.
+Their preference does not require them to dislike the friend. Enjoying someone's company is different from wanting to share a household with them. A boundary would provide little protection if every beneficial offer created an obligation to reconsider it.
 
 
 
@@ -54,7 +54,7 @@ Other relationship structures are possible, but they also depend on boundaries a
 
 
 
-## **Private friendship groups**
+## Private friendship groups
 
 Imagine friends who met at university and have held fortnightly games nights for years. They share memories, routines and jokes. They recently befriended someone they all like and invite that person to parties, but keep certain games nights for the original group. They are not looking to expand every part of their shared social life.
 
@@ -62,7 +62,7 @@ Imagine friends who met at university and have held fortnightly games nights for
 
 **Boundaries**
 
-Their boundary protects a particular relationship and shared history. They may want to revisit familiar experiences without explaining every reference, changing the group’s dynamics or accommodating another person’s preferences.
+Their boundary protects a particular relationship and shared history. They may want to revisit familiar experiences without explaining every reference, changing the group's dynamics or accommodating another person's preferences.
 
 Different occasions can have different boundaries. A large party may welcome newcomers while an annual reunion or regular games night remains restricted. The group can value new friendships without turning every established gathering into an open invitation.
 
@@ -78,13 +78,13 @@ These changes often happen through mutual willingness rather than formal members
 
 **Exclusion**
 
-Most people are excluded from a private friendship group’s activities by default. Its members do not need to assess everyone who might enjoy joining. Selectivity protects familiarity, trust, manageable group size and the character of particular occasions. Adding another person can change the experience even when that person has no objectionable qualities.
+Most people are excluded from a private friendship group's activities by default. Its members do not need to assess everyone who might enjoy joining. Selectivity protects familiarity, trust, manageable group size and the character of particular occasions. Adding another person can change the experience even when that person has no objectionable qualities.
 
-A newcomer can become a genuine member of the present-day group if the friendship develops. They cannot retroactively share the original members’ university experience, and becoming a friend does not automatically confer access to every private event. Exclusion can therefore preserve an existing relationship without preventing all future relationships.
+A newcomer can become a genuine member of the present-day group if the friendship develops. They cannot retroactively share the original members' university experience, and becoming a friend does not automatically confer access to every private event. Exclusion can therefore preserve an existing relationship without preventing all future relationships.
 
 
 
-## **Professional sports teams**
+## Professional sports teams
 
 Imagine a successful professional football team with a settled squad, strong coordination and clearly defined roles. Several talented players would like to join. Some could improve particular aspects of performance, attract publicity or increase commercial revenue. The club nevertheless decides not to recruit them because it is satisfied with its squad and does not want to disrupt its balance. The existence of available talent does not mean the team needs more players.
 
@@ -92,7 +92,7 @@ Imagine a successful professional football team with a settled squad, strong coo
 
 **Boundaries**
 
-The team’s boundary protects a specific competitive purpose. Its effectiveness depends not only on individual ability, but also on a workable squad size, complementary roles, tactical understanding, fitness and reliability, discipline, trust, cooperation and shared expectations.
+The team's boundary protects a specific competitive purpose. Its effectiveness depends not only on individual ability, but also on a workable squad size, complementary roles, tactical understanding, fitness and reliability, discipline, trust, cooperation and shared expectations.
 
 A team is not simply a collection of the greatest possible number of talented individuals. An excellent player may still be unsuitable for its tactics, undermine its balance or duplicate a role already filled. Its boundary allows it to preserve the combination that makes the team function.
 
@@ -114,7 +114,7 @@ The club does not need to offer every interested player a route to membership. I
 
 
 
-## **Organisations**
+## Organisations
 
 Imagine an organic farm founded around organic production. Skilled farmers offer to increase output, but only if it adopts synthetic fertilisers and methods inconsistent with its standards. The farm refuses. Higher profits do not outweigh its founding purpose. It may also decline additional workers who accept its standards if it has no need to expand.
 
@@ -122,9 +122,9 @@ Imagine an organic farm founded around organic production. Skilled farmers offer
 
 **Boundaries**
 
-Organisational boundaries protect missions, standards and ways of working. Organic production is part of the farm’s identity and its promise to customers, not merely an incidental practice. The founders may value environmental stewardship, particular methods or certification.
+Organisational boundaries protect missions, standards and ways of working. Organic production is part of the farm's identity and its promise to customers, not merely an incidental practice. The founders may value environmental stewardship, particular methods or certification.
 
-Abandoning those commitments changes the organisation rather than simply making it more efficient. Boundaries also protect the organisation’s ability to determine its size, structure and direction. Growth is not automatically preferable to maintaining an arrangement that already works.
+Abandoning those commitments changes the organisation rather than simply making it more efficient. Boundaries also protect the organisation's ability to determine its size, structure and direction. Growth is not automatically preferable to maintaining an arrangement that already works.
 
 
 
@@ -144,7 +144,7 @@ Highly functioning organisations may be particularly selective. They need not ac
 
 
 
-## **Nation-states**
+## Nation-states
 
 Imagine a prosperous country of ten million people with an ageing population and labour shortages. A million people abroad would like to move there, potentially filling vacancies and improving their lives.
 
@@ -182,7 +182,7 @@ For admission purposes, a person outside the country does not become a member si
 
 Entry, settlement and citizenship are distinct arrangements. Permission for one does not automatically establish entitlement to the others.
 
-In this sense, non-membership is the starting point. Admission occurs through the country’s rules, permission or an applicable entitlement.
+In this sense, non-membership is the starting point. Admission occurs through the country's rules, permission or an applicable entitlement.
 
 The argument made here is that a nation should not face an open-ended obligation to create settlement or citizenship pathways for every willing outsider. Subject to its existing obligations, it should be able to decide that it wants fewer new associations or no additional discretionary settlement.
 
@@ -214,7 +214,7 @@ A state cannot know with certainty whether an incoming group will assimilate or 
 
 Political communities need some ability to reconsider associations rather than treat every initial arrangement as beyond revision. However, reconsidering future admissions is different from withdrawing established residence or citizenship. Citizenship provides political rights and a secure national home, not merely a place on a voluntary membership list.
 
-Allowing governments to discard citizens whenever preferences change would make everyone’s status insecure. Disassociation therefore requires meaningful justification and attention to existing commitments.
+Allowing governments to discard citizens whenever preferences change would make everyone's status insecure. Disassociation therefore requires meaningful justification and attention to existing commitments.
 
 A distinct ancestral population may argue that reclaiming sovereignty and self-determination justifies changing a previous political association. Indigenous status or stronger historical ties may also be advanced as grounds for priority. These claims require separate consideration of the rights and circumstances of everyone affected. The detailed questions are addressed in **Existing citizenship, denaturalisation and security of residence**.
 
@@ -224,11 +224,11 @@ A distinct ancestral population may argue that reclaiming sovereignty and self-d
 
 Exclusion is part of maintaining a meaningful admission boundary. Without it, a country could not decide the scale, duration or conditions of entry and settlement. A selective system does not need to offer every prospective migrant a reasonable route to citizenship. It may have no suitable route for a particular applicant, or may not wish to create one. This does not remove applicable obligations, including refugee protections, or turn established citizens into outsiders.
 
-Ancestral and civic membership must also be distinguished. No one can acquire another person’s ancestry or retroactively share their family history. A newcomer can nevertheless learn a language, participate in traditions and develop lasting attachments. Whether those connections provide a route to citizenship depends on the membership model the country adopts and its governing rules.
+Ancestral and civic membership must also be distinguished. No one can acquire another person's ancestry or retroactively share their family history. A newcomer can nevertheless learn a language, participate in traditions and develop lasting attachments. Whether those connections provide a route to citizenship depends on the membership model the country adopts and its governing rules.
 
 
 
-## **Why boundaries and exclusion are important**
+## Why boundaries and exclusion are important
 
 Many successful relationships, friendship groups, professional sports teams and organisations are selective by design. They do not begin with an assumption that everyone should be admitted unless a serious objection can be proved. They begin with an existing purpose or relationship and decide whether any additional association would support it. Sometimes the answer is no because:
 
@@ -247,7 +247,7 @@ States have greater responsibilities than private groups. That changes how their
 
 
 
-## **Scale and cumulative effects**
+## Scale and cumulative effects
 
 Small numbers of newcomers may barely register in everyday life. Each individual case can appear too minor to matter. However, admission can be cumulative, with lasting consequences. Where residence leads to settlement and citizenship, present decisions become part of the future population, culture and electorate.
 
@@ -257,7 +257,7 @@ It also supports distinguishing temporary cooperation from admission to citizens
 
 
 
-## **Preferences within the population**
+## Preferences within the population
 
 People from the same ancestral group can have different preferences. Some want to live among groups with different backgrounds and cultures. Others prefer their own group to preserve a particular way of life. Neither preference needs to be suppressed.
 
@@ -267,11 +267,11 @@ Immigration policy, local variation, regional arrangements and voluntary associa
 
 
 
-## **Boundaries and liberalism**
+## Boundaries and liberalism
 
 A criticism of liberalism is that its emphasis on equality can overlook differences and their effects on groups. Differences in identity, culture and capabilities may affect cohesion and productivity. Giving those differences insufficient attention does not remove their consequences.
 
-The argument here is that an electorate opposing large-scale immigration should be able to express that preference and pursue selective admission policies within its governing obligations. Prospective economic gains or outsiders’ desire to join should not automatically override the existing population’s interest in continuity. Otherwise, membership can become an open-ended duty to associate rather than a decision the political community meaningfully controls.
+The argument here is that an electorate opposing large-scale immigration should be able to express that preference and pursue selective admission policies within its governing obligations. Prospective economic gains or outsiders' desire to join should not automatically override the existing population's interest in continuity. Otherwise, membership can become an open-ended duty to associate rather than a decision the political community meaningfully controls.
 
 At the same time, groups can make mistakes, preferences can change and existing associations create responsibilities.
 

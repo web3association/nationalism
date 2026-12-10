@@ -6,13 +6,13 @@ description: >-
 
 # Ancestry, genetics, heritage and cultural identity
 
-Ancestry, genetics, heritage and culture can all be important parts of a group’s identity. Some nations may want to protect and preserve these differences. Nationalism can provide a political solution intended to achieve that outcome.
+Ancestry, genetics, heritage and culture can all be important parts of a group's identity. Some nations may want to protect and preserve these differences. Nationalism can provide a political solution intended to achieve that outcome.
 
 
 
-## **Ancestry**
+## Ancestry
 
-Ancestry refers to someone’s family lineage and geographic origins. Shared ancestry and history as a distinct group can contribute to a sense of belonging within an ancestral community.
+Ancestry refers to someone's family lineage and geographic origins. Shared ancestry and history as a distinct group can contribute to a sense of belonging within an ancestral community.
 
 A nation might want to protect its ancestral group because of its long-established history together. People may find it easier to share commonalities with others who have a similar ancestry and background.
 
@@ -20,7 +20,7 @@ The long-established ancestral group is most closely tied to the historical cult
 
 
 
-## **Genetics**
+## Genetics
 
 Genetics refers to inherited biological variation encoded in DNA. It influences traits such as eye colour, blood type, disease risk and many other physical characteristics.
 
@@ -34,23 +34,23 @@ Protecting this genetic pool could be an effective way to prevent dysgenic outco
 
 
 
-## **Heritage**
+## Heritage
 
 Heritage is the legacy passed down from previous generations. It includes family inheritance and shared historical traditions. Heritage can include language, collective memories, religion, customs and stories, food and art, historical infrastructure, artefacts and memorials.
 
-Groups may have different heritages because of their distinct histories, institutions and traditions. A nation might want to protect its heritage because its population has close ties to what previous generations passed down. Individuals may feel pride in their nation’s history, infrastructure or achievements. They may also feel connected to the group’s past and traditions.
+Groups may have different heritages because of their distinct histories, institutions and traditions. A nation might want to protect its heritage because its population has close ties to what previous generations passed down. Individuals may feel pride in their nation's history, infrastructure or achievements. They may also feel connected to the group's past and traditions.
 
 
 
-## **Culture**
+## Culture
 
-Culture refers to a group’s shared practices, values, norms, symbols, language and ways of life. Culture also forms part of heritage. Generations pass traditions, rituals, festivals, performing arts, music, dance and other practices to their children and wider communities.
+Culture refers to a group's shared practices, values, norms, symbols, language and ways of life. Culture also forms part of heritage. Generations pass traditions, rituals, festivals, performing arts, music, dance and other practices to their children and wider communities.
 
 A nation might want to protect its culture because it affects everyday life. Some individuals may strongly prefer their own culture to others they have experienced. Culture is not fixed, however. It changes through invention, reform, contact with other societies, technological change and generational changes. A nation may preserve core cultural features while adapting in other areas.
 
 
 
-## **Ethnicity**
+## Ethnicity
 
 Ethnicity commonly combines cultural and ancestral aspects of identity.
 
@@ -60,11 +60,11 @@ For this analysis, ancestry and culture are treated separately when that distinc
 
 
 
-## **Group identity, dilution and replacement concerns**
+## Group identity, dilution and replacement concerns
 
-Each group’s ancestry, genetics, culture and heritage are not the same. If migrants are invited into another group’s country and eventually receive citizenship and political membership, there is a risk that this could dilute or eventually replace certain group differences.
+Each group's ancestry, genetics, culture and heritage are not the same. If migrants are invited into another group's country and eventually receive citizenship and political membership, there is a risk that this could dilute or eventually replace certain group differences.
 
-Even over a long period, it can be difficult to expect another group to assimilate perfectly into a country’s culture. Persistent differences may remain and change the host nation. Many people will not want to abandon the heritage and cultural identity most closely linked to their ancestry.
+Even over a long period, it can be difficult to expect another group to assimilate perfectly into a country's culture. Persistent differences may remain and change the host nation. Many people will not want to abandon the heritage and cultural identity most closely linked to their ancestry.
 
 New and expanding cultures may also contain aspects that are not better than the existing culture. Some incoming practices may be demonstrably undesirable in numerous ways.
 
@@ -72,7 +72,7 @@ First-cousin marriage is one example. Inbreeding can increase the absolute risk 
 
 
 
-## **How the three models approach group identity**
+## How the three models approach group identity
 
 **Civic nationalism** defines membership primarily through citizenship, law, shared institutions and political values. It generally accepts people regardless of ancestry if they accept the civic order.
 

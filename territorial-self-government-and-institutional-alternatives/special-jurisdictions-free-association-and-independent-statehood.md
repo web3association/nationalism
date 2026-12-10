@@ -10,7 +10,7 @@ Beyond local communities and ordinary regional government, states can create ter
 
 
 
-## **Special economic zones**
+## Special economic zones
 
 A special economic zone is a designated area operating under targeted economic rules. Its purpose is commonly to encourage investment, industry, trade and infrastructure development. Possible arrangements include:
 
@@ -38,7 +38,7 @@ An ancestral nationalist state could permit more civic participation within an e
 
 
 
-## **Charter cities**
+## Charter cities
 
 A charter city operates under a special legal or administrative framework defined in a charter. It may be a new city or a specially designated urban area. The charter can specify:
 
@@ -67,7 +67,7 @@ An ancestral nationalist country could allow people from outside the national an
 
 
 
-## **Special administrative regions**
+## Special administrative regions
 
 A special administrative region has a distinct legal and political status within a country. Its powers can be broader than those of an economic zone or charter city. Depending on the arrangement, it may have:
 
@@ -94,15 +94,15 @@ An ancestral nationalist country could also use a special administrative region 
 
 
 
-## **Special jurisdictions are not interchangeable**
+## Special jurisdictions are not interchangeable
 
 Economic zones, charter cities and administrative regions provide different kinds of authority. An area with tax incentives does not necessarily have political autonomy. A city with a special charter does not automatically control national citizenship or borders.
 
-The powers available depend on the legal arrangement and the wider state’s constitutional structure. The proposed uses should therefore be considered in relation to what each institution can actually govern.
+The powers available depend on the legal arrangement and the wider state's constitutional structure. The proposed uses should therefore be considered in relation to what each institution can actually govern.
 
 
 
-## **Freely associated states**
+## Freely associated states
 
 A freely associated state is a self-governing political entity maintaining a voluntary formal relationship with another sovereign state. The relationship is normally established through a compact or agreement. The associated state governs its internal affairs while delegating or sharing functions such as:
 
@@ -115,7 +115,7 @@ The Republic of the Marshall Islands is an example of a state with a Compact of 
 
 
 
-## **Fully sovereign states**
+## Fully sovereign states
 
 There are around 193 widely recognised sovereign states. Some have existed for hundreds of years, and the populations associated with them may have much longer histories.
 
@@ -123,15 +123,15 @@ Sovereignty provides the broadest form of political authority available to a ter
 
 
 
-## **Recognition and territorial integrity**
+## Recognition and territorial integrity
 
 Although new states are theoretically possible, their creation is unlikely in many present-day circumstances. The international system generally prioritises territorial integrity and stability.
 
-Secession may be regarded as dangerous, destabilising or difficult to legitimise. A community’s preference for independence therefore does not guarantee international recognition.
+Secession may be regarded as dangerous, destabilising or difficult to legitimise. A community's preference for independence therefore does not guarantee international recognition.
 
 
 
-## **National separation**
+## National separation
 
 Existing states sometimes contain populations whose political identities or constitutional aspirations cannot readily be reconciled. Where clear and sustained support exists, territorial separation may allow two or more populations to govern themselves independently. Such arrangements require principles addressing:
 
@@ -144,7 +144,7 @@ The legitimacy and transition questions are considered further in **Political tr
 
 
 
-## **New civic societies**
+## New civic societies
 
 A new nation-state may lack the deeply rooted historical identity and culture that an older nation seeks to preserve. Its founding population may already have ancestral homelands elsewhere.
 
@@ -152,13 +152,13 @@ This can make a more fluid civic identity acceptable from the beginning. Civic n
 
 
 
-## **Preserving older nations while creating new ones**
+## Preserving older nations while creating new ones
 
 The proposed broader approach is to protect historical populations and cultures while allowing room for new societies. Ancestral nationalism is presented as more compelling for preserving established historical nations. Civic and cultural nationalism may be more suitable for new developments or communities willing to adopt a more flexible identity. The combination could preserve inherited diversity while also creating opportunities for innovation and new forms of cooperation.
 
 
 
-## **Other experimental possibilities**
+## Other experimental possibilities
 
 Voluntary communities, charter cities, special economic zones, autonomous regions, seasteading projects and negotiated political settlements represent different possibilities for experimentation. They involve very different levels of autonomy.
 
@@ -166,7 +166,7 @@ Some can begin through ordinary private organisation, while others require legis
 
 
 
-## **Selecting an appropriate territorial arrangement**
+## Selecting an appropriate territorial arrangement
 
 The available options form a range rather than a single solution:
 

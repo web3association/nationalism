@@ -10,7 +10,7 @@ National culture covers a wide range of beliefs, practices, institutions and for
 
 
 
-## **Core beliefs and values**
+## Core beliefs and values
 
 These are underlying ideas that shape how people think and behave:
 
@@ -27,7 +27,7 @@ These are underlying ideas that shape how people think and behave:
 
 
 
-## **Identity and collective meaning**
+## Identity and collective meaning
 
 These give people a sense of belonging to the nation:
 
@@ -38,20 +38,20 @@ These give people a sense of belonging to the nation:
 * National narratives.
 * Patriotism.
 * Symbols of belonging.
-* Ideas about “who we are” as a people.
+* Ideas about "who we are" as a people.
 * Founding figures, national heroes and martyrs.
 * National achievements, shared victories and traumas.
 * Monuments and memorials.
 * National mottos.
 * Historical anniversaries.
 * Stereotypes about national character.
-* “Golden age” narratives.
+* "Golden age" narratives.
 * Stories of survival, sacrifice or resistance.
 * Public remembrance practices.
 
 
 
-## **Social organisation and everyday life**
+## Social organisation and everyday life
 
 These shape daily behaviour and social relationships:
 
@@ -79,7 +79,7 @@ These shape daily behaviour and social relationships:
 
 
 
-## **Language and communication**
+## Language and communication
 
 Culture can be strongly expressed through communication:
 
@@ -100,7 +100,7 @@ Culture can be strongly expressed through communication:
 
 
 
-## **Traditions, customs and ritual life**
+## Traditions, customs and ritual life
 
 These are repeated practices that express cultural meaning:
 
@@ -121,7 +121,7 @@ These are repeated practices that express cultural meaning:
 
 
 
-## **Arts and symbolic expression**
+## Arts and symbolic expression
 
 These reflect how a nation expresses beauty, meaning and identity:
 
@@ -141,7 +141,7 @@ These reflect how a nation expresses beauty, meaning and identity:
 
 
 
-## **Food and material culture**
+## Food and material culture
 
 These include physical objects and practical expressions of culture:
 
@@ -160,7 +160,7 @@ These include physical objects and practical expressions of culture:
 
 
 
-## **Institutions and public life**
+## Institutions and public life
 
 National culture is also shaped by formal structures:
 
@@ -180,7 +180,7 @@ National culture is also shaped by formal structures:
 
 
 
-## **Historical and geographic influences**
+## Historical and geographic influences
 
 Culture develops in relation to place and past experience:
 
@@ -197,7 +197,7 @@ Culture develops in relation to place and past experience:
 
 
 
-## **Popular and contemporary culture**
+## Popular and contemporary culture
 
 These include modern and changing forms of shared culture:
 
@@ -215,7 +215,7 @@ These include modern and changing forms of shared culture:
 
 
 
-## **Diversity within national culture**
+## Diversity within national culture
 
 National culture is rarely uniform. Differences may exist between:
 

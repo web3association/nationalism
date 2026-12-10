@@ -10,7 +10,7 @@ National political transformation involves legal barriers, institutional resista
 
 
 
-## **Why experiments may be useful**
+## Why experiments may be useful
 
 People may be uncertain about whether a different political arrangement will work. They may also distrust proposals that have not been demonstrated in practice. Smaller experiments can:
 
@@ -25,7 +25,7 @@ An experiment need not establish that one model is universally superior. It can 
 
 
 
-## **Available forms**
+## Available forms
 
 Possible settings include:
 
@@ -42,7 +42,7 @@ These provide different levels of autonomy. Some can operate within existing law
 
 
 
-## **Areas for experimentation**
+## Areas for experimentation
 
 Within their powers, communities could make different choices about:
 
@@ -58,7 +58,7 @@ This allows people with shared cultural or political preferences to associate wi
 
 
 
-## **Comparing civic, cultural and ancestral arrangements**
+## Comparing civic, cultural and ancestral arrangements
 
 Different communities could emphasise:
 
@@ -71,7 +71,7 @@ People could observe the results and adopt approaches they consider successful. 
 
 
 
-## **Ancestral continuity as a local experiment**
+## Ancestral continuity as a local experiment
 
 Historical populations seeking stronger recognition may begin with cultural and civic institutions at local or regional scale. They could preserve language, traditions, community facilities and other aspects of inherited identity. If these arrangements are attractive, more members of the historical population may choose to participate.
 
@@ -79,11 +79,11 @@ Growing support could then encourage wider discussion about national recognition
 
 
 
-## **Legal accountability**
+## Legal accountability
 
 Experiments affecting public authority require more than private agreement. They need rules concerning:
 
-* Participants’ rights.
+* Participants' rights.
 * Government powers.
 * Essential services.
 * Disputes.
@@ -95,7 +95,7 @@ Private association is different from governing everyone within a territory. The
 
 
 
-## **Internal disagreement**
+## Internal disagreement
 
 Local communities are not necessarily unanimous. Residents may disagree about cultural expectations, spending, admission or the direction of the experiment. Local self-government therefore require:
 
@@ -109,13 +109,13 @@ Leaving the community cannot be the only response available to someone who disag
 
 
 
-## **Fiscal and administrative capacity**
+## Fiscal and administrative capacity
 
 Smaller communities may lack the revenue or expertise needed to exercise extensive powers. Wealthier areas may find experimentation easier than poorer ones. Local decisions can also affect neighbours through things like pollution, transport, housing, taxation and infrastructure. Coordination and shared funding may therefore be necessary.
 
 
 
-## **Evaluation and revision**
+## Evaluation and revision
 
 Experiments are useful where they allow lessons to be drawn before broader adoption. Clear evaluation criteria and safeguards can help distinguish promising reforms, context-dependent successes, unintended costs and approaches that need revision.
 
@@ -123,7 +123,7 @@ Local trials can contain some failures more effectively than nationwide implemen
 
 
 
-## **Economic experiments**
+## Economic experiments
 
 Regional autonomy could create opportunities to test economic policies alongside political arrangements. Examples include land value taxation and demurrage-based currencies.
 
@@ -141,13 +141,13 @@ A demurrage-based currency discourages holding money by applying a periodic char
 
 
 
-## **Business development**
+## Business development
 
 Regions with greater economic authority could support industries suited to their skills, resources, infrastructure and local opportunities. They could make it easier to establish businesses and cooperatives through simpler licensing, clearer planning rules and coordinated administration. The aim would be to remove unnecessary complexity while maintaining protections for workers, consumers and the environment.
 
 
 
-## **Community-building projects**
+## Community-building projects
 
 Local autonomy could support:
 
@@ -163,13 +163,13 @@ These can strengthen daily social relationships while preserving traditions or e
 
 
 
-## **Digital participation**
+## Digital participation
 
 Digital identity and consultation systems could be tested locally before wider use. They may reduce administrative costs and make it easier to gather preferences. However, digital tools do not automatically produce legitimate or secure political decisions. The opportunities and safeguards are considered in **Digital identity, consultation and democratic participation**.
 
 
 
-## **Moving from local evidence to national debate**
+## Moving from local evidence to national debate
 
 Successful local arrangements may attract wider support and influence national policy. However, popularity does not remove the need for legitimate constitutional procedures. A national transition would still need to address:
 

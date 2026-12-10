@@ -14,7 +14,7 @@ The important question is not whether a system is purely individual or collectiv
 
 
 
-## **Normative scope: universalism and particularism**
+## Normative scope: universalism and particularism
 
 Normative scope concerns how far moral principles extend and to whom they apply. The distinction is not whether rights or duties exist, but where they come from and how broadly they reach.
 
@@ -28,7 +28,7 @@ It argues that what is right often depends on the context and community involved
 
 
 
-## **Social ontology: individualism and communitarianism**
+## Social ontology: individualism and communitarianism
 
 Social ontology concerns the relationship between individuals, communities and social wholes.
 
@@ -40,11 +40,11 @@ These are broad orientations rather than exact descriptions of every policy a po
 
 
 
-## **Political membership: civic and ancestral approaches**
+## Political membership: civic and ancestral approaches
 
 Political membership concerns who belongs to the political community and receives citizenship, voting rights and representation rights. The distinction between civic and ancestral approaches concerns whether the nation is principally constituted through citizenship and shared political membership or through descent and heritage.
 
-**Civic nationalism** defines the nation mainly through citizenship, institutions, laws and civic commitment. Anyone can belong regardless of ancestry if they subscribe to the state’s values.
+**Civic nationalism** defines the nation mainly through citizenship, institutions, laws and civic commitment. Anyone can belong regardless of ancestry if they subscribe to the state's values.
 
 It often emphasises equal individual citizenship, universal civic rights and non-ancestral belonging. Citizens can generally vote or become elected representatives, and government primarily represents all citizens.
 
@@ -58,9 +58,9 @@ Its risks include exclusion of minorities and immigrants.
 
 
 
-## **Why political membership matters**
+## Why political membership matters
 
-Political power determines which representatives are elected, how the government operates and whose interests it prioritises. Those who hold political power can influence the country’s direction and the laws and policies it adopts.
+Political power determines which representatives are elected, how the government operates and whose interests it prioritises. Those who hold political power can influence the country's direction and the laws and policies it adopts.
 
 A nation can experiment with more individual-leaning or collective-leaning policies. An ancestral nationalist society could still adopt laws influenced by individualism or universalism.
 
@@ -70,7 +70,7 @@ Emigration, reproduction and death are difficult to influence or control. Becaus
 
 
 
-## **The part–whole problem: atomism and holism**
+## The part–whole problem: atomism and holism
 
 The part–whole problem concerns whether a whole is simply the sum of its parts or has properties, powers or meanings that cannot be reduced to them.
 
@@ -80,7 +80,7 @@ The part–whole problem concerns whether a whole is simply the sum of its parts
 
 
 
-## **Justice: procedures and outcomes**
+## Justice: procedures and outcomes
 
 Justice concerns how rights, duties, procedures and outcomes are assigned to regulate competing individual and collective claims.
 
@@ -94,7 +94,7 @@ It may argue that where a group is disappearing or becoming marginalised, the la
 
 
 
-## **Legal rights: individual and collective models**
+## Legal rights: individual and collective models
 
 Legal rights allocate claims, powers, protections and duties to individuals, collectives or both.
 
@@ -112,7 +112,7 @@ Its risks include entrenched hierarchy, exclusion and unequal treatment.
 
 
 
-## **Legitimacy**
+## Legitimacy
 
 **Individual-leaning systems** generally ground legitimacy in individual rights and consent. They are legitimate insofar as they protect personal freedom, autonomy and equal legal standing.
 
@@ -120,7 +120,7 @@ Its risks include entrenched hierarchy, exclusion and unequal treatment.
 
 
 
-## **Protection of historical populations and minorities**
+## Protection of historical populations and minorities
 
 **Individual approaches** commonly protect people through equal citizenship, freedom of speech, religion, association and culture and anti-discrimination rules.
 
@@ -128,7 +128,7 @@ They may impose constitutional limits on majority power, while allowing groups t
 
 However, they may overlook the need for special recognition of historical populations or minorities, including their language, culture and political voice.
 
-Group protection can depend on the majority’s willingness to support and enforce it. If demographic change produces a new majority, that majority may not share the historical majority’s attitudes toward protecting other groups.
+Group protection can depend on the majority's willingness to support and enforce it. If demographic change produces a new majority, that majority may not share the historical majority's attitudes toward protecting other groups.
 
 **Collective approaches** commonly provide recognised group status, cultural rights, reserved representation or power-sharing.
 
@@ -140,7 +140,7 @@ Collective guarantees can prevent minorities from being absorbed or dominated. I
 
 
 
-## **Social trust**
+## Social trust
 
 **Individual approaches** generate trust through rights, rules and institutional neutrality.
 
@@ -160,7 +160,7 @@ More homogeneous or communitarian high-trust societies may sustain collective ar
 
 
 
-## **Exit and voice**
+## Exit and voice
 
 Exit concerns the ability to leave a community. Voice concerns the ability to dissent, participate and seek reform while remaining within it.
 
@@ -176,7 +176,7 @@ Possible alternatives or opt-outs may include federalism or emigration.
 
 
 
-## **Cultural continuity**
+## Cultural continuity
 
 **Individual approaches** focus on freedom and equal rights. Distinct cultures can be harder to preserve where all citizens influence national culture.
 
@@ -190,7 +190,7 @@ Traditions are less exposed to constant internal fragmentation. Reproduction, st
 
 
 
-## **Neutrality**
+## Neutrality
 
 **Individual approaches** may claim neutrality, but states usually reflect a dominant language, history, public culture or set of moral assumptions.
 
@@ -202,7 +202,7 @@ A thin identity based on shared values may also be insufficient to sustain cohes
 
 
 
-## **Resilience during crises**
+## Resilience during crises
 
 **Individual approaches** draw resilience from flexibility, rights, checks on power, legal predictability, pluralism and opportunities for criticism and correction.
 
@@ -214,7 +214,7 @@ They can struggle when identity breaks down, leaders lose legitimacy, minorities
 
 
 
-## **Group differences**
+## Group differences
 
 **Individual approaches** tend to treat people as equal individuals rather than representatives of groups. Differences remain tolerated but may become private, fluid and less politically functional.
 
@@ -222,7 +222,7 @@ They can struggle when identity breaks down, leaders lose legitimacy, minorities
 
 
 
-## **Demographic change**
+## Demographic change
 
 **Individual approaches** generally regard demographic change as acceptable where individual rights, equal citizenship and fair institutions are preserved.
 
@@ -234,7 +234,7 @@ They ask whether a community can remain itself. Birth rates, migration, assimila
 
 
 
-## **Adaptability**
+## Adaptability
 
 **Individual approaches** usually adapt more easily to mixed, weakening or changing identities because individuals are not assigned permanently to fixed groups.
 
@@ -246,7 +246,7 @@ They protect meaning and continuity but can become rigid when identities transfo
 
 
 
-## **When individual-leaning approaches may be preferred**
+## When individual-leaning approaches may be preferred
 
 These approaches may be more suitable where:
 
@@ -261,7 +261,7 @@ They offer freedom and flexibility while accepting possible reductions in solida
 
 
 
-## **When collective-leaning approaches may be preferred**
+## When collective-leaning approaches may be preferred
 
 These approaches may be more suitable where:
 
@@ -274,6 +274,6 @@ They offer continuity and cohesion while accepting risks of exclusion, conformit
 
 
 
-## **Combining approaches**
+## Combining approaches
 
 Political membership is one of the most important parts of a political system because it determines who influences national governance and change. A collective membership system such as ancestral nationalism does not prevent the adoption of individual-leaning policies elsewhere. Individual principles may protect rights, dissent, exit and equality. Collective principles may protect the identity, culture and continuity of distinct groups. In practice, political systems commonly combine both.

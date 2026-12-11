@@ -1,0 +1,399 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "mint",
+  "name": "Nationalism",
+  "favicon": "/favicon.png",
+  "colors": {
+    "primary": "#0B1754",
+    "light": "#0B1754",
+    "dark": "#346DDB"
+  },
+  "appearance": {
+    "default": "dark"
+  },
+  "navigation": {
+    "groups": [
+      {
+        "group": "Nationalism",
+        "pages": [
+          "overview",
+          "foreword-and-disclaimers"
+        ]
+      },
+      {
+        "group": "Introduction",
+        "pages": [
+          "introduction/nationalism-at-a-glance",
+          "introduction/a-simple-worked-example",
+          "introduction/common-questions"
+        ]
+      },
+      {
+        "group": "Understanding nations and nationalism",
+        "pages": [
+          "understanding-nations-and-nationalism/nations-states-and-nation-states",
+          "understanding-nations-and-nationalism/what-nationalism-seeks-to-preserve-institutions-culture-and-people",
+          "understanding-nations-and-nationalism/civic-cultural-and-ancestral-nationalism-an-overview",
+          "understanding-nations-and-nationalism/related-forms-of-nationalism-and-terminology"
+        ]
+      },
+      {
+        "group": "National identity, culture and population change",
+        "pages": [
+          "national-identity-culture-and-population-change/ancestry-genetics-heritage-and-cultural-identity",
+          "national-identity-culture-and-population-change/national-culture",
+          "national-identity-culture-and-population-change/cultural-continuity-transmission-and-change",
+          "national-identity-culture-and-population-change/demographic-change-migration-births-deaths-and-intermarriage",
+          "national-identity-culture-and-population-change/assimilation-integration-and-multiculturalism"
+        ]
+      },
+      {
+        "group": "Self-determination, rights and legitimate boundaries",
+        "pages": [
+          "self-determination-rights-and-legitimate-boundaries/individual-rights-and-collective-interests",
+          "self-determination-rights-and-legitimate-boundaries/self-determination-principles-scope-and-limits",
+          "self-determination-rights-and-legitimate-boundaries/membership-boundaries-and-freedom-of-association",
+          "self-determination-rights-and-legitimate-boundaries/discrimination-prejudice-racism-and-equal-treatment",
+          "self-determination-rights-and-legitimate-boundaries/oppression-internal-dissent-and-minority-protection"
+        ]
+      },
+      {
+        "group": "Three models of national membership",
+        "pages": [
+          "three-models-of-national-membership/civic-nationalism",
+          "three-models-of-national-membership/cultural-nationalism",
+          "three-models-of-national-membership/ancestral-nationalism",
+          "three-models-of-national-membership/mixed-models"
+        ]
+      },
+      {
+        "group": "Immigration, citizenship and the rights of residents",
+        "pages": [
+          "immigration-citizenship-and-the-rights-of-residents/immigration-policy-scale-selection-and-duration",
+          "immigration-citizenship-and-the-rights-of-residents/residence-citizenship-and-national-belonging",
+          "immigration-citizenship-and-the-rights-of-residents/naturalisation-and-civic-or-cultural-citizenship-tests",
+          "immigration-citizenship-and-the-rights-of-residents/basic-rights-public-services-and-contribution-based-benefits",
+          "immigration-citizenship-and-the-rights-of-residents/voting-representation-and-eligibility-for-public-office",
+          "immigration-citizenship-and-the-rights-of-residents/descent-based-membership-boundaries-and-contested-cases"
+        ]
+      },
+      {
+        "group": "Governance, cohesion and national policy",
+        "pages": [
+          "governance-cohesion-and-national-policy/constitutional-authority-and-the-distribution-of-political-power",
+          "governance-cohesion-and-national-policy/direct-democracy-and-decisions-about-the-nation",
+          "governance-cohesion-and-national-policy/language-education-heritage-and-cultural-policy",
+          "governance-cohesion-and-national-policy/social-cohesion-conflict-and-institutional-trust",
+          "governance-cohesion-and-national-policy/public-resources-economic-policy-and-service-capacity",
+          "governance-cohesion-and-national-policy/security-foreign-influence-and-public-accountability"
+        ]
+      },
+      {
+        "group": "Territorial self-government and institutional alternatives",
+        "pages": [
+          "territorial-self-government-and-institutional-alternatives/grounds-for-territorial-self-government",
+          "territorial-self-government-and-institutional-alternatives/local-communities-and-voluntary-associations",
+          "territorial-self-government-and-institutional-alternatives/devolution-federalism-and-regional-autonomy",
+          "territorial-self-government-and-institutional-alternatives/special-jurisdictions-free-association-and-independent-statehood",
+          "territorial-self-government-and-institutional-alternatives/applying-self-determination-powers-procedures-and-safeguards"
+        ]
+      },
+      {
+        "group": "Comparative evaluation and competing arguments",
+        "pages": [
+          "comparative-evaluation-and-competing-arguments/how-should-nationalist-models-be-evaluated",
+          "comparative-evaluation-and-competing-arguments/comparing-continuity-inclusion-freedom-and-political-equality",
+          "comparative-evaluation-and-competing-arguments/comparing-feasibility-costs-resilience-and-unintended-consequences",
+          "comparative-evaluation-and-competing-arguments/liberalism-nationalism-and-the-critiques",
+          "comparative-evaluation-and-competing-arguments/context-dependent-conclusions-and-mixed-model-alternatives"
+        ]
+      },
+      {
+        "group": "Political transitions and future possibilities",
+        "pages": [
+          "political-transitions-and-future-possibilities/constitutional-change-consent-and-democratic-legitimacy",
+          "political-transitions-and-future-possibilities/existing-citizenship-denaturalisation-and-security-of-residence",
+          "political-transitions-and-future-possibilities/local-experimentation-and-evaluation",
+          "political-transitions-and-future-possibilities/digital-identity-consultation-and-democratic-participation",
+          "political-transitions-and-future-possibilities/pluralism-between-and-within-political-communities"
+        ]
+      },
+      {
+        "group": "Evidence and technical reference",
+        "pages": [
+          "evidence-and-technical-reference/documentary-genealogy-and-historical-records",
+          {
+            "group": "Genetic ancestry inference: capabilities and limitations",
+            "root": "evidence-and-technical-reference/genetic-ancestry-inference-capabilities-and-limitations",
+            "pages": [
+              "evidence-and-technical-reference/genetic-ancestry-inference-capabilities-and-limitations/genetic-data-collection-methods",
+              "evidence-and-technical-reference/genetic-ancestry-inference-capabilities-and-limitations/genetic-analysis-approaches"
+            ]
+          },
+          "evidence-and-technical-reference/proposed-ancestry-verification-assumptions-errors-and-review",
+          "evidence-and-technical-reference/sensitive-data-consent-and-privacy"
+        ]
+      },
+      {
+        "group": "Background",
+        "pages": [
+          "background/a-short-history-of-nationalism-and-self-determination"
+        ]
+      },
+      {
+        "group": "Resources",
+        "pages": [
+          "resources/connections-to-related-resources",
+          "resources/glossary",
+          "resources/sources-and-further-reading"
+        ]
+      }
+    ]
+  },
+  "redirects": [
+    {
+      "source": "/nationalism",
+      "destination": "/overview"
+    },
+    {
+      "source": "/nationalism/overview",
+      "destination": "/overview"
+    },
+    {
+      "source": "/nationalism/foreword-and-disclaimers",
+      "destination": "/foreword-and-disclaimers"
+    },
+    {
+      "source": "/nationalism/introduction/nationalism-at-a-glance",
+      "destination": "/introduction/nationalism-at-a-glance"
+    },
+    {
+      "source": "/nationalism/introduction/a-simple-worked-example",
+      "destination": "/introduction/a-simple-worked-example"
+    },
+    {
+      "source": "/nationalism/introduction/common-questions",
+      "destination": "/introduction/common-questions"
+    },
+    {
+      "source": "/nationalism/understanding-nations-and-nationalism/nations-states-and-nation-states",
+      "destination": "/understanding-nations-and-nationalism/nations-states-and-nation-states"
+    },
+    {
+      "source": "/nationalism/understanding-nations-and-nationalism/what-nationalism-seeks-to-preserve-institutions-culture-and-people",
+      "destination": "/understanding-nations-and-nationalism/what-nationalism-seeks-to-preserve-institutions-culture-and-people"
+    },
+    {
+      "source": "/nationalism/understanding-nations-and-nationalism/civic-cultural-and-ancestral-nationalism-an-overview",
+      "destination": "/understanding-nations-and-nationalism/civic-cultural-and-ancestral-nationalism-an-overview"
+    },
+    {
+      "source": "/nationalism/understanding-nations-and-nationalism/related-forms-of-nationalism-and-terminology",
+      "destination": "/understanding-nations-and-nationalism/related-forms-of-nationalism-and-terminology"
+    },
+    {
+      "source": "/nationalism/national-identity-culture-and-population-change/ancestry-genetics-heritage-and-cultural-identity",
+      "destination": "/national-identity-culture-and-population-change/ancestry-genetics-heritage-and-cultural-identity"
+    },
+    {
+      "source": "/nationalism/national-identity-culture-and-population-change/national-culture",
+      "destination": "/national-identity-culture-and-population-change/national-culture"
+    },
+    {
+      "source": "/nationalism/national-identity-culture-and-population-change/cultural-continuity-transmission-and-change",
+      "destination": "/national-identity-culture-and-population-change/cultural-continuity-transmission-and-change"
+    },
+    {
+      "source": "/nationalism/national-identity-culture-and-population-change/demographic-change-migration-births-deaths-and-intermarriage",
+      "destination": "/national-identity-culture-and-population-change/demographic-change-migration-births-deaths-and-intermarriage"
+    },
+    {
+      "source": "/nationalism/national-identity-culture-and-population-change/assimilation-integration-and-multiculturalism",
+      "destination": "/national-identity-culture-and-population-change/assimilation-integration-and-multiculturalism"
+    },
+    {
+      "source": "/nationalism/self-determination-rights-and-legitimate-boundaries/individual-rights-and-collective-interests",
+      "destination": "/self-determination-rights-and-legitimate-boundaries/individual-rights-and-collective-interests"
+    },
+    {
+      "source": "/nationalism/self-determination-rights-and-legitimate-boundaries/self-determination-principles-scope-and-limits",
+      "destination": "/self-determination-rights-and-legitimate-boundaries/self-determination-principles-scope-and-limits"
+    },
+    {
+      "source": "/nationalism/self-determination-rights-and-legitimate-boundaries/membership-boundaries-and-freedom-of-association",
+      "destination": "/self-determination-rights-and-legitimate-boundaries/membership-boundaries-and-freedom-of-association"
+    },
+    {
+      "source": "/nationalism/self-determination-rights-and-legitimate-boundaries/discrimination-prejudice-racism-and-equal-treatment",
+      "destination": "/self-determination-rights-and-legitimate-boundaries/discrimination-prejudice-racism-and-equal-treatment"
+    },
+    {
+      "source": "/nationalism/self-determination-rights-and-legitimate-boundaries/oppression-internal-dissent-and-minority-protection",
+      "destination": "/self-determination-rights-and-legitimate-boundaries/oppression-internal-dissent-and-minority-protection"
+    },
+    {
+      "source": "/nationalism/three-models-of-national-membership/civic-nationalism",
+      "destination": "/three-models-of-national-membership/civic-nationalism"
+    },
+    {
+      "source": "/nationalism/three-models-of-national-membership/cultural-nationalism",
+      "destination": "/three-models-of-national-membership/cultural-nationalism"
+    },
+    {
+      "source": "/nationalism/three-models-of-national-membership/ancestral-nationalism",
+      "destination": "/three-models-of-national-membership/ancestral-nationalism"
+    },
+    {
+      "source": "/nationalism/three-models-of-national-membership/mixed-models",
+      "destination": "/three-models-of-national-membership/mixed-models"
+    },
+    {
+      "source": "/nationalism/immigration-citizenship-and-the-rights-of-residents/immigration-policy-scale-selection-and-duration",
+      "destination": "/immigration-citizenship-and-the-rights-of-residents/immigration-policy-scale-selection-and-duration"
+    },
+    {
+      "source": "/nationalism/immigration-citizenship-and-the-rights-of-residents/residence-citizenship-and-national-belonging",
+      "destination": "/immigration-citizenship-and-the-rights-of-residents/residence-citizenship-and-national-belonging"
+    },
+    {
+      "source": "/nationalism/immigration-citizenship-and-the-rights-of-residents/naturalisation-and-civic-or-cultural-citizenship-tests",
+      "destination": "/immigration-citizenship-and-the-rights-of-residents/naturalisation-and-civic-or-cultural-citizenship-tests"
+    },
+    {
+      "source": "/nationalism/immigration-citizenship-and-the-rights-of-residents/basic-rights-public-services-and-contribution-based-benefits",
+      "destination": "/immigration-citizenship-and-the-rights-of-residents/basic-rights-public-services-and-contribution-based-benefits"
+    },
+    {
+      "source": "/nationalism/immigration-citizenship-and-the-rights-of-residents/voting-representation-and-eligibility-for-public-office",
+      "destination": "/immigration-citizenship-and-the-rights-of-residents/voting-representation-and-eligibility-for-public-office"
+    },
+    {
+      "source": "/nationalism/immigration-citizenship-and-the-rights-of-residents/descent-based-membership-boundaries-and-contested-cases",
+      "destination": "/immigration-citizenship-and-the-rights-of-residents/descent-based-membership-boundaries-and-contested-cases"
+    },
+    {
+      "source": "/nationalism/governance-cohesion-and-national-policy/constitutional-authority-and-the-distribution-of-political-power",
+      "destination": "/governance-cohesion-and-national-policy/constitutional-authority-and-the-distribution-of-political-power"
+    },
+    {
+      "source": "/nationalism/governance-cohesion-and-national-policy/direct-democracy-and-decisions-about-the-nation",
+      "destination": "/governance-cohesion-and-national-policy/direct-democracy-and-decisions-about-the-nation"
+    },
+    {
+      "source": "/nationalism/governance-cohesion-and-national-policy/language-education-heritage-and-cultural-policy",
+      "destination": "/governance-cohesion-and-national-policy/language-education-heritage-and-cultural-policy"
+    },
+    {
+      "source": "/nationalism/governance-cohesion-and-national-policy/social-cohesion-conflict-and-institutional-trust",
+      "destination": "/governance-cohesion-and-national-policy/social-cohesion-conflict-and-institutional-trust"
+    },
+    {
+      "source": "/nationalism/governance-cohesion-and-national-policy/public-resources-economic-policy-and-service-capacity",
+      "destination": "/governance-cohesion-and-national-policy/public-resources-economic-policy-and-service-capacity"
+    },
+    {
+      "source": "/nationalism/governance-cohesion-and-national-policy/security-foreign-influence-and-public-accountability",
+      "destination": "/governance-cohesion-and-national-policy/security-foreign-influence-and-public-accountability"
+    },
+    {
+      "source": "/nationalism/territorial-self-government-and-institutional-alternatives/grounds-for-territorial-self-government",
+      "destination": "/territorial-self-government-and-institutional-alternatives/grounds-for-territorial-self-government"
+    },
+    {
+      "source": "/nationalism/territorial-self-government-and-institutional-alternatives/local-communities-and-voluntary-associations",
+      "destination": "/territorial-self-government-and-institutional-alternatives/local-communities-and-voluntary-associations"
+    },
+    {
+      "source": "/nationalism/territorial-self-government-and-institutional-alternatives/devolution-federalism-and-regional-autonomy",
+      "destination": "/territorial-self-government-and-institutional-alternatives/devolution-federalism-and-regional-autonomy"
+    },
+    {
+      "source": "/nationalism/territorial-self-government-and-institutional-alternatives/special-jurisdictions-free-association-and-independent-statehood",
+      "destination": "/territorial-self-government-and-institutional-alternatives/special-jurisdictions-free-association-and-independent-statehood"
+    },
+    {
+      "source": "/nationalism/territorial-self-government-and-institutional-alternatives/applying-self-determination-powers-procedures-and-safeguards",
+      "destination": "/territorial-self-government-and-institutional-alternatives/applying-self-determination-powers-procedures-and-safeguards"
+    },
+    {
+      "source": "/nationalism/comparative-evaluation-and-competing-arguments/how-should-nationalist-models-be-evaluated",
+      "destination": "/comparative-evaluation-and-competing-arguments/how-should-nationalist-models-be-evaluated"
+    },
+    {
+      "source": "/nationalism/comparative-evaluation-and-competing-arguments/comparing-continuity-inclusion-freedom-and-political-equality",
+      "destination": "/comparative-evaluation-and-competing-arguments/comparing-continuity-inclusion-freedom-and-political-equality"
+    },
+    {
+      "source": "/nationalism/comparative-evaluation-and-competing-arguments/comparing-feasibility-costs-resilience-and-unintended-consequences",
+      "destination": "/comparative-evaluation-and-competing-arguments/comparing-feasibility-costs-resilience-and-unintended-consequences"
+    },
+    {
+      "source": "/nationalism/comparative-evaluation-and-competing-arguments/liberalism-nationalism-and-the-critiques",
+      "destination": "/comparative-evaluation-and-competing-arguments/liberalism-nationalism-and-the-critiques"
+    },
+    {
+      "source": "/nationalism/comparative-evaluation-and-competing-arguments/context-dependent-conclusions-and-mixed-model-alternatives",
+      "destination": "/comparative-evaluation-and-competing-arguments/context-dependent-conclusions-and-mixed-model-alternatives"
+    },
+    {
+      "source": "/nationalism/political-transitions-and-future-possibilities/constitutional-change-consent-and-democratic-legitimacy",
+      "destination": "/political-transitions-and-future-possibilities/constitutional-change-consent-and-democratic-legitimacy"
+    },
+    {
+      "source": "/nationalism/political-transitions-and-future-possibilities/existing-citizenship-denaturalisation-and-security-of-residence",
+      "destination": "/political-transitions-and-future-possibilities/existing-citizenship-denaturalisation-and-security-of-residence"
+    },
+    {
+      "source": "/nationalism/political-transitions-and-future-possibilities/local-experimentation-and-evaluation",
+      "destination": "/political-transitions-and-future-possibilities/local-experimentation-and-evaluation"
+    },
+    {
+      "source": "/nationalism/political-transitions-and-future-possibilities/digital-identity-consultation-and-democratic-participation",
+      "destination": "/political-transitions-and-future-possibilities/digital-identity-consultation-and-democratic-participation"
+    },
+    {
+      "source": "/nationalism/political-transitions-and-future-possibilities/pluralism-between-and-within-political-communities",
+      "destination": "/political-transitions-and-future-possibilities/pluralism-between-and-within-political-communities"
+    },
+    {
+      "source": "/nationalism/evidence-and-technical-reference/documentary-genealogy-and-historical-records",
+      "destination": "/evidence-and-technical-reference/documentary-genealogy-and-historical-records"
+    },
+    {
+      "source": "/nationalism/evidence-and-technical-reference/genetic-ancestry-inference-capabilities-and-limitations",
+      "destination": "/evidence-and-technical-reference/genetic-ancestry-inference-capabilities-and-limitations"
+    },
+    {
+      "source": "/nationalism/evidence-and-technical-reference/genetic-ancestry-inference-capabilities-and-limitations/genetic-data-collection-methods",
+      "destination": "/evidence-and-technical-reference/genetic-ancestry-inference-capabilities-and-limitations/genetic-data-collection-methods"
+    },
+    {
+      "source": "/nationalism/evidence-and-technical-reference/genetic-ancestry-inference-capabilities-and-limitations/genetic-analysis-approaches",
+      "destination": "/evidence-and-technical-reference/genetic-ancestry-inference-capabilities-and-limitations/genetic-analysis-approaches"
+    },
+    {
+      "source": "/nationalism/evidence-and-technical-reference/proposed-ancestry-verification-assumptions-errors-and-review",
+      "destination": "/evidence-and-technical-reference/proposed-ancestry-verification-assumptions-errors-and-review"
+    },
+    {
+      "source": "/nationalism/evidence-and-technical-reference/sensitive-data-consent-and-privacy",
+      "destination": "/evidence-and-technical-reference/sensitive-data-consent-and-privacy"
+    },
+    {
+      "source": "/nationalism/background/a-short-history-of-nationalism-and-self-determination",
+      "destination": "/background/a-short-history-of-nationalism-and-self-determination"
+    },
+    {
+      "source": "/nationalism/resources/connections-to-related-resources",
+      "destination": "/resources/connections-to-related-resources"
+    },
+    {
+      "source": "/nationalism/resources/glossary",
+      "destination": "/resources/glossary"
+    },
+    {
+      "source": "/nationalism/resources/sources-and-further-reading",
+      "destination": "/resources/sources-and-further-reading"
+    }
+  ]
+}

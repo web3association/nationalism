@@ -34,7 +34,7 @@ It also includes:
 
 Source: [https://dictionary.cambridge.org/dictionary/english/racism](https://dictionary.cambridge.org/dictionary/english/racism**)
 
-[Dictionary.com](http://dictionary.com) defines it as:
+[Dictionary.com](https://www.dictionary.com) defines it as:
 
 > _**"A belief or doctrine that inherent differences among the various human racial groups determine cultural or individual achievement, usually involving the idea that one's own race is superior and has the right to dominate others or that a particular racial group is inferior to the others."**_
 

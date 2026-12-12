@@ -8,7 +8,7 @@ description: >-
 
 Genetic testing has two principal proposed roles in ancestral verification. The first is examining direct lineage and family relationships. This can help verify descent and compare genetic findings with documentary evidence. The second is comparing an individual's genetic markers with a reference population to estimate ancestral connections. These are related but distinct tasks.
 
-
+<br>
 
 ## Genetic data and genetic analysis
 
@@ -27,7 +27,7 @@ A laboratory test does not by itself determine the final ancestry conclusion. Th
 [genetic-analysis-approaches.md](genetic-analysis-approaches.md)
 {% endcontent-ref %}
 
-
+<br>
 
 ## Direct lineage
 
@@ -41,7 +41,7 @@ Direct lineage methods can help establish relationships between particular peopl
 
 This can help evaluate documented genealogy and identify samples suitable for a reference panel. However, a single paternal or maternal line represents only one pathway within a person's wider ancestry.
 
-
+<br>
 
 ## Population comparison
 
@@ -56,13 +56,13 @@ Population-level methods compare genetic patterns with reference groups. They ca
 
 In the proposed membership system, these comparisons would help estimate an individual's connection to the historical population.
 
-
+<br>
 
 ## Reference populations and reference panels
 
 A reference population is the historical population being used as the basis for comparison. A reference panel is the dataset of genetic samples intended to represent that population. The population must be defined before the panel is built. That definition cannot be established through genetics alone. Historical, legal, demographic and genealogical evidence would also be required.
 
-
+<br>
 
 ## Establishing a panel
 
@@ -74,13 +74,13 @@ Commercial ancestry services already maintain reference panels, but their datase
 
 Building a panel introduces costs and practical difficulties. Using commercial data raises privacy issues and questions about the agreements governing its use.
 
-
+<br>
 
 ## Coverage and accuracy
 
 A panel intended to represent an entire historical population needs sufficient coverage. It may otherwise underrepresent regions, families, social classes and historical subgroups. Knowledge of external populations also matters. A person's connection to one group is easier to interpret where the system can compare that group with relevant neighbouring and more distant populations.
 
-
+<br>
 
 ## Uncertainty
 
@@ -94,7 +94,7 @@ Genetic ancestry estimates are not perfectly exact measurements. Their reliabili
 
 Some cases may be relatively clear. Others may be borderline or unresolved. The proposed system therefore distinguishes between inclusion, exclusion and cases requiring further evidence.
 
-
+<br>
 
 ## Updating evidence
 
@@ -108,13 +108,13 @@ Reference panels may need revision as new samples and historical evidence become
 
 These administrative questions are addressed in **Proposed ancestry verification: assumptions, errors and review**.
 
-
+<br>
 
 ## Additional information from genetic testing
 
 The source also identifies opportunities to obtain information beyond ancestry. A broader testing service could potentially provide information about health, traits, family origins and inherited conditions.
 
-
+<br>
 
 ## Health risks
 
@@ -129,7 +129,7 @@ Testing may identify variants associated with increased risks of:
 
 It may also identify inherited conditions that could be passed to children, such as cystic fibrosis or sickle cell disease.
 
-
+<br>
 
 ## Medication response
 
@@ -141,7 +141,7 @@ Genetic information may indicate:
 
 Examples include some antidepressants, pain medicines, blood thinners and anaesthesia-related drugs.
 
-
+<br>
 
 ## Traits
 
@@ -152,13 +152,13 @@ Testing may provide information about traits such as:
 * Alcohol-flushing tendencies.
 * Ability to detect particular tastes.
 
-
+<br>
 
 ## Family origins
 
 Beyond broad population membership, testing can help investigate family origins and construct family trees.
 
-
+<br>
 
 ## Reproductive information
 
@@ -169,7 +169,7 @@ Testing may identify:
 * Some information relevant to fertility.
 * Inherited reproductive disorders.
 
-
+<br>
 
 ## Rare but consequential findings
 
@@ -179,7 +179,7 @@ Some results may concern conditions where early action matters. Examples include
 * Lynch syndrome risks.
 * Certain inherited heart-rhythm disorders.
 
-
+<br>
 
 ## An expanded public screening service
 

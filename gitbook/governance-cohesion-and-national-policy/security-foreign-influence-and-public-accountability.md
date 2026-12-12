@@ -18,7 +18,7 @@ Security-sensitive decisions affect the independence, safety and survival of the
 
 These areas often involve sensitive information or powers that justify stronger vetting, citizenship requirements, conflict-of-interest rules and security clearance.
 
-
+<br>
 
 ## Defence and national security
 
@@ -38,7 +38,7 @@ Relevant decisions include:
 
 **Ancestral nationalists** may prefer sensitive roles to be held by the historical population. They may be concerned about foreign ties, divided loyalties, coercion involving relatives or communities abroad and external influence. Robust clearance and conflict-of-interest procedures remain particularly important.
 
-
+<br>
 
 ## Policing and internal security
 
@@ -58,7 +58,7 @@ Internal security includes:
 
 **Ancestral nationalists** may be concerned that non-ancestral participation in policing could introduce group favouritism or political pressure from particular communities.
 
-
+<br>
 
 ## Border security and immigration enforcement
 
@@ -79,7 +79,7 @@ Border enforcement concerns:
 
 The choice of whom to admit is considered in **Immigration policy: scale, selection and duration**. Enforcement concerns how those rules are implemented.
 
-
+<br>
 
 ## International relations and diplomacy
 
@@ -102,7 +102,7 @@ Foreign-policy decisions include:
 
 **Ancestral nationalists** may worry that strong external ties could influence decisions in favour of other states. Possible safeguards include conflict-of-interest rules, foreign-funding restrictions, disclosure of external connections and security vetting.
 
-
+<br>
 
 ## Foreign ownership and strategic assets
 
@@ -124,7 +124,7 @@ Ownership can affect sovereignty where it concerns:
 
 **Ancestral nationalists** may want land, wealth, employment and strategic assets to remain under historical-population control rather than external groups or foreign-linked communities.
 
-
+<br>
 
 ## Foreign influence through communities
 
@@ -140,19 +140,19 @@ States, parties, religious authorities and organisations can seek influence thro
 
 Such activity may influence domestic politics while also creating risks for residents who oppose the external authority.
 
-
+<br>
 
 **Diaspora attachments and public office**
 
 Residents and citizens may retain family, emotional, economic or political connections abroad. These connections can persist across generations. They may become especially significant during diplomatic disputes, security crises or conflicts involving countries of origin. Concerns can emerge around how these connections may affect foreign aid, diplomacy or military decisions. Those arguments are presented in **Voting, representation and eligibility for public office**.
 
-
+<br>
 
 **Security-sensitive and ordinary employment**
 
 Not every job raises the same level of risk. Sensitive positions may provide access to confidential information, strategic systems or consequential decisions. Other positions are primarily technical, routine or locally administrative. Distinguishing these categories allows a state to maintain safeguards without necessarily restricting ordinary opportunities needed for migrants to support themselves.
 
-
+<br>
 
 ## Administrative oversight
 
@@ -171,7 +171,7 @@ Public accountability requires institutions that can identify misconduct, misuse
 
 **Ancestral nationalists** may be concerned about favouritism within external communities. However, transparent rules, independent oversight and individual accountability could provide sufficient safeguards.
 
-
+<br>
 
 ## Security, accountability and institutional design
 

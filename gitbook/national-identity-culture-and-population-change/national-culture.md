@@ -8,7 +8,7 @@ description: >-
 
 National culture covers a wide range of beliefs, practices, institutions and forms of expression. The following catalogue is not exhaustive. Its purpose is to show the different cultural aspects that a population may want to preserve and protect.
 
-
+<br>
 
 ## Core beliefs and values
 
@@ -25,7 +25,7 @@ These are underlying ideas that shape how people think and behave:
 * Attitudes toward time, change and tradition.
 * Attitudes toward risk, success, competition and meritocracy.
 
-
+<br>
 
 ## Identity and collective meaning
 
@@ -49,7 +49,7 @@ These give people a sense of belonging to the nation:
 * Stories of survival, sacrifice or resistance.
 * Public remembrance practices.
 
-
+<br>
 
 ## Social organisation and everyday life
 
@@ -77,7 +77,7 @@ These shape daily behaviour and social relationships:
 * Visiting customs.
 * Rules around punctuality.
 
-
+<br>
 
 ## Language and communication
 
@@ -98,7 +98,7 @@ Culture can be strongly expressed through communication:
 * Slang.
 * Idioms.
 
-
+<br>
 
 ## Traditions, customs and ritual life
 
@@ -119,7 +119,7 @@ These are repeated practices that express cultural meaning:
 * National day celebrations.
 * Ritual clothing.
 
-
+<br>
 
 ## Arts and symbolic expression
 
@@ -139,7 +139,7 @@ These reflect how a nation expresses beauty, meaning and identity:
 * Architecture.
 * Design styles.
 
-
+<br>
 
 ## Food and material culture
 
@@ -158,7 +158,7 @@ These include physical objects and practical expressions of culture:
 * Interior decoration.
 * Everyday objects with cultural significance.
 
-
+<br>
 
 ## Institutions and public life
 
@@ -178,7 +178,7 @@ National culture is also shaped by formal structures:
 * Business norms.
 * Volunteerism and civic participation.
 
-
+<br>
 
 ## Historical and geographic influences
 
@@ -195,7 +195,7 @@ Culture develops in relation to place and past experience:
 * Regional variation.
 * Historical turning points.
 
-
+<br>
 
 ## Popular and contemporary culture
 
@@ -213,7 +213,7 @@ These include modern and changing forms of shared culture:
 * Consumer habits.
 * Contemporary public debates.
 
-
+<br>
 
 ## Diversity within national culture
 

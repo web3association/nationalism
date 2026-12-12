@@ -10,7 +10,7 @@ Countries may benefit from migration because of labour shortages, skills gaps or
 
 If migrants are invited to live and work in a country, the rights they receive affect whether they can lead productive and fulfilling lives. This page primarily concerns lawfully admitted temporary and long-term migrants, particularly labour migrants.
 
-
+<br>
 
 ## A minimum rights floor
 
@@ -27,13 +27,13 @@ Some protections should apply to everyone within the state's jurisdiction, regar
 
 These protections benefit migrants and the host society by supporting public order, public health and rule of law.
 
-
+<br>
 
 ## Equal treatment
 
 Equal treatment means applying the same rules, prices, procedures and conditions when migrants use services or infrastructure. It concerns formal equality. It may leave migrants responsible for managing differences themselves. For example, someone who struggles with the national language may need to improve their understanding or arrange translation independently.
 
-
+<br>
 
 ## Equal access and effective benefit
 
@@ -44,7 +44,7 @@ Equal access and effective benefit go beyond being subject to identical rules. T
 
 A state may consider formal equal treatment sufficient. Other systems may provide additional accommodations where capacity and public support permit, or where legal obligations require them.
 
-
+<br>
 
 ## Reciprocal equal treatment
 
@@ -52,7 +52,7 @@ Treating migrants exactly like citizens is not necessarily fair where services a
 
 Low prices and broad eligibility may also increase demand for subsidised services. Reciprocal equal treatment seeks to distribute the burden of contribution more fairly among users. Migrants could contribute through taxation, insurance, fees or direct payments. Some services may still be collectively funded because they protect wider public interests. A migrant's economic contribution may also include filling a position no one else can fill. That value could justify reducing the direct fiscal contribution required for particular services.
 
-
+<br>
 
 ## Capacity-constrained reciprocal equal treatment
 
@@ -62,7 +62,7 @@ A formally reciprocal arrangement may therefore remain unsustainable in practice
 
 Such changes could discourage non-essential use during sustained capacity shortages. They would need to be assessed for administrative feasibility and possible harms, including whether they discourage necessary care or other essential use.
 
-
+<br>
 
 ## Employment opportunities
 
@@ -70,7 +70,7 @@ Some jobs involve sensitive information, strategic systems or authority over imp
 
 A more realistic baseline is fair access, subject to immigration status, to non-security-sensitive work that allows migrants to support themselves. This helps make the country an attractive place to live and work.
 
-
+<br>
 
 ## Essential public services
 
@@ -90,7 +90,7 @@ Migrants may need services involving:
 
 Some should be available without a prior financial contribution because denying them could produce greater public harm. Examples include health screening that prevents disease outbreaks. Similar arguments can apply to policing, emergency services, labour-rights enforcement and court access. Underuse of these services may create costs for the wider population.
 
-
+<br>
 
 ## Essential infrastructure
 
@@ -106,37 +106,37 @@ People living in a country may need access to:
 
 These provide the practical foundations for lawful and productive daily life.
 
-
+<br>
 
 ## Rental housing
 
 Migrants need fair access to rental housing. Eligibility may still depend on immigration status, documentation and applicable housing law.
 
-
+<br>
 
 ## Goods and services
 
 In ordinary consumer markets, migrants should generally be able to buy the same goods and services as others, subject to the same general legal restrictions. These transactions are normally reciprocal because customers pay. Although goods can become scarce, it would usually be unfair and impractical to prevent migrants from buying a product simply because stock is low.
 
-
+<br>
 
 ## Housing ownership
 
 Access to housing does not necessarily require ownership. A nation may restrict home ownership to prioritise citizens, particularly where supply is limited. If housing supply is less constrained, migrants could receive equal rights to purchase a primary residence or multiple properties. Ownership may support social stability and long-term fiscal contribution by anchoring people to the local economy.
 
-
+<br>
 
 ## Welfare
 
 States may restrict migrants' access to welfare. Social housing or income support can create concerns about free-riding where recipients receive more than they contribute. One proposed reciprocal arrangement would allow claims after sufficient tax contributions, with support limited according to historical contribution. This is intended to prevent non-reciprocal use. Other countries may provide emergency welfare protections to reduce hardship and exploitation.
 
-
+<br>
 
 ## Non-essential public services
 
 A state does not need to extend every service to all migrants. Services such as relocation assistance, emigration support or international rescue may be reserved for citizens.
 
-
+<br>
 
 ## Non-essential infrastructure
 
@@ -151,7 +151,7 @@ Some facilities are tied to citizen-specific political rights, nationality proce
 
 Some infrastructure is privately owned and may not be required to provide universal access. A state may choose to extend access beyond what migrants need for ordinary life, but this is a separate policy decision.
 
-
+<br>
 
 ## A practical migrant-rights framework
 

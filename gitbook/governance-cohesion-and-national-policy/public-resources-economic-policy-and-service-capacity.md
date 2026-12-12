@@ -16,7 +16,7 @@ Distributional decisions determine how wealth, land, employment, housing and pub
 
 Technical and administrative decisions also matter, although they are often less directly connected to national identity than citizenship, culture or constitutional law.
 
-
+<br>
 
 ## National budgets and public spending
 
@@ -32,25 +32,25 @@ National budgets may fund:
 * Public investment.
 * Debt and borrowing commitments.
 
-
+<br>
 
 **Civic nationalism**
 
 Civic nationalists generally support spending that benefits citizens as a whole and promotes equal opportunity. This can include redistribution between more and less successful communities.
 
-
+<br>
 
 **Cultural nationalism**
 
 Cultural nationalists may support broad public provision while seeking sufficient funding for heritage, language, arts, cultural initiatives or historical institutions.
 
-
+<br>
 
 **Ancestral nationalism**
 
 Ancestral nationalists may prioritise the historical population. This is particularly relevant where they believe that population disproportionately subsidises other communities or loses access to housing, education or services.
 
-
+<br>
 
 ## Taxation
 
@@ -69,7 +69,7 @@ Tax policy determines how revenue is raised, who contributes, which activities a
 
 Although technically complex, taxation also reflects judgements about fairness, ownership, contribution, productivity, redistribution and national priorities.
 
-
+<br>
 
 **Civic nationalism**
 
@@ -83,7 +83,7 @@ A civic approach generally applies common legal rules and funds public goods for
 
 It would generally avoid ancestry-based distinctions and fund shared institutions, infrastructure, education, healthcare, security and civic participation.
 
-
+<br>
 
 **Cultural nationalism**
 
@@ -100,7 +100,7 @@ A cultural approach may accept many of the same fairness principles while asking
 
 Fairness is understood not only through equal individual treatment but also through maintaining inherited cultural life.
 
-
+<br>
 
 **Ancestral nationalism**
 
@@ -112,7 +112,7 @@ An ancestral approach assesses taxation according to its effects on the historic
 
 Preferred policies may protect access to housing, land, family formation, ownership and intergenerational wealth. In this view, a fair system protects the material continuity and self-determination of the ancestral population rather than treating every resident or group as equally entitled to accumulated national resources.
 
-
+<br>
 
 ## Economic and industrial policy
 
@@ -132,7 +132,7 @@ Economic policy shapes growth, innovation, ownership and labour demand. Relevant
 
 **Ancestral nationalists** may seek to retain wealth, land, jobs and assets under historical-population control. They may accept migrant labour while prioritising the ancestral population for employment, ownership and leadership.
 
-
+<br>
 
 ## Housing, settlement and regional development
 
@@ -152,7 +152,7 @@ Relevant policies include social housing, urban planning, refugee settlement and
 
 **Ancestral nationalists** may be concerned that the historical population is priced out of important areas or that migration changes the demographic character of towns, cities and regions.
 
-
+<br>
 
 ## Land use and zoning
 
@@ -175,7 +175,7 @@ Although commonly local, they can have national implications.
 
 **Ancestral nationalists** may be concerned about changes to the demographic or cultural character of ancestral towns and regions.
 
-
+<br>
 
 ## Labour markets and employment
 
@@ -196,7 +196,7 @@ Employment policy concerns:
 
 **Ancestral nationalists** may prioritise the historical population for jobs, apprenticeships, ownership and leadership before opportunities are offered externally.
 
-
+<br>
 
 ## Healthcare and public health
 
@@ -220,7 +220,7 @@ Public health policy may cover:
 
 The specific rights of migrant residents are considered in **Basic rights, public services and contribution-based benefits**.
 
-
+<br>
 
 ## Family and demographic policy
 
@@ -243,7 +243,7 @@ Family policy can influence both everyday welfare and long-term population conti
 
 **Ancestral nationalists** may be particularly concerned with fertility, intermarriage and family formation because of their effects on ancestral continuity.
 
-
+<br>
 
 ## Census categories and demographic information
 
@@ -262,7 +262,7 @@ The categories used by the state shape its understanding of:
 
 **Ancestral nationalists** may seek detailed information about ancestry, fertility, migration, intermarriage and citizenship to track continuity of the historical population.
 
-
+<br>
 
 ## Infrastructure standards and engineering
 
@@ -285,7 +285,7 @@ Many infrastructure decisions can be evaluated through technical expertise and c
 
 **Ancestral nationalists** may accept non-ancestral participation where the work is transparent, technical and aligned with public need.
 
-
+<br>
 
 ## National infrastructure
 
@@ -308,7 +308,7 @@ It can be assessed through engineering expertise, economic evidence and public n
 
 **Ancestral nationalists** may accept expert technical management while retaining strategic oversight to ensure that any new pieces of infrastructure are aligned with the historical population's interests.
 
-
+<br>
 
 ## Standards, regulation and consumer protection
 
@@ -328,7 +328,7 @@ Technical regulation can include:
 
 **Ancestral nationalists** may be less concerned about ancestry in these roles where rules are transparent, accountable and applied equally.
 
-
+<br>
 
 ## Science, technology and innovation
 
@@ -349,7 +349,7 @@ Scientific and technological investment often requires specialist knowledge. Are
 
 **Ancestral nationalists** may support expert-led innovation where it benefits the nation without transferring strategic advantage to external groups.
 
-
+<br>
 
 ## Local budgets and services
 
@@ -369,7 +369,7 @@ Local budgets may support:
 
 **Ancestral nationalists** may permit resident participation where decisions do not threaten ancestral continuity or national identity.
 
-
+<br>
 
 ## Local infrastructure
 
@@ -397,7 +397,7 @@ These are commonly used by all residents and can often be governed through broad
 
 **Ancestral nationalists** may permit wider participation in routine infrastructure while retaining oversight of heritage-related assets.
 
-
+<br>
 
 ## Capacity and contribution
 
@@ -405,7 +405,7 @@ Resources and infrastructure have both financial and practical limits. A person 
 
 The detailed proposed distinctions between minimum rights, reciprocal access and capacity-constrained benefits are set out in **Basic rights, public services and contribution-based benefits**.
 
-
+<br>
 
 ## National priorities and technical administration
 

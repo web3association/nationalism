@@ -8,7 +8,7 @@ description: >-
 
 Liberalism is one of the dominant political ideologies of the modern world. Its forms include classical, social, egalitarian and neoliberal traditions. Although they differ, they generally share commitments to individual moral worth, legal equality, basic rights and government by consent.
 
-
+<br>
 
 ## Liberalism's central commitments
 
@@ -25,7 +25,7 @@ Liberalism developed partly in opposition to inherited hierarchy, religious conf
 
 This helped delegitimise caste-like systems and establish a universal language of rights. Liberalism has consequently often presented itself as the moral baseline for modern political life rather than merely one ideology among others.
 
-
+<br>
 
 ## Equality does not mean identical characteristics
 
@@ -33,7 +33,7 @@ Liberal equality does not necessarily assume that people are identical in talent
 
 Liberal societies therefore tend to oppose formal legal discrimination and emphasise procedural fairness over inherited identity. The ideal is equal participation despite differences in religion, wealth, ancestry or culture.
 
-
+<br>
 
 ## The relationship with civic nationalism
 
@@ -46,7 +46,7 @@ Civic nationalism is strongly shaped by liberal assumptions. It defines the nati
 
 Civic nationalism can therefore be understood as nationalism adapted to a liberal age. It attempts to preserve solidarity without grounding membership in ancestry or bloodline.
 
-
+<br>
 
 ## The criticism of abstraction
 
@@ -60,7 +60,7 @@ A central criticism is that liberalism begins with an abstract individual and gi
 
 By treating these as politically secondary, liberalism asks communities to accept that preserving their particular character may not be a central duty of the system. It offers unity through equality without necessarily explaining how historical identities and cultures remain intact.
 
-
+<br>
 
 ## Assumptions about assimilation
 
@@ -70,7 +70,7 @@ People do not necessarily abandon established loyalties or practices when enteri
 
 A liberal order therefore depends on more than formal inclusion. It also depends on whether residents adopt the norms and obligations that sustain common life.
 
-
+<br>
 
 ## Social cohesion
 
@@ -80,7 +80,7 @@ Fragmentation can make politics resemble competition between groups with differe
 
 Complete uniformity is not required, but institutions need enough common ground to retain legitimacy.
 
-
+<br>
 
 ## Economic stability and reciprocity
 
@@ -88,7 +88,7 @@ Political openness can create material risks if it is not accompanied by expecta
 
 Large-scale entry for material advantage without corresponding attachment may create fiscal pressure and resentment. Prosperity also depends on work discipline, trust, institutional confidence and long-term orientation. Legal equality does not automatically produce those qualities.
 
-
+<br>
 
 ## Group differences and economic capability
 
@@ -96,7 +96,7 @@ Differences in intelligence and behaviour may also affect economic outcomes. Pop
 
 Ignoring relevant differences could make a society less productive, less stable and less able to support its preferred political and social arrangements.
 
-
+<br>
 
 ## Political power and historical self-determination
 
@@ -104,7 +104,7 @@ When citizenship is broadly extended, changes in population composition can beco
 
 However, it may leave historical populations without a reliable guarantee that their way of life will continue. A previously cohesive community may become several groups competing to direct the state. Minority protections remain important, but those protections are themselves interpreted and maintained through institutions influenced by political majorities.
 
-
+<br>
 
 ## Hidden favouritism
 
@@ -119,7 +119,7 @@ Formal equality does not eliminate group preference. Majorities can favour their
 
 Governments are unlikely to present these as group favouritism. They may describe them as neutral, efficient or humanitarian. In a fragmented society, policy can therefore become a quiet means of distributing resources and building long-term political advantage. Smaller or shrinking communities may lack the voting power to resist cumulative changes.
 
-
+<br>
 
 ## The absence of a continuity guarantee
 
@@ -127,7 +127,7 @@ Liberalism does not guarantee that a society's ancestral, cultural, institutiona
 
 From the perspective of historical continuity, it creates uncertainty. A population may adopt liberal principles without fully considering how those principles could change its future political position. Liberalism can therefore be better at legitimising change than preserving inheritance.
 
-
+<br>
 
 ## Changes in control
 
@@ -137,7 +137,7 @@ Similarly, a political system cannot assume that future majorities will retain t
 
 The assumption that emerging majorities will protect shrinking minorities as earlier majorities did is not guaranteed.
 
-
+<br>
 
 ## Liberal universalism and global diversity
 
@@ -147,7 +147,7 @@ Diversity within a country may increase while diversity between historical natio
 
 Ancestry, genetics, heritage and culture are difficult to protect where continuity is treated as secondary. A more conservative arrangement, including ancestral nationalism, is presented as a possible way to avoid their dilution or loss. The question is not whether openness has value, but whether openness without sufficient limits preserves the distinctiveness that gives diversity meaning.
 
-
+<br>
 
 ## Liberalism and dissenting communities
 
@@ -157,7 +157,7 @@ Common rules are necessary, but they should not unnecessarily prevent communitie
 
 The same standard applies in the other direction. People who prefer liberal arrangements should be free to live under them, and ancestral, cultural or stricter communities should not impose their preferences on liberal ones. The objection is to imposing liberalism, and communities remain free to choose it.
 
-
+<br>
 
 ## Moving beyond liberalism
 
@@ -171,7 +171,7 @@ Moving beyond liberalism does not mean rejecting everything associated with it, 
 
 The proposed task is to let people express how they want to define the nation and what they want to maintain. An ancestral population that wants to preserve its continuity and culture should be able to pursue that objective, nationally or through local and regional self-government. Communities that prefer civic or liberal arrangements should be able to do the same.
 
-
+<br>
 
 ## Self-determination as a response
 

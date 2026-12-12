@@ -10,7 +10,7 @@ Most political decisions concern how a nation is governed. Others concern who be
 
 Representatives can handle most government responsibilities, while citizens have a direct voice in selected foundational decisions—particularly major changes to migration, citizenship and voting arrangements. The purpose is not to replace representative government, but to identify decisions for which explicit public consent is especially important.
 
-
+<br>
 
 ## What direct democracy adds
 
@@ -24,7 +24,7 @@ Direct democracy asks: **"What should we decide?"**
 
 Both have a place. The challenge is choosing which decisions benefit from direct public involvement and which are better delegated.
 
-
+<br>
 
 ## Why we cannot vote on everything
 
@@ -38,7 +38,7 @@ Expecting everyone to investigate and vote on every government decision would de
 
 Consequences matter too. A decision that is difficult to reverse deserves stronger scrutiny, but irreversibility alone does not make a referendum the best decision-making method.
 
-
+<br>
 
 ## Why membership decisions are different
 
@@ -56,7 +56,7 @@ Delegating these questions entirely to representatives creates a potential confl
 
 Direct public approval can provide an additional check. It does not eliminate the need for fair procedures or protections against unjustified disenfranchisement. The underlying membership distinctions are examined in Immigration, citizenship and the rights of residents.
 
-
+<br>
 
 ## Major frameworks rather than every adjustment
 
@@ -70,7 +70,7 @@ Direct democracy need not mean holding a referendum on every visa category, admi
 
 Representatives and administrators could then implement the approved framework within defined limits. The important distinction is between a substantial change in national direction and ordinary decisions made within an established policy.
 
-
+<br>
 
 ## Who should participate?
 
@@ -83,7 +83,7 @@ The electorate should be identified before the proposal is decided. Different de
 
 A vote demonstrating what a community wants does not automatically establish its authority over everyone affected. For example, a consultation among members of an ancestral, cultural or religious community can express that community's preference for autonomy. Whether the requested public powers should be granted is a further question.
 
-
+<br>
 
 ## The difficulty of voting on voting rights
 
@@ -93,7 +93,7 @@ If the proposal excludes some existing voters, defining the referendum electorat
 
 This does not prevent communities from conducting their own consultations. It distinguishes an expression of group preference from a binding decision about the wider political order. The broader issue is discussed in **Constitutional change, consent and democratic legitimacy**.
 
-
+<br>
 
 ## Evidence informs the choice; it cannot make the choice
 
@@ -105,35 +105,35 @@ Economic analysis can help explain likely consequences. It cannot determine how 
 
 Preferences help determine the goals. Evidence helps assess whether the proposed policy can deliver them. Public discussion should also make uncertainty visible rather than presenting one forecast as an inevitable outcome.
 
-
+<br>
 
 ## Other compelling uses of direct democracy
 
-
+<br>
 
 **Local infrastructure and land use**
 
 Communities can benefit from direct choices between clearly specified projects. Proposals should explain costs, practical alternatives and effects on neighbouring areas. A local preference does not make wider consequences disappear.
 
-
+<br>
 
 **Defined portions of public budgets**
 
 Residents could allocate a specified portion of a budget between affordable options. This is more meaningful than asking whether people want additional services without explaining their costs or what other spending would change.
 
-
+<br>
 
 **Major constitutional changes**
 
 Changes to the rules governing public authority deserve particular consideration. However, a referendum should form part of a clear constitutional process rather than substitute for defining what the change would actually authorise.
 
-
+<br>
 
 **Education and public-service priorities**
 
 Direct input may help establish broad priorities. Professional and operational decisions should remain distinguishable from choices about the objectives a service is expected to pursue.
 
-
+<br>
 
 ## Decisions better left to representatives and specialists
 
@@ -147,7 +147,7 @@ Direct democracy is less compelling for:
 
 Individual court cases should not become popularity contests. Nor should individual migration or citizenship applications be decided through public campaigns. Citizens might approve broad eligibility rules, while authorised institutions determine whether a particular applicant meets them through consistent procedures and opportunities for review.
 
-
+<br>
 
 ## Designing a meaningful public vote
 
@@ -162,7 +162,7 @@ A referendum is useful only if people understand what they are deciding. The pro
 
 Questions should avoid combining several separable decisions into a single package where possible. Otherwise, voters may face the same difficulty as in a general election: accepting a policy they oppose to obtain another they support. Adequate notice, accessible information and opportunities to examine competing arguments are also important.
 
-
+<br>
 
 ## Direct democracy and safeguards
 
@@ -176,7 +176,7 @@ Proposals affecting established status require separate consideration of their e
 
 The community-level framework is developed in **Applying self-determination: powers, procedures and safeguards**.
 
-
+<br>
 
 ## Participation without constant voting
 
@@ -186,7 +186,7 @@ Frequent ballots can create fatigue or repeatedly attract an unrepresentative po
 
 Digital tools may make participation easier, but lower administrative costs do not remove these concerns. The practical opportunities and limitations are discussed in **Digital identity, consultation and democratic participation**.
 
-
+<br>
 
 ## Start with the decisions that define the nation
 

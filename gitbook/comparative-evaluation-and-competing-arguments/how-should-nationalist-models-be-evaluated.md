@@ -10,7 +10,7 @@ Civic, cultural and ancestral nationalism offer different answers to what consti
 
 A system that prioritises openness and equal citizenship may be judged differently from one that prioritises cultural continuity or the preservation of a historical ancestral population. The comparisons in this section retain the evaluative positions developed throughout this analysis.
 
-
+<br>
 
 ## Begin with the intended objective
 
@@ -22,7 +22,7 @@ Three broad preservation objectives are relevant:
 
 These objectives overlap, but they are not identical. A state may retain its institutions while its culture and population change. A population may retain its ancestry while changing its religion, language or political values. The first question is therefore what the population wants its political system to protect.
 
-
+<br>
 
 ## Membership and political control
 
@@ -37,7 +37,7 @@ Membership rules determine who can influence the nation's future. Relevant quest
 
 These decisions influence future migration policy, constitutional change, education, resource allocation and public culture. They may also be more difficult to reverse than ordinary policy choices.
 
-
+<br>
 
 ## Continuity and inclusion
 
@@ -51,7 +51,7 @@ Each model makes a different trade-off between inherited continuity and openness
 
 Whether a particular level of inclusion is an advantage or disadvantage depends partly on the population's priorities.
 
-
+<br>
 
 ## Individual and collective interests
 
@@ -68,7 +68,7 @@ Political systems also differ in how they resolve conflicts between individual f
 
 Most systems combine individual and collective principles rather than adopting one exclusively.
 
-
+<br>
 
 ## Practical feasibility
 
@@ -84,7 +84,7 @@ A political model must also be assessed according to whether it can be administe
 
 A simple principle can become more difficult to implement where real populations have mixed ancestry, overlapping identities or incomplete records.
 
-
+<br>
 
 ## Social and economic outcomes
 
@@ -102,7 +102,7 @@ The analysis also considers effects on:
 
 These outcomes are connected, but success in one area does not settle every other question. A population may accept some economic costs to preserve continuity. Another may accept greater cultural change to increase openness, mobility or opportunity.
 
-
+<br>
 
 ## Historical context
 
@@ -118,7 +118,7 @@ The same model may not be equally suitable everywhere. Relevant differences incl
 
 The existence of a clearly identifiable historical population, established culture or inherited institutional framework affects the available choices.
 
-
+<br>
 
 ## Limits of preservation
 
@@ -133,7 +133,7 @@ No political system can prevent every form of change. Even a homogeneous, self-g
 
 Migration, emigration and intermarriage may also change population composition. Culture is particularly difficult to preserve because it evolves with technology, environment and preferences. Institutions may be easier to preserve where they function well and their values are widely accepted. Population continuity varies more substantially according to membership rules.
 
-
+<br>
 
 ## The conceptual preservation comparison
 
@@ -143,7 +143,7 @@ The following preservation comparison is intended as a conceptual estimate, not 
 
 The detailed comparisons are developed in the following pages.
 
-
+<br>
 
 ## Evidence does not eliminate differences in preference
 

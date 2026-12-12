@@ -8,7 +8,7 @@ description: >-
 
 Cultural nationalism centres the nation on shared culture. This may include language, traditions, religion, customs, heritage, historical memory and social norms. It emphasises a common way of life rather than ancestry alone. People may belong if they adopt or participate in the dominant culture, even where they do not share the majority population's descent.
 
-
+<br>
 
 ## Principal objective
 
@@ -21,7 +21,7 @@ The goal is to preserve or strengthen the nation's distinct culture. Cultural na
 * Heritage institutions.
 * Shared symbols and historical memory.
 
-
+<br>
 
 ## Conditional inclusion
 
@@ -29,19 +29,19 @@ Cultural nationalism is conditionally inclusive. People from different ancestral
 
 This commonly involves learning the language, accepting public customs, identifying with national traditions and supporting the political framework. It is more open than ancestral nationalism because belonging may be acquired through assimilation or integration. It is less open than civic nationalism because more substantial cultural adaptation is expected.
 
-
+<br>
 
 ## Different levels of cultural expectation
 
 Requirements vary. A relatively open version may require language learning and respect for constitutional principles. A more demanding version may expect newcomers to abandon much of their previous cultural identity. A central question is how much adaptation is required and how much private cultural difference remains protected.
 
-
+<br>
 
 ## Partially flexible identity
 
 Cultural nationalism values continuity. New members are generally expected to fit into the established framework rather than redefine it radically. Nevertheless, newcomers may gradually influence culture, and the existing population's culture can also change. The model therefore provides a partially flexible identity rather than a completely fixed one.
 
-
+<br>
 
 ## Citizenship
 
@@ -53,25 +53,25 @@ Citizenship may be available to people who adopt the national language, traditio
 * Acceptance of central institutions.
 * Evidence of assimilation or integration.
 
-
+<br>
 
 ## Voting
 
 Once accepted as citizens, people generally receive equal political rights. Cultural nationalism does not necessarily require ancestry-based distinctions in voting. However, it may attach importance to continuing cultural participation and national identification.
 
-
+<br>
 
 ## Representation and public office
 
 Citizens may become representatives regardless of ancestry. Political leaders may be expected to support and promote the national language, traditions and cultural institutions. They may be judged partly on how well they defend the nation's cultural identity.
 
-
+<br>
 
 ## Summary of advantages and disadvantages
 
 The following summarises the advantages and disadvantages identified in this analysis. Detailed comparisons appear in the **Comparative evaluation and competing arguments** section.
 
-
+<br>
 
 **Advantages**
 
@@ -81,7 +81,7 @@ The following summarises the advantages and disadvantages identified in this ana
 * **Global talent attraction:** Membership through cultural integration rather than ancestry can attract global talent, although assimilation requirements may deter some.
 * **Migrant security and retention:** Secure membership can encourage migrants to integrate and settle, but that can also mean retaining those with lower economic contributions or limited integration.
 
-
+<br>
 
 **Disadvantages and risks**
 
@@ -94,7 +94,7 @@ The following summarises the advantages and disadvantages identified in this ana
 * **Inherited-characteristic concerns:** Dysgenic effects on average population behaviours and intelligence could become a problem due to factors such as migration and intermixing.
 * **Political manipulation, foreign ties and crises:** Governments may alter cultural standards for political purposes, while assimilation may not eliminate external loyalties or tensions exposed during crises.
 
-
+<br>
 
 ## Questions for evaluation
 

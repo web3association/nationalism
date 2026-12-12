@@ -14,13 +14,13 @@ Understanding demographic change is important when considering how a nation's po
 
 Four main factors influence demographic change: immigration, emigration, reproduction and death.
 
-
+<br>
 
 ## Immigration
 
 Immigration occurs when people move into a country. A nation decides whom it wants to invite, and that decision directly affects its demographic composition. This is the easiest form of demographic change to control. A nation can decide to stop allowing further immigrants at any point and can change which countries it accepts immigration from.
 
-
+<br>
 
 ## Emigration
 
@@ -32,7 +32,7 @@ Welfare usage can also be a factor. If incoming migrants rely more heavily on st
 
 Even small amounts of immigration from certain groups could therefore contribute to the emigration of people who no longer want to remain.
 
-
+<br>
 
 ## Reproduction
 
@@ -45,7 +45,7 @@ A higher number of children and a lower average maternal age can produce faster 
 
 All groups may be having more or fewer children than required to reach replacement level. Exceeding replacement level means the overall population grows. However, differences in reproduction rates between groups determine how the composition of that population changes.
 
-
+<br>
 
 ## Death
 
@@ -63,7 +63,7 @@ A nation could provide additional support and public services to groups experien
 
 If sanitation, vaccination, healthcare access, medical screening and other health policies are already reasonable, however, the state has limited ability to influence mortality easily. Individuals make daily decisions that can affect whether they die sooner or later.
 
-
+<br>
 
 ## Intermarriage
 
@@ -71,7 +71,7 @@ Another reproductive factor is whether people have children with members of thei
 
 A nation could try to protect a particular ancestral group through targeted incentives supporting its families. Beyond such incentives, however, it has little control over reproduction because those decisions are personal. Each couple decides whether and when to have children, how many to have and with whom.
 
-
+<br>
 
 ## The difficulty of controlling demographic change
 
@@ -91,7 +91,7 @@ A nation accepting a moderate or large number of migrants needs to understand an
 
 Over the long term, migration decisions could contribute to ancestral replacement, changing religious preferences or different social norms and behaviours becoming the dominant reality.
 
-
+<br>
 
 ## Citizenship and voting power
 

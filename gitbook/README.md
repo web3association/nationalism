@@ -16,7 +16,7 @@ Different forms suit different societies, and a nation-state can combine them ra
 
 People within any nation-state also want different things, and their preferences change over time. The argument for local and regional solutions alongside any national arrangement is compelling because no single national model can satisfy all of those preferences, and because people can then choose how to define the nation and live that way. Some communities may choose civic or liberal arrangements. Others may choose ancestral nationalism or stricter forms such as blood-and-soil nationalism. The aim is that no one's preference, including liberalism, is imposed on anyone else.
 
-
+<br>
 
 ## What is covered
 
@@ -34,7 +34,7 @@ People within any nation-state also want different things, and their preferences
 * **Background:** A short history of the ideas behind nationalism and self-determination.
 * **Resources:** Connections to the related resources, a glossary, and sources and further reading.
 
-
+<br>
 
 ## What is not covered
 

@@ -8,7 +8,7 @@ description: >-
 
 Nationalism holds that a nation should form its own political community and have collective self-determination. Every nation-state therefore has to decide who belongs to it, what it wants to preserve and how it governs its own future. This page sets out the argument in brief.
 
-
+<br>
 
 ## The argument
 
@@ -20,7 +20,7 @@ Nationalism holds that a nation should form its own political community and have
 6. People within a country also differ, and their preferences change over time. Local communities, devolution, regional autonomy and special jurisdictions are therefore needed alongside any national arrangement, so that different models, including stricter ones such as blood-and-soil nationalism, can coexist and people can choose between them.
 7. Any transition has to address consent, existing citizenship, the protection of minorities and dissenters, and the avoidance of statelessness, with safeguards for each.
 
-
+<br>
 
 ## The case for choice at every level
 

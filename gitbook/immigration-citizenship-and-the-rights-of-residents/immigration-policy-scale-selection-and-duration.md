@@ -10,7 +10,7 @@ Immigration policy determines who may enter a country, for what purpose, in what
 
 A country can admit few immigrants while offering citizenship to those it accepts. Another can depend heavily on temporary migrant workers while rarely granting citizenship. A third can combine substantial permanent immigration with demanding naturalisation requirements. Immigration levels, duration of residence, citizenship eligibility and integration expectations should therefore be considered separately.
 
-
+<br>
 
 ## Purposes of immigration
 
@@ -26,7 +26,7 @@ Countries may accept migrants for several reasons:
 
 Some migration is temporary, such as a period of employment or study. Other arrangements allow permanent settlement. The common legal pathways include residence permits, work visas or permits, and freedom-of-movement arrangements between states.
 
-
+<br>
 
 ## No or near-zero immigration
 
@@ -41,7 +41,7 @@ Tourism, short business visits and the return of citizens living abroad would no
 
 This can reduce the pace of change and pressures associated with new arrivals. However, labour shortages, skills needs and population ageing would then need to be addressed through domestic education, higher workforce participation, automation or economic reform.
 
-
+<br>
 
 ## Low immigration
 
@@ -54,7 +54,7 @@ Low immigration permits a limited number of people to enter, generally through s
 
 It allows a country to acquire particular skills and meet family or international obligations while keeping population change gradual. Lower numbers may make housing provision and integration easier to manage. They can also restrict economic growth, reduce the available workforce and leave some labour shortages unfilled.
 
-
+<br>
 
 ## Moderate immigration
 
@@ -67,7 +67,7 @@ Moderate immigration allows continuing movement through a wider range of employm
 
 Its effects depend on migrant selection, settlement patterns and whether government planning keeps pace with population change.
 
-
+<br>
 
 ## High immigration
 
@@ -81,7 +81,7 @@ High or large-scale immigration, sometimes described as mass migration, involves
 
 It can increase the supply of workers and skills, create businesses and strengthen international connections. However, rapid immigration can also increase demand for housing, transport, schools and healthcare. It may place pressure on labour markets and social cohesion, and produce cultural or demographic change faster than some communities prefer.
 
-
+<br>
 
 ## Temporary migration and permanent settlement
 
@@ -89,7 +89,7 @@ Temporary migration allows people to enter for a defined purpose and period with
 
 A country may accept substantial temporary migration while keeping permanent settlement or naturalisation restrictive. Another may admit fewer people but provide those admitted with a clearer route to permanent residence and citizenship. The distinction matters because immigration numbers alone do not explain the long-term relationship between migrants and the state.
 
-
+<br>
 
 ## Different nationalist approaches
 
@@ -99,7 +99,7 @@ A country may accept substantial temporary migration while keeping permanent set
 
 **Ancestral nationalists** are concerned that migration and naturalisation could change the ancestral composition of the citizenry and electorate. They may oppose granting citizenship and voting power to non-ancestral communities where this is considered a threat to historical self-determination.
 
-
+<br>
 
 ## Combining policy choices
 
@@ -111,7 +111,7 @@ A population may value ancestral, cultural and demographic continuity and prefer
 
 An ancestral conception of the nation is not necessarily hostile to outsiders, and a civic conception does not require unrestricted immigration. Low, moderate or high immigration can be a legitimate collective choice when adopted through lawful and democratic institutions. Major demographic policies should consider democratic consent, public capacity and their effects on established populations and newcomers.
 
-
+<br>
 
 ## Left and right approaches
 

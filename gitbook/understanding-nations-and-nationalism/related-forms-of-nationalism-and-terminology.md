@@ -16,7 +16,7 @@ Ancestral nationalism is used here as an umbrella for the forms that define memb
 
 These people-continuity approaches define membership differently and allow different levels of inclusiveness.
 
-
+<br>
 
 ## Ethno-nationalism and ethnic nationalism
 
@@ -42,7 +42,7 @@ A cultural nationalist is primarily concerned with preserving the nation's cultu
 
 An ancestral nationalist may also care deeply about cultural preservation, but ancestral nationalism is the more explicit term when descent principally defines the nation.
 
-
+<br>
 
 ## Nativist nationalism
 
@@ -52,7 +52,7 @@ It is concerned with protecting an established national community from rapid ext
 
 It does not set one membership rule. Its mildest versions treat anyone born in the country as native, stricter versions require a family to have lived there for several generations, and the strictest overlap with the descent-based forms of ancestral nationalism. Most versions therefore slow demographic change rather than preserve a particular people. Where each version sits among other membership rules is shown in the ranking below.
 
-
+<br>
 
 ## Racial nationalism
 
@@ -66,7 +66,7 @@ However, this broad categorisation is less precise if the goal is to preserve a 
 
 Racial nationalism is therefore better understood as a form of broad racial-group continuity rather than an effective solution for preserving a distinct national ancestral group. It may preserve a wider biological or racial category without specifically preserving each distinct people within it. If the focus is a particular historic nation or founding population, a form of ancestral nationalism would be more suitable. For this reason racial nationalism is not included in the ranking of membership rules below.
 
-
+<br>
 
 ## Blood nationalism
 
@@ -78,7 +78,7 @@ Blood nationalism creates a narrower membership boundary when it requires a stro
 
 If the main priority is descent from the founding or long-established peoples, **rooted ancestry** is usually the more suitable form. If the priority is preserving a distinct biological group defined by common blood, **blood nationalism** is more precise.
 
-
+<br>
 
 ## Blood-and-soil nationalism
 
@@ -90,7 +90,7 @@ Blood-and-soil nationalism is stricter because a person's family must also be ro
 
 Stricter versions also require a person's own lived connection to the homeland. A blood-and-soil nationalist may argue that full national belonging requires a formative connection to the ancestral land, its culture and its historical community, and not only the correct descent. These versions can exclude diaspora members who have the ancestry but were raised abroad.
 
-
+<br>
 
 ## Membership rules from mildest to strictest
 
@@ -105,7 +105,7 @@ Membership rules can be ranked by how soon a newcomer's family can become member
 
 The first three slow demographic change but do not preserve a particular people, because every settled family qualifies in time. From the fourth onward, membership is fixed by descent, and these are the forms of ancestral nationalism. Rooted ancestry and blood nationalism use different tests, so neither is narrower for everyone: rooted ancestry includes more of the people living in the country, while blood nationalism includes more descendants whose families left before the date. Blood-and-soil nationalism requires both tests, which makes it the strictest. Different rules can apply at different levels, for example fixed-date citizenship nationally, a bloodline threshold for national voting and blood-and-soil membership in a local area.
 
-
+<br>
 
 ## Why focus on ancestral nationalism
 

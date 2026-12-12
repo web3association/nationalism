@@ -14,7 +14,7 @@ This resource could play an important part in pursuing both political and econom
 
 _George Lovegrove_
 
-
+<br>
 
 ## Disclaimers
 

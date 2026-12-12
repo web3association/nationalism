@@ -10,7 +10,7 @@ Countries take different approaches to how people from different backgrounds sho
 
 These approaches involve different expectations about whether newcomers should adopt the existing culture or retain a distinct cultural identity.
 
-
+<br>
 
 ## Monocultural and multicultural societies
 
@@ -20,7 +20,7 @@ There is nothing morally or ethically wrong with either approach. Both are viabl
 
 People with different heritages and cultures may live together in peace and harmony. However, a monocultural society with a well-established dominant heritage and culture is also welcome to continue as it is. A monocultural nation-state does not need to invite anyone else into its society if it does not want to.
 
-
+<br>
 
 ## Assimilation
 
@@ -32,7 +32,7 @@ Full assimilation is possible only on a cultural basis. Ancestry and genetics ar
 
 Cultural differences can potentially be adopted by immigrant groups, so assimilation may resolve many group differences in certain cases.
 
-
+<br>
 
 ## The difficulty of full assimilation
 
@@ -42,7 +42,7 @@ Expecting someone to give up their own identity entirely may be considered extre
 
 People may abandon some practices without stripping themselves of their historical identity. For many, doing so would not be desirable.
 
-
+<br>
 
 ## Assimilation and immigration levels
 
@@ -54,7 +54,7 @@ Even then, intermixing could change the country's genetic composition, including
 
 If it wants to remain homogeneous to protect its ancestral group's way of life, it may prefer to prevent immigration from groups that do not share its ancestral background.
 
-
+<br>
 
 ## Assumptions about the ability to assimilate
 
@@ -70,7 +70,7 @@ A second explanation is the practical reality of assimilation. Adopting another 
 
 People may be willing or able to abandon some aspects without fully giving up their historical identity.
 
-
+<br>
 
 ## Integration
 
@@ -80,7 +80,7 @@ Integration is a two-way process of adaptation. The host society must be open to
 
 Integration is possible and much easier to achieve than assimilation. However, it also means the host culture is likely to change as it adapts to immigrants who are not expected to abandon their cultural identities. Understanding the differences between groups therefore becomes particularly important.
 
-
+<br>
 
 ## Uncertainty about integration
 
@@ -92,7 +92,7 @@ Changing demographics may eventually make the incoming groups' cultural differen
 
 The host population needs to understand that possibility before inviting large numbers of immigrants where integration is the only expectation.
 
-
+<br>
 
 ## Choosing between assimilation and integration
 
@@ -106,7 +106,7 @@ Integration is easier to achieve, but it increases the importance of understandi
 
 Sometimes an informed decision will only become possible after living with other groups and experiencing those differences in everyday life.
 
-
+<br>
 
 ## Advantages of monocultural societies
 
@@ -120,7 +120,7 @@ A shrinking population should not mean that its culture diminishes or that its p
 
 Monocultural societies can maintain traditions with less disruption. Cultural evolution will generally be slower, more natural and influenced by the long-established ancestral group.
 
-
+<br>
 
 ## Disadvantages of monocultural societies
 
@@ -132,7 +132,7 @@ Emerging AI and automation capabilities provide another possibility. Demographic
 
 Monocultural societies may also lack skills that could improve prosperity. Bringing in external talent can be faster than educating people domestically or developing alternatives. Temporary visas could help fill these gaps when necessary.
 
-
+<br>
 
 ## Advantages of multicultural societies
 
@@ -140,7 +140,7 @@ Multicultural societies may fill skill gaps more quickly if they are open to ext
 
 Such societies may also offer more languages, arts, cuisines and perspectives, which some communities prefer.
 
-
+<br>
 
 ## Disadvantages of multicultural societies
 
@@ -162,7 +162,7 @@ Multicultural societies also introduce the possibility that the native and ances
 
 These characteristics are not equal and can differ substantially. The long-established ancestral population therefore needs to consider whether it accepts the possibility of its genetics, ancestry, heritage and culture being replaced over time.
 
-
+<br>
 
 ## Differences, preferences and the decision to accept migration
 

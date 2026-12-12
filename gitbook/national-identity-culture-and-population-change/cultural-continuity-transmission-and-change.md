@@ -8,7 +8,7 @@ description: >-
 
 Culture is a shared and learned system of meanings, values, norms, symbols and practices. It helps people understand the world and organise their lives. It is transmitted between generations, but it also evolves over time.
 
-
+<br>
 
 ## Culture and heritage
 
@@ -18,7 +18,7 @@ Culture includes inherited practices, but it also includes contemporary ways of 
 
 A nation may therefore care about both preserving what it has inherited and maintaining the everyday cultural environment in which its people live.
 
-
+<br>
 
 ## Why culture changes
 
@@ -30,7 +30,7 @@ There is therefore some inevitability to cultural change. Nevertheless, this doe
 
 Cultural nationalism can help slow the rate of change and make a nation more deliberate about who it invites to live there and whether newcomers are likely to assimilate.
 
-
+<br>
 
 ## Culture must be transmitted
 
@@ -40,7 +40,7 @@ People from the same bloodline may assimilate into other cultures, particularly 
 
 Preserving the populations that created and transmitted a national culture can provide a strong basis for cultural preservation. However, ancestral continuity does not automatically preserve the existing culture. Education, cultural transmission and participation remain necessary.
 
-
+<br>
 
 ## Ancestral and genetic influences on culture
 
@@ -58,7 +58,7 @@ Ancestral ties to culture and heritage may also influence people's interest in p
 
 Even where people can adopt another group's culture, it remains a question whether they will want to keep it unchanged if their own ancestral group becomes more dominant and gains greater voting power.
 
-
+<br>
 
 ## Continuity and cultural adaptation
 
@@ -68,7 +68,7 @@ If preservation is interpreted too rigidly, culture may become overly formalised
 
 Efforts to preserve culture can therefore develop into cultural gatekeeping, nostalgia politics or disputes about what counts as authentic national identity.
 
-
+<br>
 
 ## Shared culture and social cohesion
 
@@ -80,7 +80,7 @@ However, culture can be difficult to define in full. The more complex it is, the
 
 Where assimilation is possible, it can help maintain a common culture. Where it is incomplete, the host culture may be influenced by persistent differences.
 
-
+<br>
 
 ## Preserving culture through institutions
 

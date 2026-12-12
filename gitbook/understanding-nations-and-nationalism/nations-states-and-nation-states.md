@@ -10,7 +10,7 @@ Nationalism is an ideology or political movement that holds that a nation should
 
 A nation is a people who understand themselves as sharing a collective identity. That identity may be based on ancestry, territory, history, citizenship, culture, language, religion, political values or some combination of these.
 
-
+<br>
 
 ## Nations and states
 
@@ -22,7 +22,7 @@ A nation is distinct from a state.
 
 The boundaries of nations and states rarely correspond perfectly. Different forms of nationalism disagree over what defines the nation, who belongs to it and what rights or responsibilities national membership entails.
 
-
+<br>
 
 ## National self-determination
 
@@ -36,7 +36,7 @@ For nations without their own state, this may involve independence, autonomy, un
 
 For nations with an established state, it may involve protecting sovereignty, maintaining national institutions, strengthening political cohesion and preserving the characteristics regarded as central to national identity.
 
-
+<br>
 
 ## Political membership
 
@@ -48,7 +48,7 @@ Some of the most defining components of political membership within a nation-sta
 
 National membership can also describe wider ideas about national identity and social belonging. Legal citizenship and social acceptance do not always coincide. A person may possess citizenship without being widely regarded as part of the nation, while a long-term resident may participate extensively in society without being a citizen.
 
-
+<br>
 
 ## National membership and residence
 

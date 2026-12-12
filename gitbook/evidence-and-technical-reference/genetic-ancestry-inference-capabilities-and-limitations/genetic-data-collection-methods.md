@@ -8,13 +8,13 @@ description: >-
 
 Genetic data collection methods measure DNA and produce markers or sequences. These laboratory methods provide the raw information used by later ancestry, lineage and kinship analyses.
 
-
+<br>
 
 ## Autosomal single nucleotide polymorphism genotyping
 
 Autosomal SNP genotyping measures a predefined set of common single nucleotide polymorphisms across the autosomal genome. It often also includes sex-chromosome markers and sometimes mitochondrial markers. The result consists of genotype calls at hundreds of thousands or millions of selected positions. It is efficient for broad and moderate-resolution ancestry inference, but it tests selected markers rather than the full genome.
 
-
+<br>
 
 **Analyses it can support include:**
 
@@ -26,7 +26,7 @@ Autosomal SNP genotyping measures a predefined set of common single nucleotide p
 * Allele-frequency comparison.
 * Some haplotype methods.
 
-
+<br>
 
 **Example consumer services:**
 
@@ -36,13 +36,13 @@ Autosomal SNP genotyping measures a predefined set of common single nucleotide p
 * [**Living DNA**](https://livingdna.com/eu/kit/ancestry-dna-test): $89.
 * [**23andMe**](https://www.23andme.com/en-int/dna-ancestry): $99.
 
-
+<br>
 
 ## Whole-genome sequencing
 
 Whole-genome sequencing, or WGS, reads most or nearly all of the DNA sequence across the genome. Rather than examining only selected markers, it attempts to determine the sequence across nearly the whole genome. It provides the most comprehensive general-purpose data source described here. Its disadvantages are higher cost, greater data volume and more demanding computation.
 
-
+<br>
 
 **Analyses it can support include:**
 
@@ -56,7 +56,7 @@ Everything supported by SNP genotyping, often at higher resolution, together wit
 * Better use of imputation reference data.
 * Deeper research-grade analysis.
 
-
+<br>
 
 **Example consumer services:**
 
@@ -64,13 +64,13 @@ Everything supported by SNP genotyping, often at higher resolution, together wit
 * [**DNA Complete**](https://dnacomplete.com/tier-selection/): $245–$1,295.
 * [**Nucleus**](https://mynucleus.com/health/shop): $787.
 
-
+<br>
 
 ## Whole-exome sequencing
 
 Whole-exome sequencing, or WES, reads mainly the exons: the protein-coding portions of genes. It generates sequence data from a defined subset of the genome. Although it contains variants useful for some ancestry work, it was designed primarily for medical genetics. It provides more detail than sparse marker sets in coding regions, but its coverage is uneven for ancestry analysis because it omits most of the genome.
 
-
+<br>
 
 **Analyses it can support include:**
 
@@ -78,7 +78,7 @@ Whole-exome sequencing, or WES, reads mainly the exons: the protein-coding porti
 * Some kinship inference.
 * Some ancestry estimation.
 
-
+<br>
 
 ## Short tandem repeat testing
 
@@ -91,7 +91,7 @@ Short tandem repeat testing, or STR testing, measures repeat lengths at selected
 
 They are less suitable than genome-wide SNP or WGS data for broad ancestry inference.
 
-
+<br>
 
 **Analyses it can support include:**
 
@@ -100,7 +100,7 @@ They are less suitable than genome-wide SNP or WGS data for broad ancestry infer
 * Close-relative comparison.
 * Y-STR paternal-line comparison.
 
-
+<br>
 
 ## Y-chromosome testing
 
@@ -112,7 +112,7 @@ Y-chromosome testing focuses on the Y chromosome through:
 
 The Y chromosome is transmitted through the paternal line with limited recombination. This makes it informative for one direct male lineage, but it applies only to people with a Y chromosome and represents only one ancestral pathway.
 
-
+<br>
 
 **Analyses it can support include:**
 
@@ -121,13 +121,13 @@ The Y chromosome is transmitted through the paternal line with limited recombina
 * Surname and paternal-line studies.
 * Phylogenetic placement of male lineages.
 
-
+<br>
 
 **Example consumer service:**
 
 * [**FamilyTreeDNA**](https://www.familytreedna.com/): $119–$449.
 
-
+<br>
 
 ## Mitochondrial DNA testing
 
@@ -137,7 +137,7 @@ Because mitochondrial DNA is inherited maternally, it can trace one direct mater
 
 Like Y-chromosome testing, it represents one lineage rather than the entirety of someone's ancestry.
 
-
+<br>
 
 **Analyses it can support include:**
 
@@ -145,13 +145,13 @@ Like Y-chromosome testing, it represents one lineage rather than the entirety of
 * Direct maternal-line comparison.
 * Maternal-line phylogeny.
 
-
+<br>
 
 **Example consumer service:**
 
 * [**FamilyTreeDNA**](https://www.familytreedna.com/): $159.
 
-
+<br>
 
 ## Methods for broad population testing
 
@@ -163,7 +163,7 @@ Autosomal SNP genotyping is presented as the most practical method for broad pop
 
 Where cost and scale are the main constraints, SNP genotyping is the preferred starting point. Where maximum resolution is the priority, WGS is the stronger option.
 
-
+<br>
 
 ## Methods for direct lineage
 

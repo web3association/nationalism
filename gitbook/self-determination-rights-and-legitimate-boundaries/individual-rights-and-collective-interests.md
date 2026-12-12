@@ -12,7 +12,7 @@ Individual-leaning and collective-leaning approaches should not be treated as co
 
 The important question is not whether a system is purely individual or collective, but which takes priority when individual freedom conflicts with collective continuity.
 
-
+<br>
 
 ## Normative scope: universalism and particularism
 
@@ -26,7 +26,7 @@ It argues that what is right is not simply whatever a particular group believes.
 
 It argues that what is right often depends on the context and community involved. It emphasises situated identity, inherited practices, special obligations and historical and cultural specificity. Its risks include excusing injustice and becoming exclusionary.
 
-
+<br>
 
 ## Social ontology: individualism and communitarianism
 
@@ -38,7 +38,7 @@ Social ontology concerns the relationship between individuals, communities and s
 
 These are broad orientations rather than exact descriptions of every policy a political system adopts.
 
-
+<br>
 
 ## Political membership: civic and ancestral approaches
 
@@ -56,7 +56,7 @@ It emphasises collective identity, preference for the historic national group an
 
 Its risks include exclusion of minorities and immigrants.
 
-
+<br>
 
 ## Why political membership matters
 
@@ -68,7 +68,7 @@ Moving between more universalist and particularist policies will generally be ea
 
 Emigration, reproduction and death are difficult to influence or control. Because demographics can therefore be difficult to manage, membership decisions matter: they shape who holds political power as the population evolves.
 
-
+<br>
 
 ## The part–whole problem: atomism and holism
 
@@ -78,7 +78,7 @@ The part–whole problem concerns whether a whole is simply the sum of its parts
 
 **Social holism**, associated here with collective-leaning approaches, sees society as an organic whole. Groups have a life or meaning beyond their individual members, and individuals may lose meaning or identity if the group structure fails.
 
-
+<br>
 
 ## Justice: procedures and outcomes
 
@@ -92,7 +92,7 @@ Neither procedural nor substantive justice is inherently individualist or collec
 
 It may argue that where a group is disappearing or becoming marginalised, the law should provide specific protections or rights to ensure its continued existence.
 
-
+<br>
 
 ## Legal rights: individual and collective models
 
@@ -110,7 +110,7 @@ Individual rights remain, but group membership may shape or limit them. Citizens
 
 Its risks include entrenched hierarchy, exclusion and unequal treatment.
 
-
+<br>
 
 ## Legitimacy
 
@@ -118,7 +118,7 @@ Its risks include entrenched hierarchy, exclusion and unequal treatment.
 
 **Collective-leaning systems** ground legitimacy in a shared identity, such as ancestry or culture. They are legitimate insofar as they maintain cohesion, solidarity, culture and group continuity.
 
-
+<br>
 
 ## Protection of historical populations and minorities
 
@@ -138,7 +138,7 @@ Such arrangements can protect distinct communities more effectively, but they ma
 
 Collective guarantees can prevent minorities from being absorbed or dominated. In an ancestral nationalist system, political participation may be restricted to particular ancestral groups to protect their continuity, although other residents may experience this as exclusionary.
 
-
+<br>
 
 ## Social trust
 
@@ -158,7 +158,7 @@ It can erode when dissenters or minorities are excluded, conformity is pressured
 
 More homogeneous or communitarian high-trust societies may sustain collective arrangements with less formal enforcement. Such systems can generate intense in-group trust while risking out-group suspicion.
 
-
+<br>
 
 ## Exit and voice
 
@@ -174,7 +174,7 @@ A voice-based approach argues that this is insufficient. Leaving may mean losing
 
 Possible alternatives or opt-outs may include federalism or emigration.
 
-
+<br>
 
 ## Cultural continuity
 
@@ -188,7 +188,7 @@ As demographics and preferences change, collective survival may depend increasin
 
 Traditions are less exposed to constant internal fragmentation. Reproduction, stability and political continuity can be prioritised, potentially providing more reliable protection for long-term group survival.
 
-
+<br>
 
 ## Neutrality
 
@@ -200,7 +200,7 @@ A thin identity based on shared values may also be insufficient to sustain cohes
 
 **Collective approaches** are less neutral by default. They explicitly organise politics around identity, the common good, collective duties or a moral purpose.
 
-
+<br>
 
 ## Resilience during crises
 
@@ -212,7 +212,7 @@ They can be adaptable but divided, particularly where crises require rapid unity
 
 They can struggle when identity breaks down, leaders lose legitimacy, minorities are blamed, dissent is suppressed or rigid unity prevents adaptation.
 
-
+<br>
 
 ## Group differences
 
@@ -220,7 +220,7 @@ They can struggle when identity breaks down, leaders lose legitimacy, minorities
 
 **Collective approaches** recognise groups as political communities that may need protection, authority or distinct status. Differences become durable and politically recognised features of public life.
 
-
+<br>
 
 ## Demographic change
 
@@ -232,7 +232,7 @@ They ask whether individuals are treated fairly, rather than treating the preser
 
 They ask whether a community can remain itself. Birth rates, migration, assimilation, integration and population balance can become central policy concerns, even where protecting continuity places pressure on some individual freedoms.
 
-
+<br>
 
 ## Adaptability
 
@@ -244,7 +244,7 @@ They can accommodate globalisation, migration, urban mixing and cultural plurali
 
 They protect meaning and continuity but can become rigid when identities transform through intermixing or other changes.
 
-
+<br>
 
 ## When individual-leaning approaches may be preferred
 
@@ -259,7 +259,7 @@ These approaches may be more suitable where:
 
 They offer freedom and flexibility while accepting possible reductions in solidarity, common purpose and cultural continuity.
 
-
+<br>
 
 ## When collective-leaning approaches may be preferred
 
@@ -272,7 +272,7 @@ These approaches may be more suitable where:
 
 They offer continuity and cohesion while accepting risks of exclusion, conformity and reduced freedom for internal dissenters.
 
-
+<br>
 
 ## Combining approaches
 

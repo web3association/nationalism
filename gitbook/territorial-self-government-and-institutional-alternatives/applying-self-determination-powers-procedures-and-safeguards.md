@@ -17,29 +17,29 @@ A practical approach should begin with less disruptive arrangements and extend a
 
 This is a proposed framework rather than a description of what existing laws permit. Ancestry-based membership, housing preferences or particular governance rights may require legal changes.
 
-
+<br>
 
 ## Forms and levels of authority
 
-
+<br>
 
 **Community self-organisation**
 
 Community self-organisation concerns private and shared assets, activities and collaboration. Participants remain within existing political arrangements and have no general authority over surrounding residents. The available forms are described in **Local communities and voluntary associations**.
 
-
+<br>
 
 **Political self-determination**
 
 Political self-determination gives a community recognised authority over specified institutions or areas of governance. It may concern a school system, cultural institutions, religious institutions, language programmes, community welfare, particular public services or locally raised revenue. Authority over an institution does not automatically mean authority over everyone living nearby.
 
-
+<br>
 
 **Non-territorial political authority**
 
 Political self-determination can operate without a separate territory. Members living across several towns or regions could maintain a recognised body responsible for specified educational, cultural or religious affairs. Its authority would concern participating members or designated institutions. Funding could come from membership contributions or an agreed allocation of public revenue.
 
-
+<br>
 
 **Territorial self-determination**
 
@@ -51,7 +51,7 @@ A community might allow visitors, transit, trade and temporary workers while lim
 
 Responsibilities for environmental protection, essential access and shared infrastructure may remain with the wider state or be jointly exercised.
 
-
+<br>
 
 ## Allocate powers individually
 
@@ -59,7 +59,7 @@ Self-determination does not require every category of authority to be transferre
 
 Some decisions could require joint management or community consent rather than exclusive jurisdiction. Each requested power should be connected to the purpose it serves.
 
-
+<br>
 
 ## A gradual and proportionate approach
 
@@ -69,7 +69,7 @@ The starting point should be the least extensive authority capable of meeting th
 
 Communities should ordinarily develop through voluntary settlement, collective ownership, changes in vacant-property occupancy and negotiated arrangements. Greater territorial exclusivity and coercive measures need separate and stronger justification.
 
-
+<br>
 
 ## Assessing a claim
 
@@ -84,13 +84,13 @@ An application should explain:
 
 Assessment should also consider administrative capacity, financial viability, effects on other residents, competing claims and the practical boundaries of the proposal. Two communities with similar historical foundations may reasonably receive different arrangements because their circumstances differ.
 
-
+<br>
 
 ## Recognition and readiness
 
 A strong claim does not necessarily mean a community is ready to exercise every requested power immediately. It may need a transition period, administrative assistance, phased responsibilities and agreements with existing authorities. Recognition of the claim should therefore be distinguished from readiness to implement it.
 
-
+<br>
 
 ## Safeguards against opportunistic claims
 
@@ -98,7 +98,7 @@ Autonomy should not automatically follow from forming an association. Applicants
 
 Ancestry provides a comparatively fixed basis for membership, while religious, cultural and preference-based affiliations may be more readily adopted or changed. In every case, the relevant question is whether the powers genuinely serve the stated preservation purpose.
 
-
+<br>
 
 ## Safeguards for property-priority arrangements
 
@@ -112,7 +112,7 @@ Where a community seeks preferential access to property through a recognised arr
 
 Fees could cover administration or discourage speculative applications. However, willingness to pay should not be the main test of commitment. Wealthy opportunistic groups may readily pay, while established communities with fewer resources may struggle.
 
-
+<br>
 
 ## Entry, residence, settlement and political membership
 
@@ -133,7 +133,7 @@ Any proposed restriction should identify which activities it covers, whom it aff
 
 Rules for prospective newcomers should be distinguished from changes affecting established residents. Recognising a community's authority over future settlement does not, by itself, justify removing people who already live there.
 
-
+<br>
 
 ## Membership, residence, ownership and governance
 
@@ -145,7 +145,7 @@ These are distinct statuses. A community member may live elsewhere. A resident m
 * Does property ownership create any governance entitlement?
 * What obligations apply to residents and owners?
 
-
+<br>
 
 ## Meaningful choice between communities
 
@@ -161,7 +161,7 @@ People should also be able to reconsider their preferences, leave an association
 
 The objective is to make both community self-government and individual choice practical, while clearly defining the responsibilities arising from existing residence, membership and property arrangements.
 
-
+<br>
 
 ## Changes in membership
 
@@ -169,7 +169,7 @@ Rules should address children, mixed households, adopted members, changes of aff
 
 It should not automatically alter residence or property rights unless a separate, clearly established arrangement provides for that consequence. People should not be left uncertain about their home, assets or services because their membership changes.
 
-
+<br>
 
 ## Finance
 
@@ -185,13 +185,13 @@ The financing arrangement should match the responsibilities being transferred. A
 * Borrowing rules.
 * Responsibility for losses if institutions become insolvent.
 
-
+<br>
 
 ## Shared responsibilities
 
 Autonomy should include agreements concerning roads, water, emergency services, environmental effects, shared infrastructure and access to services outside the territory. A community should not receive independence over benefits while leaving the associated costs entirely to neighbouring populations or the wider state.
 
-
+<br>
 
 ## Disputes during community development
 
@@ -199,19 +199,19 @@ Priority arrangements and governance changes can generate conflict even where no
 
 Clear notice and gradual implementation can give people time to respond. Opposition does not automatically invalidate a self-government claim, but the effects on other people must form part of its assessment.
 
-
+<br>
 
 ## Voluntary relocation
 
 Mutually agreed arrangements should be pursued first. A community could offer to purchase a property, assist with relocation or negotiate a property exchange. The resident's decision to remain should be respected unless a separate legal basis for compulsory action has been established.
 
-
+<br>
 
 ## Misconduct on either side
 
 An independent process should address intimidation or harassment. This includes efforts to drive residents out and deliberate misconduct intended to undermine the community. Ordinary disagreement should be distinguished from threats, obstruction and unlawful conduct. Neither support for autonomy nor opposition to it should excuse misconduct.
 
-
+<br>
 
 ## Situational coercive powers
 
@@ -224,7 +224,7 @@ Coercive authority should be considered separately from ordinary community devel
 
 Recognising autonomy does not automatically authorise any of these measures.
 
-
+<br>
 
 ## Restrictions following individual misconduct
 
@@ -232,7 +232,7 @@ Where someone commits a crime against a community or its members, restrictions o
 
 Any removal power would require a specific legal basis rather than being exercised solely at the group's discretion.
 
-
+<br>
 
 ## Relocation of people who have caused no harm
 
@@ -245,7 +245,7 @@ Compulsory relocation of people who have caused no harm requires a particularly 
 
 A preference for greater exclusivity does not, by itself, complete that justification.
 
-
+<br>
 
 ## Authorisation and review
 
@@ -260,7 +260,7 @@ A proposed coercive measure should begin with a documented application and suppo
 
 Any authorisation should specify its scope. Emergency measures require prompt independent review.
 
-
+<br>
 
 ## Compensation and responsibility for costs
 
@@ -273,7 +273,7 @@ Where relocation is authorised for a community's benefit, that community should 
 
 Compensation can address losses and discourage unnecessary applications. It does not independently establish that displacement is justified. Questions involving national citizenship deprivation or international departure are addressed separately in **Existing citizenship, denaturalisation and security of residence**.
 
-
+<br>
 
 ## Competing claims
 
@@ -281,7 +281,7 @@ Several groups may have credible connections to the same territory. Historical a
 
 A strong connection to a place may justify protecting or managing it without establishing authority over every resident.
 
-
+<br>
 
 ## Long-term change
 
@@ -289,7 +289,7 @@ Autonomy arrangements need procedures for amendment, leadership disputes, commun
 
 Where possible, remedies should address the particular failure rather than automatically withdraw the entire autonomy arrangement.
 
-
+<br>
 
 ## Accountability and security of recognition
 
@@ -297,7 +297,7 @@ Reviewing how powers are exercised is different from reconsidering whether the c
 
 Equally, recognition should not prevent proportionate responses to serious misuse of authority. A community needs both dependable status and institutions capable of correcting failures.
 
-
+<br>
 
 ## Formalising the process
 
@@ -313,7 +313,7 @@ There should be a clear route for communities to seek recognition and additional
 
 A strong claim in one category does not automatically establish a claim in the others. The general constitutional and legislative context is discussed in **Constitutional change, consent and democratic legitimacy**.
 
-
+<br>
 
 ## Overall objective
 

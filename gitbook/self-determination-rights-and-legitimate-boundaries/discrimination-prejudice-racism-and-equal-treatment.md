@@ -8,7 +8,7 @@ description: >-
 
 Understanding discrimination, prejudice and racism requires distinguishing their meanings and the contexts in which they are applied. The question considered here is whether some applications are fair and reasonable and where they become harmful or unjust.
 
-
+<br>
 
 ## Discrimination, prejudice and antagonism
 
@@ -18,7 +18,7 @@ These terms can be broadly defined as follows:
 * **Prejudice:** A preconceived opinion or feeling not based on reason or actual experience.
 * **Antagonism:** Active hostility or opposition toward an individual or group.
 
-
+<br>
 
 ## Definitions of racism
 
@@ -56,7 +56,7 @@ Collins Dictionary defines it as:
 
 Source: [https://www.collinsdictionary.com/dictionary/english/racism](https://www.collinsdictionary.com/dictionary/english/racism**)
 
-
+<br>
 
 ## The complexity of the term racism
 
@@ -82,7 +82,7 @@ A proposed narrower definition is:
 
 Rather than seeking widespread agreement on this definition, it may be more productive to examine which applications of discrimination or prejudice are just and which are unjust. Two proposed categories for this discussion are **preference discrimination** and **precautionary prejudice**.
 
-
+<br>
 
 ## Preference discrimination
 
@@ -102,7 +102,7 @@ Personal accounts and group-level statistics do not establish how every individu
 
 Preference discrimination can also arise without a claim of danger or misconduct. People may simply prefer the familiarity and continuity of their existing community rather than wish to expand or change it. Whether acting on that preference is justified depends on the context, particularly the distinction between personal association, national admission and the treatment of established residents.
 
-
+<br>
 
 **Individual preferences**
 
@@ -110,7 +110,7 @@ Individuals choose whom to date, marry, have children with and spend time with. 
 
 Preventing such personal choices would force people into associations they do not want. Respect for others does not require making every personal relationship equally available to everyone.
 
-
+<br>
 
 **Private-group preferences**
 
@@ -118,7 +118,7 @@ Friends and private communities may organise around shared experiences, identiti
 
 Their decision not to include someone does not necessarily express hostility. A group can respect outsiders while preferring to preserve its existing character. Preventing that choice would constitute oppression by those imposing unwanted association.
 
-
+<br>
 
 **National-population preferences**
 
@@ -128,25 +128,25 @@ The prospective migrants' desire to enter, or the economic benefits they might p
 
 However, there are differences between states and private groups. States exercise authority over people who did not individually choose the arrangement. Selecting future entrants is therefore different from disassociating from existing citizens or residents due to risks such as making someone stateless. Preventing this national choice would constitute a form of group oppression which might be imposed due to ideologies like liberalism. The distinct responsibilities of territorial government, compared with private association, are discussed in **Membership boundaries and freedom of association**.
 
-
+<br>
 
 ## Where discrimination becomes harmful
 
 Discrimination can be more harmful when it is used within a society where people have already been accepted.
 
-
+<br>
 
 **Public groups**
 
 Public groups may organise sports, activities or causes. Where a group is publicly open to anyone in the nation-state, it makes sense not to discriminate. If several ancestral or racial groups have been accepted into the country, public groups should not exclude them from ordinary participation.
 
-
+<br>
 
 **Organisations**
 
 Businesses, charities and other organisations are necessary for employment and access to goods and services. Discrimination in these settings can prevent people from living normal lives. It is therefore reasonable to prohibit it. People accepted into the country should be treated like others in professional and consumer environments.
 
-
+<br>
 
 ## Precautionary prejudice
 
@@ -160,7 +160,7 @@ A national population may also want sufficient information and evidence of minim
 
 However, this does not make the same approach appropriate in public groups or organisations. In those settings, the individuals already live in the same country and should have been vetted before admission. Public groups and organisations should therefore give individuals the benefit of the doubt where they lack personal knowledge.
 
-
+<br>
 
 ## In-group and out-group preferences
 
@@ -170,7 +170,7 @@ An out-group approach prioritises outsiders' preferences over those of the estab
 
 Out-group preference may persist where an ideology such as liberalism imposes it or when external groups can compel acceptance. These can be respectively understood as an ideological form of internal oppression or as a form of externally imposed oppression.
 
-
+<br>
 
 ## Equal treatment within the country
 
@@ -181,7 +181,7 @@ Organisations and public groups should not discriminate against residents in ord
 * **Admission:** The nation determines the scale and conditions of entry and settlement.
 * **Treatment after admission:** Accepted residents receive protection and fair access to ordinary social and economic life.
 
-
+<br>
 
 ## Changing national preferences
 
@@ -189,7 +189,7 @@ An ancestral population may change its mind about whom it wants to live with. It
 
 This is intended to protect both the rights of accepted migrants while they remain and the population's authority over national membership. The detailed questions of visa revocation, citizenship deprivation and departure arrangements belong in **Existing citizenship, denaturalisation and security of residence**.
 
-
+<br>
 
 ## Proposed legal changes
 

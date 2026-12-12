@@ -14,7 +14,7 @@ Oppression concerns the unjust or cruel use of authority and power. Different de
 * "Oppression is the cruel or unfair treatment of a group of people."—[**Collins Dictionary**](https://www.collinsdictionary.com/dictionary/english/oppression)
 * "Cruel and unfair treatment of people, especially by not giving them the same freedom, rights, etc. as other people."—[**Oxford Learner's Dictionaries**](https://www.oxfordlearnersdictionaries.com/definition/english/oppression)
 
-
+<br>
 
 ## Outward oppression
 
@@ -28,7 +28,7 @@ Outward oppression occurs when a state or population uses coercive power against
 
 It is often relatively visible because perpetrators, victims, objectives and consequences can be identified. That visibility may make it easier to establish a case for resistance or intervention. Governments may disagree about the facts or response, but external domination is generally easier to recognise than coercion operating through a society's own institutions.
 
-
+<br>
 
 ## Inward oppression
 
@@ -38,7 +38,7 @@ For example, a majority may support large-scale immigration and expansive natura
 
 The concern arises when the affected population has no meaningful or enduring national, regional or local mechanism through which to preserve its preferred way of life. The same would be true if an ancestral or blood-and-soil majority left people who prefer civic or liberal arrangements with no such mechanism.
 
-
+<br>
 
 ## Why inward oppression may be difficult to recognise
 
@@ -48,7 +48,7 @@ The burdens may also be uneven. Some historical populations retain substantially
 
 Persistent denial of meaningful control over settlement, cultural continuity and constitutional identity can be understood as national dispossession. Where a historical population has no practical means of implementing its collective preferences, this can be described as inward oppression.
 
-
+<br>
 
 ## Advocating different political arrangements
 
@@ -58,7 +58,7 @@ These positions should be discussed and assessed according to their principles, 
 
 A long-established population should be able to pursue a different political and demographic direction where there is clear and sustained support. The specific proposals concerning citizenship, repatriation and national separation are addressed in the later pages on territorial arrangements and political transitions.
 
-
+<br>
 
 ## Territorial differentiation
 
@@ -70,7 +70,7 @@ One response to sharply different preferences is territorial differentiation. Po
 
 Communities could gain greater control over immigration, settlement, cultural institutions and local government. Some territories may prioritise ancestral and cultural continuity, or adopt a stricter form such as blood-and-soil nationalism; others may adopt more pluralistic or liberal social models. This accommodates differences without requiring every part of a state to follow one arrangement, so that nobody's preference has to be imposed on anyone else.
 
-
+<br>
 
 ## Protecting dissent within communities
 
@@ -80,7 +80,7 @@ People who disagree with a community's dominant beliefs may still have deep fami
 
 Meaningful self-government therefore requires room for internal challenge, participation and reform. Otherwise, protection from domination at the national level can reproduce domination at a smaller scale.
 
-
+<br>
 
 ## Religious communities
 
@@ -90,7 +90,7 @@ A historically religious community seeking autonomy is different from a governme
 
 The concern becomes greater where adherence to a religion is required for full membership or state power enforces conformity. People born into a community have not necessarily consented to its beliefs. They may change religion, reject religious practice or reinterpret tradition. Their freedom to do so should not depend on leaving home or surrendering rights.
 
-
+<br>
 
 ## Cultural conformity
 
@@ -98,7 +98,7 @@ The same issue can arise in culturally defined communities. A government may bec
 
 Collective self-determination must therefore leave room for individual dissent. Voluntary institutions or regional autonomy may sustain a shared way of life, but a separate state requires broader justification involving territory, institutions, democratic support and everyone affected. Minorities, converts, non-believers and dissenters need protection. Otherwise, self-determination for one community becomes domination over people within it.
 
-
+<br>
 
 ## National and local majorities
 

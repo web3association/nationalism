@@ -8,7 +8,7 @@ description: >-
 
 Once genetic data have been collected, statistical, computational and comparative methods can be used to interpret them. Different methods address different questions. Some examine close relationships. Others investigate population similarity, historical admixture or demographic history.
 
-
+<br>
 
 ## Quality control and preprocessing methods
 
@@ -22,7 +22,7 @@ These are not ancestry analyses by themselves, but they are necessary before rel
 * **6. Relatedness filtering / sample deduplication:** Identify duplicate or closely related samples in datasets. Helps to prevent family clusters from biasing population analyses.
 * **7. Ancestry-informative marker selection:** Choose markers that best distinguish populations. Helps to improve efficiency and sometimes clarity of ancestry classification.
 
-
+<br>
 
 ## Comparing people with relatives
 
@@ -31,7 +31,7 @@ These are not ancestry analyses by themselves, but they are necessary before rel
 * **Parentage testing:** Tests whether one individual is the biological parent of another. Helps with confirming direct recent descent and anchors genealogical lineages.
 * **Pedigree methods:** Uses genetic relationship data across multiple people to test or reconstruct family-tree structures. Helps with validating genealogical hypotheses, linking multiple relatives into one family network, and checking whether a proposed pedigree is genetically consistent.
 
-
+<br>
 
 ## Tracing one paternal or maternal line
 
@@ -42,7 +42,7 @@ These are not ancestry analyses by themselves, but they are necessary before rel
 * **Haplogroup phylogeny:** Uses mutations to place lineages on a branching evolutionary tree. Helps to show how paternal or maternal lineages relate to one another and to broader ancestral branches.
 * **TMRCA estimation:** Estimates time to the most recent common ancestor for a lineage. Helps to find a date when two Y or mtDNA lineages shared a common ancestor.
 
-
+<br>
 
 ## Compare someone to a population
 
@@ -56,7 +56,7 @@ These are not ancestry analyses by themselves, but they are necessary before rel
 * **Supervised ancestry assignment:** Assigns ancestry using predefined reference groups. Helps when testing fit to known candidate ancestral populations.
 * **Admixture dating:** Estimates when different ancestral populations mixed. Helps determine whether shared ancestry is recent or older.
 
-
+<br>
 
 ## Detailed segment-level ancestry
 
@@ -69,7 +69,7 @@ These methods use linked DNA segments across the genome and are often more power
 * **Haplotype sharing analysis:** Measures how much long-range haplotype material is shared between people or groups. Helps with identifying close population relationships and founder groups.
 * **Rare-variant sharing analysis:** Compares uncommon variants that may be population-specific. Helps with strengthening fine-scale ancestry inference and recent population relatedness.
 
-
+<br>
 
 ## Direct historical population comparisons
 
@@ -82,7 +82,7 @@ These methods use linked DNA segments across the genome and are often more power
 * **Ancient ancestry proportion modelling:** Estimates how much ancestry in a modern population can be explained by ancient source groups. Helps connect present-day populations to historically earlier populations.
 * **Temporal population continuity analysis:** Tests whether genetic data are consistent with continuity between populations from different time periods, rather than replacement or major admixture. Helps assess whether a modern group plausibly descends from a historical one.
 
-
+<br>
 
 ## Understanding historical demographic background
 
@@ -96,7 +96,7 @@ These look at how groups formed, mixed, expanded or remained isolated.
 * **Migration/gene-flow analysis:** Estimates movement of genes between populations. Helps determine how populations mixed over time.
 * **Coalescent modelling:** Statistical modelling of genealogical history backward through time. Used to infer demographic and ancestral scenarios.
 
-
+<br>
 
 ## Matching the method to the question
 

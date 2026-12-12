@@ -2,7 +2,7 @@
 
 Several sister resources examine economic and organisational institutions that interact with national self-government. They share a concern with local autonomy, unearned income and the rewards of contribution, and offer practical frameworks alongside the political questions examined here.
 
-
+<br>
 
 ## Economy2
 
@@ -11,7 +11,7 @@ Several sister resources examine economic and organisational institutions that i
 * [**Money**](https://money.economy2.org): Explores how a nation can issue its currency as token money under its own rules and require productive deposits for access to public services. Read it for how monetary design interacts with national sovereignty and contribution-based access to public services.
 * [**Contributionism**](https://docs.contributionism.io): Applies a related principle of self-determination to organisations, allowing each organisation to choose its own voting system, pay structure and governance rules without proposing changes to public governance. Read it to see how voluntary institutional diversity works at the organisational level.
 
-
+<br>
 
 ## Each case stands on its own
 

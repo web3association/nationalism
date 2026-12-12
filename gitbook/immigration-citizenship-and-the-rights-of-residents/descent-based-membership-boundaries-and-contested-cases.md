@@ -8,7 +8,7 @@ description: >-
 
 Ancestral membership boundaries determine who belongs to the nation and who can receive citizenship, vote or become a national representative. The boundary is therefore central to ancestral nationalism. It must define the historical population, decide whether membership follows a fixed date, a bloodline or both, and address mixed ancestry, incomplete evidence and existing citizenship.
 
-
+<br>
 
 ## Design principles
 
@@ -28,7 +28,7 @@ The proposed boundary should be pragmatic, administratively workable and not exc
 * **Maintain intergenerational stability:** Rules should not change constantly. People need to understand and rely on their status.
 * **Handle transitions cautiously:** Existing citizens and long-term residents should not abruptly lose status. Transitions require clear timelines, appeals and safeguards against statelessness.
 
-
+<br>
 
 ## Future civic societies and stricter boundaries
 
@@ -36,7 +36,7 @@ New societies may eventually be created on explicitly civic or cultural foundati
 
 In that context, stricter ancestral requirements in older states might eventually become more workable. In the short term, however, national ancestral systems would need greater pragmatism and inclusiveness. Without accessible alternatives, strict boundaries could conflict with avoiding statelessness, legal stability and fair transition.
 
-
+<br>
 
 ## Problems with ancestral purity
 
@@ -53,7 +53,7 @@ Their descendants could never return to complete purity because the external anc
 
 Rejecting total purity at the national level does not require an extremely loose boundary. It supports thresholds recognising sufficient connection without demanding complete ancestry from one group. Smaller voluntary communities may choose stricter standards, but national rules need greater pragmatism.
 
-
+<br>
 
 ## Problems with very low thresholds
 
@@ -72,7 +72,7 @@ A very low threshold may weaken the connection between ancestral membership and 
 
 Individuals may have strong cultural, family or personal commitments regardless of their ancestry percentage. The issue is the proposed institution's ability to preserve collective self-determination, not a judgement about every individual's character.
 
-
+<br>
 
 ## Different thresholds for different purposes
 
@@ -84,7 +84,7 @@ One proposed response is to use:
 
 Another is to reserve stricter requirements for particular decisions, such as naturalisation or migration policy, rather than all political participation. The central design problem is balancing excessive exclusion against a boundary too weak to protect the intended group.
 
-
+<br>
 
 ## Absolute ancestral thresholds
 
@@ -92,7 +92,7 @@ An absolute threshold requires a fixed percentage of ancestry from the national 
 
 It can rely primarily on the country's own records, reference panels and verification systems. Its weakness is that it may exclude mixed-ancestry people whose strongest connection is nevertheless to that nation. Someone with 40% ancestry from one national group and smaller shares elsewhere could fail a 50% threshold despite having no stronger connection to another group. If no other country recognises them, statelessness may result.
 
-
+<br>
 
 ## Proportional ancestral thresholds
 
@@ -102,7 +102,7 @@ However, it requires reliable evidence about many populations, not just the stat
 
 For these reasons, an absolute approach is proposed as the more pragmatic starting point. It is simpler, more transparent and less dependent on external evidence, provided safeguards prevent statelessness.
 
-
+<br>
 
 ## Citizenship and political membership as separate categories
 
@@ -112,7 +112,7 @@ The proposed distinction allows a person to have sufficient ancestry for legal b
 
 However, it creates serious design challenges. Citizens with limited national influence remain governed by national institutions. If political participation is restricted, national authority should not extend unnecessarily into every part of their lives. Local autonomy, legal protection, due process and appeals become more important.
 
-
+<br>
 
 ## Possible arrangements
 
@@ -128,7 +128,7 @@ The aim would be to give every citizen a national vote and a meaningful opportun
 
 These arrangements offer different balances between national political membership and regional self-government. Their rules would need to define citizenship, voting eligibility, the powers of each level, and protections for residents who do not meet a particular regional membership threshold.
 
-
+<br>
 
 ## Suggested citizenship boundary
 
@@ -142,19 +142,19 @@ If ancestral systems were adopted widely, every person would need at least one r
 
 It also avoids abruptly removing status from people with genuine, though limited, connections. A broad legal boundary does not require equally broad political membership. Voting and representation can remain separate if stronger protection for ancestral self-determination is desired.
 
-
+<br>
 
 ## Parental citizenship and historical rootedness
 
 Under rooted ancestry, historical rootedness is the main route to citizenship rather than an extra requirement. Under blood nationalism, a secondary requirement could involve a citizen parent or sufficient historical rootedness. This could prevent very distant or weak ancestry from automatically producing citizenship claims, particularly where similar ancestral populations live in several states. For example, someone with British ancestry whose family has lived in Australia for generations raises questions about which country should count as their principal ancestral home. Clear rules would be needed for overlapping claims.
 
-
+<br>
 
 ## Mixed ancestry and stronger connections elsewhere
 
 Someone may have weak ancestry in their current country but stronger connections to another. The proposed approach would allow them to retain citizenship unless another state clearly recognises the stronger claim. This protects against exclusion from every national home while allowing citizenship rules to become more precise.
 
-
+<br>
 
 ## Missing or uncertain evidence
 
@@ -168,13 +168,13 @@ Some existing citizens may lack provable ties to the historical population and a
 
 Citizenship should not be revoked unless an alternative citizenship or secure status is available. A temporary or transitional citizenship category could be used during review, but the person should not become stateless.
 
-
+<br>
 
 ## Serious crime and weak ancestral ties
 
 Some may argue that serious crime justifies denaturalisation where a person has only weak ancestral ties. Under the proposed safeguards, this should not be arbitrary and should require due process. It should be considered only where another country clearly recognises the person as a citizen or rightful national member or when another country is willing to accept them as a citizen. Otherwise, it would conflict with the principle against statelessness.
 
-
+<br>
 
 ## Suggested political-membership boundary
 
@@ -192,7 +192,7 @@ If an ancestral arrangement is adopted nationally, citizenship based on rooted a
 
 A threshold that is above 50% would exclude people with exactly half their ancestry in the nation, despite their substantial connection. Therefore, a proposed 50% threshold is presented as a more pragmatic strict requirement.
 
-
+<br>
 
 ## The argument for a stricter political boundary
 
@@ -208,7 +208,7 @@ Political power affects:
 
 If the purpose of the system is ancestral continuity and self-determination, the boundary for these powers may need to be stronger than the boundary for legal belonging.
 
-
+<br>
 
 ## The disadvantages of unequal political status
 
@@ -222,7 +222,7 @@ A stricter political threshold means some citizens have fewer national political
 
 Another option is to apply the stricter boundary only to migration, naturalisation or constitutional questions rather than ordinary elections.
 
-
+<br>
 
 ## Consent to political-membership rules
 
@@ -233,7 +233,7 @@ A referendum among the historical ancestral population could establish whether i
 * Eligibility for office.
 * Some combination of these.
 
-
+<br>
 
 ## Updating ancestral boundaries
 
@@ -243,13 +243,13 @@ The state would then protect a broader population with potentially different ide
 
 Under rooted ancestry, groups that settle after the fixed date are not added automatically, but a democratic decision with broad consent could admit them, so membership can still change gradually by choice. The boundary could also become stricter, for example by moving the fixed date further back or applying blood nationalism more widely if support for it grows. A stricter rule should apply to political membership or to future claims. It should not remove citizenship from people who qualified under an earlier rule, because that would conflict with stable status and the avoidance of statelessness.
 
-
+<br>
 
 ## Administrative correction and political expansion
 
 Correcting inaccurate evidence is different from expanding membership. An administrative correction applies the existing boundary more accurately. Political expansion changes the boundary itself. This distinction matters because once a group receives recognition and political rights, withdrawing them later may generate serious conflict. Expansion can therefore create a ratchet effect: membership broadens but becomes difficult to narrow.
 
-
+<br>
 
 ## Alternatives to repeated boundary expansion
 
@@ -264,7 +264,7 @@ Instead of repeatedly redefining the national group, demographic and social chan
 
 These could allow communities to follow their preferences without continually revising the ancestral boundary. The proposed principle is that changes affecting identity, self-determination and political power should require strong justification and broad consent.
 
-
+<br>
 
 ## Relationship to verification
 

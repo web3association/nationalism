@@ -12,7 +12,7 @@ The underlying idea is that distinct groups should be able to govern themselves 
 
 Self-determination is recognised in international law and reflected in treaties and United Nations instruments recognising the right of peoples to determine their political status and pursue economic, social and cultural development. Its purpose is to protect distinct groups and their ability to govern themselves.
 
-
+<br>
 
 ## Why self-determination matters
 
@@ -32,7 +32,7 @@ If another group gains control over a people's political future, that people may
 
 Self-determination gives communities a means of establishing collective boundaries around what matters most to them.
 
-
+<br>
 
 ## Historical connections to a homeland
 
@@ -44,7 +44,7 @@ For indigenous peoples, historic nations, national minorities and other long-roo
 
 Groups ranging from small communities to nations should be able to govern themselves and make decisions about their futures.
 
-
+<br>
 
 ## Internal and external self-determination
 
@@ -54,7 +54,7 @@ Groups ranging from small communities to nations should be able to govern themse
 
 The distinction concerns where the right is exercised and what it seeks to change.
 
-
+<br>
 
 ## Equal participation and collective continuity
 
@@ -76,7 +76,7 @@ If adopted broadly, an approach in which migrants eventually receive citizenship
 
 The demographic mechanisms underlying these concerns are discussed in **Demographic change: migration, births, deaths and intermarriage**.
 
-
+<br>
 
 ## Which groups should self-determination protect?
 
@@ -88,7 +88,7 @@ The central questions are:
 
 Historically rooted ancestral groups and distinct societies with long-developed cultural and political institutions are proposed here as the two most compelling groupings at the national level. Priority at that level does not exclude others. Local and regional self-government allow several groups, including those defined by civic, cultural or stricter preferences, to exercise self-determination within the same state.
 
-
+<br>
 
 ## Protecting distinct ancestries
 
@@ -98,7 +98,7 @@ One of the most reliable ways to do so is to secure self-determination in the ho
 
 Self-government can allow the group to prioritise its members' access to housing, food, education and public services, supporting livelihoods and continued existence. Protecting distinct ancestral backgrounds is presented here as a compelling way to preserve human diversity.
 
-
+<br>
 
 ## Protecting distinct societies
 
@@ -110,7 +110,7 @@ The groups that built such a society can benefit from self-determination as a me
 
 They have the closest connection to what they developed and experience of how it was governed to create and sustain its prosperity.
 
-
+<br>
 
 ## Distinct ancestries and distinct societies
 
@@ -126,7 +126,7 @@ Historical connections, the development of infrastructure, contributions across 
 
 A more detailed Australia example and the proposed ways of handling these competing claims belong in **Grounds for territorial self-government**.
 
-
+<br>
 
 ## Proportionality and forms of self-government
 
@@ -145,7 +145,7 @@ In some circumstances, a stronger claim to independence may arise. A legitimate 
 
 The question is what degree of authority addresses the community's concerns while respecting others affected.
 
-
+<br>
 
 ## Self-determination and political membership
 
@@ -159,7 +159,7 @@ The two principal groupings proposed here at the national level are distinct anc
 
 Applied to these communities, self-determination can provide a more reliable means of preserving continuity over the long term.
 
-
+<br>
 
 ## Resources
 

@@ -19,13 +19,13 @@ Official records and historical documents can help establish an individual's lin
 
 However, evidence that a family lived in a region for several generations does not necessarily establish that it shares the same genetic ancestry as the historical population. Documents may demonstrate rootedness in a country or culture without proving genetic purity, exclusive shared ancestry or the absence of admixture. This matters for blood nationalism. Under rooted ancestry, which depends on descent from people living in the country on a fixed date, records of this kind are the main evidence.
 
-
+<br>
 
 ## Population coverage
 
 The usefulness of a record depends partly on how much of the population it covers. Some systems register most people. Others record only people involved in particular activities or legal processes. Records with limited coverage are less suitable as the sole basis for population-wide membership decisions, although they may provide supporting evidence.
 
-
+<br>
 
 ## Civil registration
 
@@ -35,7 +35,7 @@ Civil registration can provide strong evidence of legal status and parent-child 
 * Marriage certificates and registrations.
 * Death certificates and registrations.
 
-
+<br>
 
 ## Census and household enumeration
 
@@ -50,7 +50,7 @@ These records can show where families lived and how they were connected to a loc
 * Household schedules.
 * Household rolls.
 
-
+<br>
 
 ## Residency and local registration
 
@@ -67,7 +67,7 @@ These concern legal residence, local belonging and movement into or out of an ar
 * Right-of-residence records.
 * Move-in and move-out registrations.
 
-
+<br>
 
 ## Church and religious records
 
@@ -84,7 +84,7 @@ Religious institutions can provide important evidence, particularly for periods 
 * Church census lists.
 * Souls registers or _status animarum_.
 
-
+<br>
 
 ## Population and family registers
 
@@ -101,7 +101,7 @@ These provide continuous or semi-continuous records of individuals and household
 * Family registration cards.
 * Individual registration cards.
 
-
+<br>
 
 ## Citizenship and nationality records
 
@@ -118,7 +118,7 @@ These establish legal status and may support descent claims. Their coverage is o
 * National identity systems.
 * Consular records.
 
-
+<br>
 
 ## Immigration and emigration records
 
@@ -139,7 +139,7 @@ These help establish movement across borders or administrative boundaries. Their
 * Deportation or expulsion records.
 * Immigration cards.
 
-
+<br>
 
 ## School and university records
 
@@ -154,7 +154,7 @@ Educational records can demonstrate residence and local connections. Coverage va
 * Degree records.
 * Church school rolls.
 
-
+<br>
 
 ## Military records
 
@@ -168,7 +168,7 @@ Military records concern people eligible for or involved in service. Historicall
 * Veteran records.
 * Wartime military census lists.
 
-
+<br>
 
 ## Notarial, tax and property records
 
@@ -192,7 +192,7 @@ These can establish a family's regional connections across generations. They ten
 * Cadastral records.
 * Rent rolls.
 
-
+<br>
 
 ## Court and administrative records
 
@@ -208,7 +208,7 @@ These arise when someone participates in a legal or administrative process. Many
 * Licensing records.
 * Local administrative petitions.
 
-
+<br>
 
 ## Recent naturalisation decisions
 
@@ -216,7 +216,7 @@ Records may be especially useful where a state seeks to reconsider naturalisatio
 
 However, reversing recent naturalisation would not itself create a durable ancestry-based membership system. It would return the population closer to an earlier position while allowing demographic change to continue under the remaining rules. The political and legal transition questions are discussed in **Existing citizenship, denaturalisation and security of residence**.
 
-
+<br>
 
 ## Supporting lineage evidence
 
@@ -224,7 +224,7 @@ Documents can help show how long someone and their ancestors have lived in a reg
 
 For example, strong historical documentation combined with a genetic match could support including a person's sample in a reference panel. Conversely, records showing that a family originated elsewhere could challenge an interpretation based on genetic evidence alone.
 
-
+<br>
 
 ## Limits as a primary verification method
 

@@ -14,7 +14,7 @@ Groups have stronger claims to self-government when they form enduring historica
 
 A positive answer to one does not automatically settle the others.
 
-
+<br>
 
 ## What is being preserved?
 
@@ -31,7 +31,7 @@ Preservation can concern:
 
 A community should explain which interests it seeks to protect and how the proposed arrangement would support them. Preservation does not require every practice or institution to remain unchanged. The objective may be to preserve the community's ability to shape its own development rather than freeze its present characteristics. Its institutions should therefore provide a way for members to decide which changes represent legitimate development and which threaten continuity.
 
-
+<br>
 
 ## The case for freedom of movement
 
@@ -43,7 +43,7 @@ Receiving communities may also value newcomers for their skills, contributions, 
 
 These interests deserve consideration alongside a community's interest in continuity. The question is how to provide meaningful opportunities for movement and personal choice while allowing established communities to influence their own development.
 
-
+<br>
 
 ## Why territorial self-government can matter
 
@@ -57,7 +57,7 @@ Different arrangements could accommodate different preferences. Some communities
 
 However, authority over land use or public services does not automatically establish authority over entry, residence or settlement. Those powers require separate justification, particularly where other people already have homes, property or substantial connections within the territory. The broader importance of selective admission is discussed in **Membership boundaries and freedom of association**.
 
-
+<br>
 
 ## Distinct ancestral populations
 
@@ -74,7 +74,7 @@ Ancestral populations have a particularly direct justification where the claim c
 
 A territorial claim becomes stronger where it is supported by longstanding residence, historical institutions, an enduring relationship with the land and the freely expressed preferences of people currently living there. Its implementation must also consider other residents and whether the proposed arrangement would leave anyone without secure legal belonging.
 
-
+<br>
 
 ## Settler populations and established societies
 
@@ -82,7 +82,7 @@ Settler populations may develop distinct societies over generations. Their claim
 
 A society may have been established by one ancestral population or several. Its members may also have ancestral homelands elsewhere. These circumstances distinguish a claim based on an established society from a claim concerning an ancestral population in its original homeland.
 
-
+<br>
 
 ## Historical communities formed from several populations
 
@@ -90,7 +90,7 @@ Historical belonging need not be fixed permanently at the moment a state is foun
 
 Several ancestral populations may develop deep connections to the same homeland, language, culture and institutions. Such a community may wish to remain together while declining further expansion. Its interest is preserving the historical society it has developed, even where that society does not consist of one ancestral population.
 
-
+<br>
 
 ## Linguistic and historically self-governing communities
 
@@ -98,7 +98,7 @@ Internal communities may seek autonomy because their language or institutions di
 
 These claims can overlap with ancestry, culture, religion or territory, but their immediate purpose may be narrower than establishing a separate state.
 
-
+<br>
 
 ## Religious communities
 
@@ -110,7 +110,7 @@ Newly formed religions would need to establish sustained traditions and meaningf
 
 A community's religious identity is also different from compulsory religious conformity. The protection of converts, non-believers and internal dissenters is discussed in **Oppression, internal dissent and minority protection**.
 
-
+<br>
 
 ## Cultural communities
 
@@ -118,7 +118,7 @@ Cultural groups may have strong relationships with buildings, landscapes or plac
 
 Cultural significance supports a claim to the powers needed for preservation. It does not automatically establish jurisdiction over everyone living nearby.
 
-
+<br>
 
 ## Geographically distinct communities
 
@@ -126,7 +126,7 @@ Islands, remote settlements and other geographically distinct communities may se
 
 They do not necessarily need a separate ancestry or culture to demonstrate a practical case for greater local authority.
 
-
+<br>
 
 ## Preference-based communities
 
@@ -136,7 +136,7 @@ On their own, preferences provide a weaker initial basis for territorial powers 
 
 Over time, enduring cultural or historical characteristics might strengthen a territorial claim. Duration alone would not establish entitlement. The group would still need to explain what requires protection and why less extensive arrangements are inadequate. In exceptional circumstances, a sufficiently developed claim could eventually support separate statehood.
 
-
+<br>
 
 ## Characteristics that do not ordinarily establish territorial claims
 
@@ -146,7 +146,7 @@ For example, a friendship group whose members share a specific trait like high i
 
 Using such characteristics to determine citizenship or political rights could create unnecessary exclusion within an established historical community.
 
-
+<br>
 
 ## Access to a secure home and access to every territory
 
@@ -160,7 +160,7 @@ Restrictions may therefore impose a smaller burden where they concern prospectiv
 
 The decision should weigh why the community needs the boundary against how it would affect other people. Both allowing settlement and restricting it need to be justified.
 
-
+<br>
 
 ## Proportionality
 
@@ -168,7 +168,7 @@ Different preservation interests require different powers. Protecting a language
 
 The starting point should be the least extensive authority capable of meeting the demonstrated need, with a route to greater autonomy where lesser arrangements prove insufficient. Independent statehood is one possible outcome, while local or regional self-government may provide a lasting solution.
 
-
+<br>
 
 ## Competing historical claims
 
@@ -176,7 +176,7 @@ Several populations can have credible connections to the same territory. This is
 
 However, that priority does not eliminate the interests of people who have built institutions, infrastructure and a distinct society over generations.
 
-
+<br>
 
 ## Australia as an example
 
@@ -186,7 +186,7 @@ Requiring all descendants of the settler population to leave immediately would i
 
 Indigenous claims should take priority over other groups because of their deeper ancestral connection and the absence of another homeland. But there is also a need to recognise and consider the contributions of the populations that built the subsequent society.
 
-
+<br>
 
 ## Compensation and reparations
 
@@ -196,7 +196,7 @@ However, purchasing all infrastructure developed over generations could be finan
 
 Compensation addresses some material consequences. It does not, by itself, establish that compulsory displacement is justified. That requires the separate assessment described in **Applying self-determination: powers, procedures and safeguards**.
 
-
+<br>
 
 ## Negotiated and shared arrangements
 
@@ -211,7 +211,7 @@ Historical disputes may require compromise rather than a single exclusive territ
 
 The powers actually needed should be examined before assuming that one group must govern every aspect of the territory.
 
-
+<br>
 
 ## From a claim to an arrangement
 

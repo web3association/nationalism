@@ -8,7 +8,7 @@ description: >-
 
 Local communities allow people with shared preferences to live near one another, maintain institutions and coordinate their affairs without necessarily acquiring public authority. They may be informal, based on collective ownership or supported by particular legal arrangements. The central distinction is between organising a community's own affairs and governing everyone within a territory.
 
-
+<br>
 
 ## Voluntary community association
 
@@ -16,7 +16,7 @@ People can buy or rent homes near one another and coordinate activities, facilit
 
 The association itself can remain informal and operate without special political status. Members remain within wider governmental arrangements and accept that others may live alongside them. This can provide substantial opportunities for association, although it may offer insufficient control or continuity for some groups.
 
-
+<br>
 
 ## Collective ownership and community land trusts
 
@@ -24,7 +24,7 @@ A community can acquire land collectively through a community land trust, cooper
 
 Collective ownership can preserve institutions and reduce dependence on separate owners making coordinated decisions. It remains distinct from political authority. Owning land does not itself confer jurisdiction over surrounding residents. Membership and occupancy conditions would need to fit the applicable legal framework.
 
-
+<br>
 
 ## Priority-based arrangements
 
@@ -39,19 +39,19 @@ A voluntary agreement with an owner is different from a priority right imposed t
 
 Publicly recognised arrangements also need safeguards against groups forming primarily to obtain preferential property access. Those assessment safeguards are addressed in **Applying self-determination: powers, procedures and safeguards**.
 
-
+<br>
 
 ## Protected communities
 
 A protected community may seek rules intended to maintain its residential character. For example, future property transfers might require community approval. An ancestral community could seek such an arrangement to preserve continuity and reduce displacement. However, this requires an appropriate legal basis. A group cannot assume that every preferred membership or housing restriction is already permitted. Protected ownership or occupancy arrangements also remain distinct from general authority over public services, political participation or the wider territory.
 
-
+<br>
 
 ## Gated communities
 
 A community may control access to its residential area through a gated arrangement. Visitors may require permission to enter. This provides control over access, but does not automatically create broader political or territorial self-government.
 
-
+<br>
 
 ## Cooperative development and new settlements
 
@@ -65,7 +65,7 @@ Groups may jointly develop housing, facilities and institutions on voluntarily a
 
 A new settlement could have considerable practical independence while remaining within an existing local or regional government.
 
-
+<br>
 
 ## Ancestral communities
 
@@ -73,7 +73,7 @@ People with shared ancestry may organise locally to preserve identity, culture a
 
 Ordinary association may be possible within existing arrangements. Special protections involving property, occupancy or public powers may require legal reform.
 
-
+<br>
 
 ## Civic communities within ancestral states
 
@@ -81,13 +81,13 @@ Migrants or citizens favouring more civic arrangements could also organise local
 
 An ancestral national system does not require every local organisation to use identical membership principles.
 
-
+<br>
 
 ## Different preferences within the same population
 
 People sharing an ancestry may still prefer different social environments. Some may want mixed communities and open civic participation. Others may place greater weight on inherited culture or ancestral continuity. Voluntary communities can accommodate some of these differences without requiring everyone to follow one model.
 
-
+<br>
 
 ## Limits of private association
 
@@ -95,7 +95,7 @@ A private association determines participation in its own activities and assets,
 
 The more a proposal affects existing residents, essential services or public decision-making, the stronger the need for recognised authority, accountability and protections against abuse. Leaving the association should not create undefined consequences for someone's home, assets or access to services.
 
-
+<br>
 
 ## A starting point rather than a complete solution
 

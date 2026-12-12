@@ -8,7 +8,7 @@ description: >-
 
 Ancestry, genetics, heritage and culture can all be important parts of a group's identity. Some nations may want to protect and preserve these differences. Nationalism can provide a political solution intended to achieve that outcome.
 
-
+<br>
 
 ## Ancestry
 
@@ -18,7 +18,7 @@ A nation might want to protect its ancestral group because of its long-establish
 
 The long-established ancestral group is most closely tied to the historical culture and achievements of its nation-state. Protecting that group could be seen as one of the more reliable ways to preserve its heritage, culture and way of life.
 
-
+<br>
 
 ## Genetics
 
@@ -32,7 +32,7 @@ Another reason a nation may want to protect genetic differences is if its group 
 
 Protecting this genetic pool could be an effective way to prevent dysgenic outcomes through intermixing with populations with lower average IQ scores or populations exhibiting less desirable group behaviours.
 
-
+<br>
 
 ## Heritage
 
@@ -40,7 +40,7 @@ Heritage is the legacy passed down from previous generations. It includes family
 
 Groups may have different heritages because of their distinct histories, institutions and traditions. A nation might want to protect its heritage because its population has close ties to what previous generations passed down. Individuals may feel pride in their nation's history, infrastructure or achievements. They may also feel connected to the group's past and traditions.
 
-
+<br>
 
 ## Culture
 
@@ -48,7 +48,7 @@ Culture refers to a group's shared practices, values, norms, symbols, language a
 
 A nation might want to protect its culture because it affects everyday life. Some individuals may strongly prefer their own culture to others they have experienced. Culture is not fixed, however. It changes through invention, reform, contact with other societies, technological change and generational changes. A nation may preserve core cultural features while adapting in other areas.
 
-
+<br>
 
 ## Ethnicity
 
@@ -58,7 +58,7 @@ An ethnic group may be understood through shared culture, traditions, language, 
 
 For this analysis, ancestry and culture are treated separately when that distinction is important. The terminology behind this separation is discussed in **Related forms of nationalism and terminology**.
 
-
+<br>
 
 ## Group identity, dilution and replacement concerns
 
@@ -70,7 +70,7 @@ New and expanding cultures may also contain aspects that are not better than the
 
 First-cousin marriage is one example. Inbreeding can increase the absolute risk of certain recessive disorders, which could include a reduction in general intelligence. This can become a burden for society where children become dependent on their parents and the state for care. The host population needs to be able to identify and express its preferences about which group differences it wants to protect and preserve.
 
-
+<br>
 
 ## How the three models approach group identity
 

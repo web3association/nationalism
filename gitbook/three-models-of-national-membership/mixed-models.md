@@ -8,7 +8,7 @@ description: >-
 
 A nation-state does not have to adopt a wholly civic, cultural or ancestral approach. It can combine different membership principles, cultural expectations and territorial arrangements. Political membership, immigration levels, residence rights and cultural policies are related but separate choices.
 
-
+<br>
 
 ## Combining membership and immigration policies
 
@@ -21,13 +21,13 @@ One country may understand itself primarily as an ancestral and cultural communi
 
 There is no single immigration level or national-identity model that every country is morally required to adopt. Different populations may prioritise continuity, openness, pluralism, economic development, mobility or a particular pace of change.
 
-
+<br>
 
 ## Individual rights within collective membership
 
 Collective political membership does not require every policy to be collective-leaning. An ancestral nationalist society could still use universal laws, protect personal freedoms and adopt individual-leaning policies. Likewise, a civic system could recognise collective interests in language, cultural institutions, indigenous land or minority protection. The important question is how these principles interact when they conflict.
 
-
+<br>
 
 ## Ancestral arrangements within civic states
 
@@ -41,7 +41,7 @@ A civic nationalist state could allow forms of ancestral or cultural self-organi
 
 These could allow historical groups to protect identity and culture without requiring the entire state to adopt ancestral membership. A group may pursue self-determination at several levels rather than rely on one national solution. This could be especially important where the historical population believes national politics no longer protects its preferred way of life. Some communities may choose a stricter form of ancestral nationalism, such as blood-and-soil nationalism.
 
-
+<br>
 
 ## Civic and stricter arrangements within ancestral states
 
@@ -57,7 +57,7 @@ Such areas could attract global talent, test institutions or support new develop
 
 An ancestral nationalist state could also allow stricter approaches locally or regionally. Some areas might adopt blood or blood-and-soil nationalism for their own political membership, while the nation-state keeps the broader ancestral boundary for citizenship. This is a legitimate choice for the people who want it. It lets them live by a stricter definition of the nation without requiring everyone else in the country to do so.
 
-
+<br>
 
 ## New societies and historical nation-states
 
@@ -67,7 +67,7 @@ From this perspective, ancestral nationalism is more compelling at the nation-st
 
 The proposed combination is to protect existing historical continuity while creating room for innovation and new ways of living together.
 
-
+<br>
 
 ## Preferences can differ within the same ancestry
 
@@ -77,7 +77,7 @@ A single national arrangement will therefore not accommodate the full range of p
 
 The aim is for communities to compare arrangements, choose those that suit their priorities and change their choice later if they wish. No model needs to replace every other model.
 
-
+<br>
 
 ## Public authority and voluntary association
 
@@ -85,7 +85,7 @@ Private association differs from territorial government. The more an arrangement
 
 Local autonomy also requires ways for members to challenge decisions and seek reform, not only the option to leave. Different arrangements therefore need clear boundaries between private membership rules and public governing powers.
 
-
+<br>
 
 ## Territorial options and practical implementation
 

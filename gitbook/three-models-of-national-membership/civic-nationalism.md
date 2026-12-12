@@ -10,7 +10,7 @@ Civic nationalism defines the nation through citizenship, political values, laws
 
 A civic nation is generally built around constitutional government, equal citizenship, rule of law, individual rights and participation in public life. People from different backgrounds can belong if they accept and support its common political framework.
 
-
+<br>
 
 ## Principal objective
 
@@ -23,7 +23,7 @@ The goal is to build and maintain a unified political community based on:
 
 Anyone from any ancestral background or culture may become a member if they accept the country's laws and civic values. Civic nationalism seeks unity by emphasising what citizens share politically rather than what distinguishes them culturally or ancestrally.
 
-
+<br>
 
 ## Inclusive membership
 
@@ -31,13 +31,13 @@ Civic nationalism is inclusive in principle. People from different ancestral, ra
 
 It is therefore more open to immigrants, outsiders and minority groups than nationalism based principally on ancestry. However, an inclusive basis of membership does not necessarily require unrestricted immigration or easy naturalisation. Citizenship may remain highly conditional.
 
-
+<br>
 
 ## Flexible national identity
 
 Because membership is based on citizenship and political values, national identity and culture can change over time. New groups may influence public values, cultural life and understandings of national identity. Civic identity is also commonly combined with expectations involving language, history and public culture.
 
-
+<br>
 
 ## Citizenship
 
@@ -49,25 +49,25 @@ Citizenship may be granted to people who accept the state's laws, institutions a
 
 Membership is acquired through commitment, participation and legal recognition rather than inherited identity alone. Applicants may need to obey the law, understand government, support constitutional institutions and adopt shared political principles. Once citizenship is acquired, citizens normally enjoy equal status regardless of origin.
 
-
+<br>
 
 ## Voting
 
 Voting power is given equally to citizens who meet the applicable eligibility requirements. Their political status does not depend on ancestry or cultural background. The underlying principle is that citizens are equal members of the political community.
 
-
+<br>
 
 ## Representation and public office
 
 Representation is based on citizenship rather than ancestry. Citizens may become representatives if they meet requirements such as age, residence or electoral eligibility. Representatives derive legitimacy from the support of citizens, not membership of a particular ancestral group.
 
-
+<br>
 
 ## Summary of advantages and disadvantages
 
 The following summarises the advantages and disadvantages identified in this analysis. Detailed comparisons appear in the **Comparative evaluation and competing arguments** section.
 
-
+<br>
 
 **Advantages**
 
@@ -77,7 +77,7 @@ The following summarises the advantages and disadvantages identified in this ana
 * **Global talent attraction:** Broadly inclusive membership and a path to equal citizenship can attract global talent seeking lasting belonging.
 * **Migrant security and retention:** Secure residence and citizenship can encourage migrants to stay and invest, but that can also mean retaining those with lower economic contributions or limited integration.
 
-
+<br>
 
 **Disadvantages and risks**
 
@@ -90,7 +90,7 @@ The following summarises the advantages and disadvantages identified in this ana
 * **Foreign influence and crisis resilience:** Transnational loyalties or weak cohesion may become more consequential during economic, diplomatic or security crises.
 * **Weaker emotional attachment:** A nation defined mainly through institutions and political values may generate less attachment than one grounded in shared culture or ancestry.
 
-
+<br>
 
 ## Questions for evaluation
 

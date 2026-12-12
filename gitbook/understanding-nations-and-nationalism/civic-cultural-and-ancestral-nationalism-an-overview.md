@@ -8,7 +8,7 @@ description: >-
 
 Three distinct forms of nationalism are used throughout this analysis: civic nationalism, cultural nationalism and ancestral nationalism. Each defines the nation differently and prioritises a different form of continuity.
 
-
+<br>
 
 ## Civic nationalism
 
@@ -26,7 +26,7 @@ A civic nation is usually built around constitutional government, equal citizens
 
 Civic nationalism is inclusive in principle. Its national identity and culture can be flexible because people from different backgrounds may join the political community and influence its public life.
 
-
+<br>
 
 ## Cultural nationalism
 
@@ -40,7 +40,7 @@ Cultural nationalism is conditionally inclusive. Outsiders may gain belonging th
 
 Its national identity is partially flexible. New members are generally expected to fit into the existing cultural framework rather than radically redefine it, although they may still gradually influence the culture.
 
-
+<br>
 
 ## Ancestral nationalism
 
@@ -52,7 +52,7 @@ Membership is treated as something a person is born into rather than something t
 
 Ancestral nationalism is exclusive in principle. People without the required ancestry may be allowed to live and work in the country, but they may not be recognised as full members of the nation. It places a strong emphasis on continuity, protecting the interests, identity and continued existence of the ancestral group.
 
-
+<br>
 
 ## Multiracial and multicultural societies
 
@@ -64,7 +64,7 @@ Nationalism does not necessarily require a nation-state to be ancestrally homoge
 
 **Ancestral nationalism** may tolerate cultural or racial diversity within the nation-state, but it defines full national membership through descent from the historic national population. Non-ancestral groups may be accepted as residents without being regarded as full members of the nation.
 
-
+<br>
 
 ## Related but distinct policy choices
 

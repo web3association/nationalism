@@ -6,7 +6,7 @@ description: >-
 
 # A short history of nationalism and self-determination
 
-The ideas in this resource draw on more than two centuries of thinking about nations and self-determination. This page outlines the history of those ideas, rather than the history of particular nations.
+The ideas in this documentation draw on more than two centuries of thinking about nations and self-determination. This page outlines the history of those ideas, rather than the history of particular nations.
 
 <br>
 
@@ -48,6 +48,6 @@ Since the late twentieth century, regions with distinct identities have gained g
 
 <br>
 
-## Where this resource fits
+## Where this documentation fits
 
-This resource draws on these debates but organises them around three forms of nationalism, civic, cultural and ancestral, and around the practical choices a nation faces about membership, immigration and self-government. The [related forms of nationalism and terminology](../understanding-nations-and-nationalism/related-forms-of-nationalism-and-terminology.md) page explains how its terms relate to others in common use.
+This documentation draws on these debates but organises them around three forms of nationalism, civic, cultural and ancestral, and around the practical choices a nation faces about membership, immigration and self-government. The [related forms of nationalism and terminology](../understanding-nations-and-nationalism/related-forms-of-nationalism-and-terminology.md) page explains how its terms relate to others in common use.

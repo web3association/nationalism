@@ -1,6 +1,6 @@
 # Glossary
 
-These definitions describe how terms are used in this resource. Terms are listed alphabetically.
+These definitions describe how terms are used in this documentation. Terms are listed alphabetically.
 
 | Term                              | Meaning                                                                                                                                                                                                                              |
 | --------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |

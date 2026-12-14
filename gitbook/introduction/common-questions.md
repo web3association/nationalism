@@ -82,4 +82,4 @@ Under rooted ancestry, mainly through birth, census and residence records. Genet
 
 ## Are tax and economic policy covered?
 
-Only how each model approaches them. The Tax, Land and Money documentation covers the detail. See [connections to related resources](../resources/connections-to-related-resources.md).
+Only how each model approaches them. The Tax, Land and Money documentation covers the detail. See [connections to related topics](../resources/connections-to-related-topics.md).

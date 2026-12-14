@@ -1,4 +1,4 @@
-# Connections to related resources
+# Connections to related topics
 
 Several other topics examine economic and organisational institutions that interact with national self-government. They share a concern with local autonomy, unearned income and the rewards of contribution, and offer practical frameworks alongside the political questions examined here.
 

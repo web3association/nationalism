@@ -1,6 +1,6 @@
 # Connections to related resources
 
-Several sister resources examine economic and organisational institutions that interact with national self-government. They share a concern with local autonomy, unearned income and the rewards of contribution, and offer practical frameworks alongside the political questions examined here.
+Several other topics examine economic and organisational institutions that interact with national self-government. They share a concern with local autonomy, unearned income and the rewards of contribution, and offer practical frameworks alongside the political questions examined here.
 
 <br>
 
@@ -23,4 +23,4 @@ Several sister resources examine economic and organisational institutions that i
 
 ## Each case stands on its own
 
-Evidence for one reform does not show that another is right. Each resource sets out its own reasoning, evidence and limitations, and each can be adopted without the others.
+Evidence for one reform does not show that another is right. Each topic sets out its own reasoning, evidence and limitations, and each reform can be adopted without the others.

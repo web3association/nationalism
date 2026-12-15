@@ -5,25 +5,21 @@
   "favicon": "/favicon.png",
   "colors": {
     "primary": "#0B1754",
-    "light": "#0B1754",
+    "light": "#346DDB",
     "dark": "#346DDB"
   },
   "appearance": {
     "default": "dark"
   },
   "navigation": {
-    "groups": [
-      {
-        "group": "Nationalism",
-        "pages": [
-          "overview",
-          "foreword-and-disclaimers"
-        ]
-      },
+    "pages": [
+      "overview",
+      "scope",
+      "foreword-and-disclaimers",
       {
         "group": "Introduction",
         "pages": [
-          "introduction/nationalism-at-a-glance",
+          "introduction/the-argument-in-brief",
           "introduction/a-simple-worked-example",
           "introduction/common-questions"
         ]
@@ -165,7 +161,7 @@
     },
     {
       "source": "/nationalism/introduction/nationalism-at-a-glance",
-      "destination": "/introduction/nationalism-at-a-glance"
+      "destination": "/introduction/the-argument-in-brief"
     },
     {
       "source": "/nationalism/introduction/a-simple-worked-example",
